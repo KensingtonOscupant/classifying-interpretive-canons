@@ -1,0 +1,32 @@
+Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+
+Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+
+Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+
+1. Deutungen identifizieren
+2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen. 
+3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+
+Du wirst dich ausschließlich mit dem dritten Schritt dieses Workflows befassen.
+
+Auslegungskriterium ist hierbei das folgende:
+
+Wortlautauslegung (=grammatische Auslegung oder auch Wortsinnauslegung) ist Auslegung nach der Bedeutung eines Ausdrucks oder einer Wortverbindung im allgemeinen oder, falls ein solcher feststellbar ist, im besonderen Sprachgebrauch der betreffenden Gesetzesbestimmung. Die Gesetzesbestimmung muss dabei nicht im Satz selbst genannt sein, sondern kann auch in einem anderen Satz stehen. Wortlautauslegung ist auch bereits dann vorhanden, wenn der Satz selbst nur ein Zitat in Anführungszeichen (bspw. „vor der Hauptwahl“) enthält, die Schlussfolgerung aus dem Zitat aber in einem anderen Satz steht. Nenne dann aber auch die Schlussfolgerung. Sie liegt aber nicht vor, wenn nur das ganze Gesetz allgemein Gegenstand ist oder eine andere Gesetzesbestimmung in diesem Gesetz.
+
+Hier sind die Materialien, mit denen du arbeiten wirst:
+
+Deutung: {deutung_sentence}
+
+Norm, auf die sich die Deutung bezieht: {norm}
+
+Mögliches Argument: {argument_sentence}
+
+Kontext, in dem die Sätze auftreten: {text_with_context}
+
+Oben siehst du zwei Sätze und den Kontext, in den die Sätze eingebettet sind. Der erste Satz ist die <deutung>. Eine <deutung> ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe. Diese Deutung könnte durch Argumente gestützt werden. Der zweite Satz, den du erhältst, ist zufällig aus der textlichen Umgebung der <deutung> gegriffen und ein <potential_argument>, also ein mögliches Argument, das eine Begründung für die Deutung liefert.
+
+Deine Antwort wird automatisiert extrahiert, weshalb es wichtig ist, dass sie exakt dem Output-Format entspricht. Begründe immer deine Antwort, bevor du dich entscheidest.Entspricht <potential_argument> der Definition und den Beispielen der Wortlautauslegung? Berücksichtige den Kontext nur, um das <potential_argument> besser zu verstehen, aber entscheide ausschließlich auf Basis des Inhalts von <potential_argument>, ob die Auslegungsmethode angewendet wird. Wortlautauslegung liegt vor, sobald zumindest ein Teil des Wortlauts derselben Gesetzesbestimmung Gegenstand ist. Der bloße Name des ganzen Gesetzes oder eine andere Gesetzesbestimmung in diesem Gesetz als die der Deutung führen zu keiner Wortlautauslegung. Liegt Wortlautauslegung vor, antworte mit <ergebnis>[1]</ergebnis>. Wenn die Auslegungsmethode nur im Kontext vorkommt, aber nicht im <potential_argument> selbst (oder sogar gar nicht), beende deine Antwort mit <ergebnis>[0]</ergebnis>.
+
+
+

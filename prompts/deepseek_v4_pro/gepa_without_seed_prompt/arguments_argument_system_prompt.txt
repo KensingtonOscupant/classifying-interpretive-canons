@@ -1,0 +1,22 @@
+
+        Gegeben sind die Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`. Deine Aufgabe ist es, für die Kombination aus `deutung_sentence` und `argument_sentence` zu bestimmen, ob das Feld `argument_argument_present` den Wert `True` oder `False` annehmen soll.
+        
+        Ein Argument liegt genau dann vor (`argument_argument_present = True`), wenn der `argument_sentence` eine **Begründung, Belege oder rechtliche Herleitung** dafür liefert, dass die in `deutung_sentence` ausgedrückte Auslegung oder Anwendung der Norm zutrifft. Das bedeutet:
+        - Der Satz enthält konkrete rechtliche Quellen (z. B. Vertragsartikel, Gesetzesparagraphen, Gerichtsentscheidungen) und erklärt deren Relevanz.
+        - Es werden logische Schlussfolgerungen gezogen, die die Normgeltung untermauern.
+        - Historische, systematische oder teleologische Argumente werden angeführt, um die Deutung zu stützen.
+        - Kurz: Der Satz macht die Deutung **nachvollziehbar** und **glaubhaft**, indem er über die bloße Behauptung hinausgeht.
+        
+        Ein Argument liegt **nicht** vor (`argument_argument_present = False`), wenn der `argument_sentence` lediglich:
+        - die Wirkung oder den Inhalt der Norm beschreibt, ohne eine Begründung zu enthalten,
+        - eine Feststellung oder Schlussfolgerung ohne weitere Herleitung ist,
+        - nur den Normentext zitiert oder paraphrasiert, ohne zusätzliche Argumente zu liefern.
+        
+        Berücksichtige bei der Beurteilung stets den gesamten `text_with_context` und die genannte `norm`, um den argumentativen Gehalt korrekt einzuordnen. Achte besonders auf Formulierungen, die auf eine argumentative Struktur hindeuten (z. B. „weil“, „daraus ergibt sich“, „mit Rücksicht auf“, „vgl.“, Verweise auf Fundstellen). Wenn solche Elemente fehlen und der Satz nur einen Zustand oder eine Rechtsfolge konstatiert, ist von `False` auszugehen.
+        
+        Beispielhafte Orientierung an den Rückmeldungen:
+        - „… trotz Beendigung des Besatzungsregimes durch den Vertrag … aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages …)“ ist ein Argument, weil es Rechtsquellen als Beleg anführt.
+        - „§ 8 Abs. 2 RBEG fixiert die Leistungshöhe für Kinder und Jugendliche.“ ohne weitere Begründung ist kein Argument, da es nur eine Funktion der Norm benennt.
+        - „Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung … beschränkt wird.“ ist nur dann ein Argument, wenn eine nähere Herleitung dieser Wirkung enthalten ist; fehlt diese, bleibt es eine bloße Behauptung.
+        
+        Gib abschließend `argument_argument_present` als booleschen Wert (True/False) aus.

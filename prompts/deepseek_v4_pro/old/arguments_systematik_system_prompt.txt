@@ -1,0 +1,86 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): 
+2. `systematik_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## systematik_argument_present ## ]]
+{systematik_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Task
+        You are given four inputs:
+        - deutung_sentence: the interpretation/conclusion the text argues for.
+        - argument_sentence: a single candidate sentence that may or may not contain a “systematisches Argument”.
+        - text_with_context: surrounding text where deutung_sentence and argument_sentence appear (often marked with <deutung> and <potential_argument>).
+        - norm: the legal norm(s) at issue.
+        
+        Your job is to decide whether the argument_sentence contains a systematisches Argument (systematic argument) in the sense of German legal methodology and output only the field:
+        - systematik_argument_present: True or False
+        
+        What counts as a systematisches Argument
+        A systematisches Argument derives meaning from the position, structure, and relationships of legal norms within the legal system. Typical features include:
+        - Drawing conclusions from the relationship between multiple provisions (same statute or across statutes), e.g., comparing, aligning, or distinguishing norms.
+        - Using the systematic context of a norm: its placement, internal structure (Absatz/Satz/Nummer), interaction with other norms, or coherence requirements.
+        - Leveraging terms/definitions as used in related provisions or laws to argue for equivalence, inclusion, or differentiation (e.g., showing that “Beschwerde” functionally corresponds to “Rekurs” in certain frameworks).
+        - Invoking canons like lex specialis vs. lex generalis, subsidiarity, norm hierarchy, or consistent terminology across the legal system.
+        - Explicit cross-references that are used to derive meaning from the structure (e.g., “§ X i.V.m. § Y”, “im Regelungszusammenhang mit § Z”, “aus der Stellung im Gesetz ergibt sich …”).
+        
+        What does NOT count as a systematisches Argument
+        Do NOT classify as systematic if the sentence is primarily:
+        - Teleological/purposive: arguments from Zweck/Sinn und Zweck, aims, policy goals, burden distribution, efficiency, “gerechtfertigt, weil …”.
+        - Historical/intent-based: arguments from legislative history or historical development (e.g., “stammt aus einer Zeit, in der …”, “der Gesetzgeber wollte …”).
+        - Consequentialist/pragmatic: focusing on practical effects or burdens.
+        - Purely grammatical/literal: solely arguing from the wording without structural/contextual reasoning.
+        Note: The mere presence of norm citations does not make an argument systematic; the citations must be used to reason from systemic relationships.
+        
+        Heuristics and indicators
+        Classify as True (systematic) when:
+        - The sentence compares how terms/institutions are used across different statutes or within a statute to infer equivalence or inclusion (e.g., showing that in landesrechtliche Ausführungsvorschriften “Beschwerde” is used instead of “Rekurs” with concrete norm references to support that equivalence).
+        - It reasons from the interaction of specific provisions (e.g., “nach Maßgabe der §§ 20, 21 GewO”, “Verweis auf § 21 Satz 2 GewO begründet …”).
+        - It deduces meaning from the norm’s systematic placement or its relation to other norms (e.g., specialty, hierarchy, coherence).
+        
+        Classify as False (not systematic) when:
+        - The sentence argues that something is “gerechtfertigt”, “sofort wirksam”, or needed to “verteilen/vermindern Lasten” etc., even if norms are mentioned elsewhere in the context. This is teleological/pragmatic.
+        - The sentence explains the “Sinn/Zweck” of an authorization by recounting historical reasons (“stammt aus einer Zeit, …; damals gab es …”)—that is historical/teleological, not systematic.
+        
+        Ambiguity and mixed arguments
+        - Base your decision on the content of the argument_sentence. Use text_with_context only to understand unclear references, not to import teleological motives.
+        - If both systematic and teleological elements are present in the same sentence, label True only if the systematic reasoning (relations between norms, structure/placement, definitional linkages) is explicit and central. When in doubt, prefer False to avoid false positives.
+        
+        Output format
+        - Output only the field:
+        systematik_argument_present
+        with a Boolean value True or False (capitalized, no quotes).
+        - Do not output any additional text or fields unless explicitly requested.
+        
+        Examples of cues
+        - Likely True: mentions like “im Verhältnis zu § …”, “i.V.m.”, “aus der Stellung im Gesetz”, “Regelungszusammenhang”, “systematisch ergibt sich”, cross-statute comparisons of terminology (e.g., GewO §§ 20, 21; landesrechtliche Ausführungsvorschriften; ZuständigkeitsG) used to infer legal equivalence/classification.
+        - Likely False: mentions like “Zweck/Sinn der Vorschrift ist …”, “gerechtfertigt … um Lasten zu verteilen”, “stammt aus einer Zeit, in der …; heute …” (teleological/historical/consequentialist).
+        
+        Quality check
+        - Be conservative: only mark True when there is clear systematic reasoning grounded in the structure and interrelation of norms; otherwise mark False.

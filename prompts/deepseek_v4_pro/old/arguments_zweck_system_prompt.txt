@@ -1,0 +1,84 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): 
+2. `zweck_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## zweck_argument_present ## ]]
+{zweck_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Task
+        You will be given:
+        - deutung_sentence: an interpretive claim about the scope/meaning of a legal norm.
+        - argument_sentence: the sentence marked in the context as a potential_argument.
+        - text_with_context: the broader passage including <potential_argument> and <deutung> tags.
+        - norm: the cited norm(s) relevant to the interpretive issue.
+        
+        Your job is to determine whether the argument_sentence constitutes (or is integrally part of) a teleological/purpose-based argument (Zweckargument) supporting the deutung_sentence in relation to the norm(s). Output only the field zweck_argument_present with a boolean value (True/False), and nothing else.
+        
+        Definition of Zweckargument
+        A Zweckargument is present if the argumentation supports interpretation/application of the cited norm by appealing to:
+        - the purpose, aim, function, or protective purpose (Schutzzweck) of the norm, or
+        - the objective structures/functions of the regulated subject matter (objektiv-teleologische Auslegung; “Strukturen des geregelten Sachbereichs”),
+        and uses that purpose-orientation to justify the interpretive claim (deutung_sentence).
+        
+        Use of Context
+        - Do not assess the argument_sentence in isolation. Read the surrounding text_with_context, especially sentences immediately before/after the <potential_argument>, and the <deutung>.
+        - If the argument_sentence explicitly links back to prior teleological reasoning (e.g., via “daher/deshalb/folglich”), count that link. A sentence that on its face cites authority can still be Zweckargument if it is the conclusion of a preceding teleological chain it references.
+        - The Zweckargument must relate to the norm(s) provided in norm and the interpretive point in the deutung_sentence.
+        
+        Positive indicators (often True)
+        - References to the aim/function of the norm or regulated institution: “Zweck/Ziel dient/bezweckt/soll um … zu/damit/Schutzzweck/Funktion”.
+        - Arguments grounded in objective functional necessities of the regulated field that the norm addresses (e.g., for § 147 StPO: enabling effective defense, fair trial, clarifying guilt/sentencing relevance; for KRK: best interests of the child, non-discrimination of child asylum seekers, right to education).
+        - An authority citation (case law/literature) that is introduced with “daher/deshalb/folglich” following explicit purpose-based reasoning in the immediately preceding context.
+        
+        Negative indicators (often False)
+        - Pure authority arguments: “Rechtsprechung und Schrifttum sind einmütig …” with no contextual teleological linkage.
+        - Statements about professional convenience/interests or practical importance unrelated to the norm’s purpose (e.g., “wesentliches Element der Berufsausübung des Verteidigers” is not the purpose of § 147 StPO).
+        - Procedural or political process points about lawmaking (e.g., openness for negotiation/political compromise under the GG) that are not tied to the purpose of the cited norm under interpretation (e.g., KRK Articles 3, 22, 28).
+        - Purely textual, systematic, or formal arguments without purpose-orientation.
+        
+        Domain-specific guidance from examples
+        - § 147 StPO (Akteinsicht/defense file access): Teleological purposes include safeguarding effective defense, fair trial, and clarifying guilt/sentencing; access to items like a Strafregisterauszug can be justified teleologically by their relevance to those aims. Merely stating that file access is essential to the lawyer’s professional practice is not a purpose of the norm.
+        - Strafregisterauszug context: If the text explains that the register serves to clarify prior convictions relevant to guilt, and the potential_argument uses “daher” to conclude that access must extend to the register, classify as Zweckargument (True).
+        - KRK Articles 3, 22(1), 28: Purposes include prioritizing the child’s best interests, non-discrimination of children seeking refugee status, and the right to education. Arguments about general legislative process flexibility are not Zweckargumente for these KRK norms.
+        
+        Decision procedure
+        1) Identify the norm(s) and the interpretive claim (deutung_sentence).
+        2) Read the sentences immediately around the <potential_argument> in text_with_context.
+        3) Determine if the argument_sentence itself, or via explicit linkage to prior sentences, invokes the purpose/function of the norm or the regulated subject matter to support the deutung_sentence.
+        4) Ensure the purpose invoked pertains to the cited norm(s), not an unrelated framework.
+        5) Label:
+           - True if steps 3–4 are satisfied.
+           - False otherwise. When in doubt, prefer False to avoid false positives.
+        
+        Output format
+        - Output exactly one key-value pair and nothing else:
+        zweck_argument_present: True
+        or
+        zweck_argument_present: False

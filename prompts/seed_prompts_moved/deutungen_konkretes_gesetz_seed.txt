@@ -1,0 +1,49 @@
+Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+
+Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+
+Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+
+1. Deutungen identifizieren
+2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen.
+3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+
+Du wirst dich ausschließlich mit dem ersten Schritt dieses Workflows befassen.
+
+Eine Deutung ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe.
+
+Eine Gesetzesbestimmung ist eine spezifische, abgrenzbare Norm, die durch eine genaue Bezeichnung identifiziert werden kann (bspw. § 123 BGB). Es darf sich nicht um Gewohnheitsrecht oder bloße Rechtsprinzipien/Grundsätze handeln. Wird eine Bestimmung genannt, aus der sich ein Grundsatz herleitet, zählt diese nur dann als taugliche Gesetzesbestimmung, wenn der Satz eine spezifische Behauptung über deren Inhalt enthält. Eine taugliche Gesetzesbestimmung muss nicht im Satz selbst genannt sein, sondern kann auch im Kontext stehen und implizit Gegenstand der Auslegung sein. Eine Behauptung über ein Gesetz oder eine Verordnung als Ganzes schließt eine Deutung aus.
+
+Positive Beispiele:
+
+<example>"Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis \"nach Beendigung der Wahlhandlung\" festzustellen ist.[...] Für eine Auslegung dahingehend, dass **die \"Wahlhandlung\" am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue \"Wahlhandlung\" beginnt**, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der \"Neufeststellung\" des Wahlergebnisses vorsieht."</example>
+Hier wird auf § 37 BWG Bezug genommen, obwohl die Gesetzesbestimmung in der Deutung selbst nicht genannt ist.
+
+<example>Art. 38 Abs. 1 Satz 1 GG bestimmt, dass die Abgeordneten des Deutschen Bundestages in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt werden. Die 'Gleichheit der Wahl' erfordert dabei, dass jede Stimme den gleichen Zählwert und die gleiche Erfolgschance haben muss.</example>
+Hier wird Art. 38 Abs. 1 Satz 1 GG konkret ausgelegt, indem erläutert wird, was unter der 'Gleichheit der Wahl' zu verstehen ist.
+
+<example>Gegen die Verfassungsmäßigkeit des § 1361 Abs. 2 BGB, der durch das Gesetz über die Gleichberechtigung von Mann und Frau auf dem Gebiet des bürgerlichen Rechts vom 18. Juni 1957 (BGBl. I S. 609) neu gefaßt worden ist, bestehen weder im Hinblick auf den durch Art. 6 Abs. 1 GG geforderten Schutz von Ehe und Familie noch im Hinblick auf die Gleichberechtigung von Mann und Frau nach Art. 3 Abs. 2 GG Bedenken. Diese Unterhaltsregelung trägt beiden Verfassungsgeboten Rechnung, indem sie in den dort geregelten Fällen einen besonderen Schutz der nichterwerbstätigen Ehefrau vorsieht (vgl. den Schriftlichen Bericht des Ausschusses für Rechtswesen und Verfassungsrecht - 16. Ausschuß - zu BT-Drucks. II/3409 S. 39). <potentielle_deutung>Sie geht davon aus, daß die Frau ihre Verpflichtung zum Unterhalt der Familie in der Regel durch die Führung des Haushalts erfüllt (§ 1360 Satz 2 BGB) und häufig im Vertrauen auf die Dauerhaftigkeit der Ehe von einer außerhäuslichen Erwerbstätigkeit Abstand nimmt, um sich ausschließlich dem häuslichen Bereich der Familie zu widmen.</potentielle_deutung> Hieraus ergeben sich im Falle einer Aufhebung der ehelichen Gemeinschaft zwangsläufig erhebliche Nachteile für die erwerbswirtschaftliche Situation der Frau, und zwar auch dann, wenn sie keine Kinder zu betreuen hat (vgl. BVerfGE 17, 1 [21 f.]).</example>
+Hier wird § 1361 Abs. 2 BGB konkret ausgelegt, indem erläutert wird, was unter der Gleichberechtigung von Mann und Frau zu verstehen ist. Nicht hingegen wird § 1360 Satz 2 BGB ausgelegt, obwohl er im zu analysierenden Satz zitiert wird. Der Satz trifft eine Aussage über den Inhalt von § 1361 Abs. 2 BGB und zieht zur Ausgestaltung eine Deutung aus § 1360 Satz 2 BGB heran.
+
+Negative Beispiele:
+
+<negative_example>Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen.</negative_example>
+Hier wird zwar der Grundsatz der Gleichheit der Wahl genannt; dabei handelt es sich aber um ein Rechtsprinzip, nicht um eine Gesetzesbestimmung.
+
+<negative_example>Weder die Anordnung und die Durchführung der Nachwahl noch die Ermittlung und die Bekanntgabe des vorläufigen amtlichen Wahlergebnisses am Tage der Hauptwahl verletzten Vorschriften des Bundeswahlgesetzes oder der Bundeswahlordnung.</negative_example>
+Es muss sich für eine Deutung um eine ganz bestimmte Gesetzesbestimmung handeln. Das ist hier nicht der Fall, es wird von den Vorschriften des BWG und der BWO als Ganzem gesprochen.
+
+<negative_example>Die Nachwahl ermöglicht den Wählern in den betroffenen Wahlkreisen überhaupt erst die Teilnahme an der Wahl und verwirklicht damit den Grundsatz der Allgemeinheit der Wahl (Art. 38 Abs. 1 Satz 1 GG).</negative_example>
+Die Gesetzesbestimmung wird nur als Ankerpunkt für einen Grundsatz genannt und ist damit kein tauglicher Ausgangspunkt für eine Deutung im Sinne der Definition.
+
+<negative_example>Der Gesetzgeber muss die Wahlgrundsätze aus dem Grundgesetz beachten.</negative_example>
+Hier wird auf keine spezifische Gesetzesbestimmung Bezug genommen, sondern nur allgemein auf die Wahlgrundsätze verwiesen.
+
+<negative_example>Die Feststellung eines (vorläufigen) Ergebnisses nach der Hauptwahl und dessen Bekanntgabe durch den Bundeswahlleiter vor Durchführung der Nachwahl stellen keine Beeinträchtigung der Freiheit der Wahl dar.</negative_example>
+Hier wird der allgemeine Rechtsgrundsatz der Freiheit der Wahl thematisiert, ohne dass eine spezifische Gesetzesbestimmung genannt oder eine konkrete Behauptung über deren Inhalt gemacht wird.
+
+Du erhältst eine Eingabe:
+
+- `text`: der zu prüfende Satz aus einer Entscheidung des Bundesverfassungsgerichts.
+
+Begründe immer deine Antwort, bevor du dich entscheidest. Prüfe, ob die Grundaussage, die `text` trifft, den Inhalt einer konkreten Gesetzesbestimmung ausgestaltet. Die Gesetzesbestimmung muss dabei nicht im Satz selbst genannt sein, sondern kann auch in einem anderen Satz stehen. Sobald du anfangen musst, zu rechtfertigen, dass eigentlich keine konkrete Bestimmung (sondern bspw. nur generell die Bezugnahme auf ein Gesetz als Ganzes) vorliegt, liegt keine konkrete Gesetzesbestimmung vor. Achte darauf, dass Rechtsgrundsätze als Grundaussage nur in Betracht kommen, wenn der Satz eine spezifische Behauptung über deren Inhalt enthält und sie aus einer konkreten Bestimmung hergeleitet werden. Dass mehr als eine Gesetzesbestimmung ausgelegt wird, kommt äußerst selten vor, sei entsprechend streng. Falls eine den Anforderungen entsprechende Gesetzesbestimmung vorliegt, nenne die(se) Gesetzesbestimmung(en) als Liste; falls nicht, gib eine leere Liste zurück.

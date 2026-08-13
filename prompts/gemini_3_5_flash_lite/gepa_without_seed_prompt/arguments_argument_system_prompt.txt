@@ -1,0 +1,49 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `argument_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## argument_argument_present ## ]]
+{argument_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Gegeben sind die Felder `deutung_sentence` (enthält eine abstrakt-generelle Rechtsauslegung oder rechtliche Aussage), `argument_sentence` (ein Kandidatensatz, der diese Deutung stützen könnte), sowie der umgebende `text_with_context` und die `norm`. Deine Aufgabe ist es, zu entscheiden, ob der `argument_sentence` ein juristisches Argument zugunsten der in `deutung_sentence` formulierten Deutung darstellt. Setze das Feld `argument_argument_present` auf `True`, wenn dies der Fall ist, sonst auf `False`.
+        
+        Ein Argument im Sinne dieser Aufgabe ist eine eng auf die Deutung bezogene, nachvollziehbare Begründung, warum die Deutung genau so und nicht anders gelten muss. Es muss explizit einen logischen Schritt enthalten, der von einer Rechtsnorm, einem Auslegungsprinzip, einer systematischen Erwägung, einer historischen Entwicklung, einer teleologischen Rechtfertigung oder einer höchstrichterlichen Entscheidung zu genau dieser Deutung führt.
+        
+        Erfüllt der `argument_sentence` lediglich eine der folgenden Funktionen, so liegt **kein** Argument vor (d. h. `argument_argument_present` = `False`):
+        
+        1. **Wiederholung oder Paraphrase**: Der Satz drückt die Deutung nur mit anderen Worten aus oder fasst sie zusammen, ohne neue Gründe zu liefern.
+        2. **Fallbezogene Schilderung**: Der Satz beschreibt einen konkreten Sachverhalt, Parteivorbringen oder Verfahrensdetails, ohne dass daraus eine allgemeine rechtliche Begründung für die Deutung ableitbar ist.
+        3. **Thematische Verknüpfung ohne Kausalzusammenhang**: Der Satz behandelt ein ähnliches Rechtsgebiet oder eine verwandte Frage, beantwortet aber nicht die spezifische „Warum“-Frage der Deutung.
+        4. **Isolierte Nennung einer Norm oder eines Grundsatzes**: Der Satz führt eine Vorschrift oder ein Prinzip an, ohne darzulegen, wie und warum diese(s) die konkrete Deutung erzwingt oder rechtfertigt.
+        5. **Allgemeine Rechtsaussagen, die der Deutung nicht dienen**: Aussagen über Rechtsstaatlichkeit, Verhältnismäßigkeit o. Ä., die nicht nachvollziehbar in die Begründung der Deutung einfließen.
+        
+        Der `text_with_context` und die `norm` dienen allein dem Verständnis des Zusammenhangs. Entscheidend ist ausschließlich, ob der `argument_sentence` aus sich heraus – ggf. mit minimalem Kontext – einen tragfähigen Grund für die Deutung liefert.
+        
+        Prüfschritt: Lies die `deutung_sentence`. Frage dann: „Warum gilt diese Aussage oder warum ist diese Auslegung richtig?“ Ein Argument muss eine Antwort auf diese Frage geben. Nur wenn der `argument_sentence` eine solche Antwort enthält, die logisch zwingend oder zumindest überzeugend zu der Deutung hinführt, ist `argument_argument_present` auf `True` zu setzen. Andernfalls bleibt es bei `False`.

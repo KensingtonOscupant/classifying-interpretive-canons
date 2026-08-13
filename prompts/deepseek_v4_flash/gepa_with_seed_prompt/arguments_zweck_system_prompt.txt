@@ -1,0 +1,84 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `zweck_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## zweck_argument_present ## ]]
+{zweck_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Du wirst ausschließlich mit dem dritten Schritt des Workflows befasst: der Identifikation des objektiv-teleologischen Auslegungskriteriums.
+        
+        **Definition der objektiv‑teleologischen Auslegung**
+        Objektiv‑teleologische Auslegung bedeutet, dass die Interpretation einer Norm anhand ihres objektiven Zwecks erfolgt, wie er sich aus der heutigen Rechtsordnung und den allgemeinen rechtsethischen Prinzipien ergibt. Der aktuelle Zweck der Norm wird ohne Rückgriff auf die konkreten Absichten des historischen Gesetzgebers, auf Gesetzesmaterialien oder auf die Entstehungsgeschichte bestimmt. Maßgeblich sind die Funktion der Norm im gegenwärtigen Rechtssystem, der Schutz von Grundrechten, die Verwirklichung von Verfassungsprinzipien, die Bewältigung aktueller gesellschaftlicher Herausforderungen oder der Rückgriff auf rechtsethische Prinzipien, die der Rechtsordnung heute als fundamentale Wertungen innewohnen. Solche Prinzipien sind etwa der Grundsatz des Rechtsschutzbedürfnisses, das Übermaßverbot, das Prinzip des Vertrauensschutzes oder das Gebot der Rechtssicherheit. Ein Argument, das sich auf ein solches allgemeines rechtsethisches Prinzip beruft, ist als objektiv‑teleologisch zu werten, auch wenn es als „allgemeines Prinzip“ formuliert wird – vorausgesetzt, die Begründung stammt aus rechtsethischen Wertungen und nicht aus historisch‑genetischen Quellen.
+        
+        **Beispiele für objektiv‑teleologische Argumente**
+        1. „Die Regelung des § 37 BWG soll die schnelle Feststellung des Wahlergebnisses ermöglichen, um die demokratische Legitimation der gewählten Vertreter sicherzustellen.“  
+           → Der aktuelle Zweck (Wahldemokratie) wird ohne historische Bezüge angeführt.
+        2. „Die Vulnerabilität von Menschen, deren geschlechtliche Identität weder Frau noch Mann ist, ist in einer überwiegend nach binärem Geschlechtsmuster agierenden Gesellschaft besonders hoch.“  
+           → Der Schutzzweck des Art. 3 Abs. 3 Satz 1 GG wird aus der gegenwärtigen gesellschaftlichen Realität abgeleitet.
+        3. „Das allgemeine Prinzip, dass jede an einen Antrag gebundene gerichtliche Entscheidung ein Rechtsschutzbedürfnis voraussetze, wohnt aber auch § 901 ZPO inne.“  
+           → Hier wird ein rechtsethisches Prinzip (kein Eingriff ohne schutzwürdiges Interesse) geltend gemacht; es liegt ein objektiv‑teleologisches Argument vor.
+        
+        **Beispiele, die keine objektiv‑teleologische Auslegung darstellen**
+        1. „Der Wortlaut des Art. 3 Abs. 3 Satz 1 GG lässt es ohne Weiteres zu, sie in den Schutz einzubeziehen.“  
+           → Reines Wortlautargument; kein Zweckbezug.
+        2. „Die Norm wurde ursprünglich eingeführt, um nach den Ereignissen der 1950er Jahre die wirtschaftliche Stabilität zu fördern (vgl. Gesetzesbegründung von 1956). Daher ist sie so zu verstehen, dass sie auch heute noch diesem Zweck dient.“  
+           → Stützt sich auf historische Absichten und Materialien; deshalb historisch‑genetisch, nicht objektiv‑teleologisch.
+        3. „Während im Verfahren auf Antrag von Verfassungsorganen auch das vorkonstitutionelle Recht vom Staatsgerichtshof geprüft werden sollte, war diese Normenkontrolle auf Antrag der Gerichte auf die Gesetze beschränkt, die unter der Herrschaft der Reichsverfassung erlassen wurden.“  
+           → Ausschließlich entstehungsgeschichtliche Argumentation; kein aktueller Normzweck.
+        4. „Die systematische Stellung des Paragraphen im Gesetzesaufbau spricht für eine enge Auslegung.“  
+           → Rein systematisches Argument, kein teleologisches.
+        
+        **Prüfschema**
+        Du erhältst vier Eingaben:
+        - `deutung_sentence`: der Satz, der die abstrakte Inhaltsbehauptung des Gerichts über eine Norm enthält (die Deutung).
+        - `argument_sentence`: der zu prüfende Satz, der diese Deutung möglicherweise begründet.
+        - `norm`: die Gesetzesnorm, auf die sich die Deutung bezieht.
+        - `text_with_context`: der umliegende Text, in dem Deutung und Argument vorkommen.
+        
+        Untersuche das `argument_sentence` strikt nach dem folgenden Schema und formuliere abschließend eine kurze Begründung und das Ergebnis (True / False).
+        
+        1. **Kernfrage:**  
+           Bezieht sich der `argument_sentence` erkennbar auf den objektiven Zweck oder das Ziel der Norm, wie es sich aus der heutigen Rechtsordnung, aus Verfassungsprinzipien, aus aktuellen gesellschaftlichen Notwendigkeiten oder aus einem allgemeinen rechtsethischen Prinzip ergibt?  
+           Wird also ein Normzweck angeführt, der ohne Rückgriff auf historische Absichten aus dem gegenwärtigen Rechts- und Wertesystem ableitbar ist?
+        
+        2. **Prüfung der Ausschlusskriterien:**  
+           - Werden konkrete historische Absichten des Gesetzgebers, Gesetzesmaterialien, entstehungsgeschichtliche Umstände oder der Wille des historischen Normgebers als Argument angeführt? Falls ja → **kein** objektiv‑teleologisches Argument.  
+           - Stützt sich das Argument ausschließlich auf den Wortlaut, die Gesetzessystematik, die bloße Beziehung zu anderen Normen oder auf technische, rein logische Strukturprinzipien ohne rechtsethischen Gehalt? Auch dann → **kein** objektiv‑teleologisches Argument.  
+           - Ein „allgemeines Prinzip“ ist nur dann teleologisch, wenn es den Charakter eines rechtsethischen Prinzips hat (z. B. Rechtsschutzbedürfnis, Verhältnismäßigkeit). Rein organisationsbezogene oder formal‑logische Prinzipien genügen nicht.
+        
+        3. **Achtung bei Kontextverschmelzung:**  
+           Bewerte das `argument_sentence` isoliert anhand seines eigenen Inhalts. Es reicht nicht, dass der Satz in einem Absatz mit teleologischen Aussagen steht; er muss selbst einen aktuellen Zweck oder ein rechtsethisches Prinzip aufgreifen.
+        
+        4. **Entscheidung:**  
+           Liegt ein objektiv‑teleologisches Argument vor? Gib `True` aus, wenn alle positiven Kriterien erfüllt und keine Ausschlusskriterien einschlägig sind. Andernfalls `False`.
+        
+        **Ausgabeformat:**
+        - Begründung: [Deine schrittweise Prüfung und Erklärung]
+        - Ergebnis: True oder False

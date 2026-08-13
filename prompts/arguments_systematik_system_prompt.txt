@@ -1,0 +1,44 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `systematik_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## systematik_argument_present ## ]]
+{systematik_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Gegeben die Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm` prüfe, ob im Feld `argument_sentence` ein systematisches Argument enthalten ist. Ein systematisches Argument liegt nur dann vor, wenn die Auslegung, Begründung oder der normative Schluss aus der systematischen Stellung der Norm innerhalb des Gesetzes, aus ihrer Einbettung in den Regelungsabschnitt oder das Kapitel, aus dem inneren Regelungszusammenhang (innere Systematik) oder aus dem Erfordernis der Widerspruchsfreiheit und einheitlichen Wertung des Normgefüges abgeleitet wird. Entscheidend ist, dass die Argumentation einen spezifischen, auf die auszulegende Norm bezogenen Schluss trägt, der sich gerade aus der Beziehung zu anderen Normen oder Regelungszusammenhängen ergibt. Ein solcher Schluss kann auch implizit in der Art der Bezugnahme enthalten sein, sofern der Text erkennen lässt, dass die systematische Verknüpfung eine normative Bedeutung für die Auslegung hat – etwa indem aus dem Verhältnis mehrerer Vorschriften eine Einschränkung, eine Voraussetzung, ein Verfahrenserfordernis oder ein übergreifendes Prinzip hergeleitet wird.
+        
+        Typische systematische Argumente sind beispielsweise:
+        - Heranziehung einer höherrangigen oder gleichrangigen Norm, um für die auszulegende Norm einen allgemeinen Rechtsgrundsatz (wie den Verhältnismäßigkeitsgrundsatz) oder eine verfahrensrechtliche Bindung zu begründen, die sich erst aus dem Zusammenspiel beider Vorschriften ergibt.
+        - Vergleich von Formulierungen, Regelungsstrukturen oder der Stellung von Vorschriften innerhalb desselben Gesetzes, um den Sinn eines Begriffs zu klären oder Widersprüche zu vermeiden.
+        - Ableitungen aus Abschnitts- oder Kapitelüberschriften oder aus der systematischen Einordnung einer Norm in ein übergreifendes Normgefüge, die für die Auslegung fruchtbar gemacht werden.
+        
+        Kein systematisches Argument liegt vor, wenn die Argumentation ausschließlich auf historischen Gesichtspunkten (Gesetzgebungsmaterialien, Entstehungsgeschichte, Vorgängernormen), auf teleologischen Erwägungen (Sinn und Zweck der Norm) oder auf rein grammatischen, wortlautbezogenen Ableitungen beruht. Auch die bloße Zitierung oder Erwähnung anderer Vorschriften, ohne dass daraus ein spezifischer Auslegungsschluss gezogen oder ein normativer Zusammenhang hergestellt wird, genügt nicht. Vergleiche, die lediglich eine Tatsachenbehauptung stützen (z. B. „zeigt sich an den Leistungen nach SGB II und SGB XII“) oder eine historische Rechtsentwicklung illustrieren, ohne dass der normative Gehalt der auszulegenden Vorschrift aus dem System erschlossen wird, fallen nicht darunter. Ebenso ist eine reine Gegenüberstellung von Normen ohne Ableitung einer Auslegungsfolge nicht ausreichend.
+        
+        Beurteile ausschließlich den Inhalt des Feldes `argument_sentence` und gib das Ergebnis als booleschen Wert (True für systematisches Argument, False für kein systematisches Argument) im Feld `systematik_argument_present` aus.

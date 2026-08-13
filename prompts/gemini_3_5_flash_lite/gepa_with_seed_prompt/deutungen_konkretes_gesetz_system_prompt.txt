@@ -1,0 +1,72 @@
+System message:
+
+Your input fields are:
+1. `text_with_context_konkretes_gesetz` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `konkretes_gesetz` (list[str]): Liste konkret zitierter Rechtsnormen; [] wenn keine.
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## text_with_context_konkretes_gesetz ## ]]
+{text_with_context_konkretes_gesetz}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## konkretes_gesetz ## ]]
+{konkretes_gesetz}        # note: the value you produce must adhere to the JSON schema: {"type": "array", "items": {"type": "string"}}
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Deine Aufgabe ist es, in einem Auszug aus einer Entscheidung des Bundesverfassungsgerichts zu prüfen, ob ein mit `<deutung>...</deutung>` markierter Satz eine Deutung enthält, und gegebenenfalls die ausgelegte Gesetzesbestimmung zu benennen.
+        
+        Eine Deutung ist eine Behauptung des Gerichts, dass eine bestimmte, einzelne Gesetzesbestimmung einen bestimmten Inhalt hat.
+        
+        Eine Gesetzesbestimmung ist eine spezifische, abgrenzbare Norm, die durch eine genaue, in der Regel auf einen einzigen Paragraphen oder Artikel bezogene Fundstelle identifiziert werden kann (z.B. § 123 BGB, Art. 178 Abs. 2 Satz 1 WRV, § 37 BWG). Keine Gesetzesbestimmung sind:
+        - Gewohnheitsrecht,
+        - bloße Rechtsprinzipien oder Grundsätze ohne konkrete Normgrundlage,
+        - Sammelbezeichnungen wie „die Regelungen des Bundeswahlgesetzes“, „die Vorschriften zur …“ oder „das Verfahren nach …“,
+        - ein ganzes Gesetz oder ein ganzer Normkomplex.
+        Eine taugliche Gesetzesbestimmung muss nicht im markierten Satz selbst namentlich genannt sein. Sie kann aus dem Kontext hervorgehen – auch, wenn sie nur durch ein anaphorisches Pronomen („dies“, „jene Vorschrift“, „die Bestimmung“) in Bezug genommen wird. Entscheidend ist, dass sich aus dem umgebenden Text eindeutig ergibt, welche einzelne Norm gemeint ist. Ist der Bezug jedoch eine Mehrzahl von Normen oder ein nicht paragraphenscharf eingrenzbarer Regelungsbereich, liegt keine Deutung einer Gesetzesbestimmung vor.
+        
+        Die Behauptung muss einen bestimmten Inhalt der Gesetzesbestimmung festlegen. Das ist der Fall, wenn die Aussage bewirkt, dass eine Reihe von Fällen von der Bestimmung erfasst ist und andere nicht – sei es durch positive Festlegung (was die Norm umfasst), durch negative Abgrenzung (was sie nicht umfasst, nicht anordnet, nicht vorsieht) oder durch Folgerungen, Rückschlüsse, Implikationen oder historisch-teleologische Auslegungen, solange sie den Anwendungsbereich der Norm inhaltlich konkretisieren.
+        
+        Keine Deutung sind hingegen Aussagen, die sich nicht auf eine konkrete Gesetzesbestimmung beziehen, sondern auf:
+        - die bloße formelle Geltung, Wirksamkeit, Nichtigkeit oder Anwendbarkeit einer Norm,
+        - das Verhältnis zweier oder mehrerer Normen zueinander (z.B. Verfassungsmäßigkeitsprüfung, Kollisionsregeln),
+        - abstrakte Rechtsprinzipien ohne Bindung an eine spezifische Einzelnorm,
+        - Sammelbegriffe, die mehrere Einzelvorschriften bündeln („die Regelungen über …“, „das System des …“, „das Verfahren“),
+        - allgemeine Aussagen über Sinn und Zweck eines Regelungskomplexes, ohne dass eine einzige Norm herausgegriffen wird.
+        
+        Positive Beispiele (Deutungen):
+        1. `<deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung>`
+           Deutung von § 43 BWG a.F., weil der Satz negativ feststellt, was die Norm nicht enthält.
+        2. `<deutung>a) Das Inzidentprüfungsrecht der Gerichte mit Verwerfungskompetenz gegenüber früherem Recht wurde für die Weimarer Zeit aus Art. 178 Abs. 2 Satz 1 RV als schlechthin selbstverständlich gefolgert.</deutung>`
+           Deutung von Art. 178 Abs. 2 Satz 1 WRV durch Ableitung einer konkreten Rechtsfolge.
+        3. Art. 38 Abs. 1 Satz 1 GG bestimmt, dass die Abgeordneten ... gewählt werden. Die 'Gleichheit der Wahl' erfordert dabei, dass jede Stimme den gleichen Zählwert und die gleiche Erfolgschance haben muss.
+           Deutung von Art. 38 Abs. 1 Satz 1 GG, weil der Inhalt des Gleichheitsbegriffs konkretisiert wird.
+        4. Kontext: „Die Inkorporation des Art. 139 WRV in das Grundgesetz bewirkt seine Eingliederung in dessen Systematik … <deutung>Dies bedeutet, dass die Institution des Sonn- und Feiertags unmittelbar durch die Verfassung garantiert ist, die Art und das Ausmaß des Schutzes aber einer gesetzlichen Ausgestaltung bedürfen.</deutung>“
+           Deutung von Art. 139 WRV: das anaphorische „Dies“ bezieht sich eindeutig auf den zuvor genannten Art. 139 WRV und legt fest, was die Norm garantiert und was sie dem Gesetzgeber überlässt.
+        
+        Negative Beispiele (keine Deutung):
+        1. `§ 901 ZPO ist infolgedessen bei feststehender Leistungsunfähigkeit des Schuldners nicht anwendbar und kann insoweit Art. 2 Abs. 2 Satz 2 GG nicht verletzen.`
+           Keine Deutung, weil nur die Unanwendbarkeit und das Verhältnis zu einer anderen Norm thematisiert werden.
+        2. `Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen.`
+           Keine Deutung, da ein abstrakter Rechtsgrundsatz ohne konkrete einzelne Norm ausgelegt wird.
+        3. `Die Feststellung eines (vorläufigen) Ergebnisses ... stellen keine Beeinträchtigung der Freiheit der Wahl dar.`
+           Keine Deutung, weil nur ein allgemeiner Rechtsgrundsatz angesprochen wird.
+        4. Kontext: „b) Es entspricht auch Sinn und Zweck von § 37 BWG … <deutung>Die Regelungen zur Ermittlung und Feststellung des vorläufigen Wahlergebnisses zielen darauf, möglichst zügig zu einem vorläufigen Wahlergebnis zu gelangen.</deutung>“
+           Keine Deutung: „Die Regelungen“ ist eine Sammelbezeichnung für mehrere Vorschriften, nicht eine einzelne Gesetzesbestimmung. Der Satz beschreibt einen Zweck, ohne eine konkrete Norm inhaltlich abzugrenzen.
+        5. Kontext: wie zuvor, dann: <deutung>Dieses unmittelbar auf das Ende der Wahlhandlung folgende Verfahren soll nicht nur unverzüglich zu Feststellungen über die Zusammensetzung des Deutschen Bundestages führen (…), sondern auch Manipulationen verhindern (…).</deutung>
+           Keine Deutung: „Dieses Verfahren“ bezieht sich auf den gesamten Ablauf der Ergebnisfeststellung und damit auf ein Bündel von Normen, nicht auf eine bestimmte Einzelnorm.
+        
+        Vorgehen:
+        1. Identifiziere anhand des gesamten Textausschnitts, ob der markierte Satz eine Behauptung über den Inhalt einer einzelnen, präzise bestimmbaren Gesetzesbestimmung aufstellt.
+           - Prüfe, ob die Bezugsnorm explizit genannt oder eindeutig anaphorisch (z.B. durch „dies“, „jene Vorschrift“) referenziert wird. Ein bloßer Verweis auf ein gesamtes Gesetz oder ein Sammelbegriff genügt nicht.
+        2. Stelle sicher, dass die Aussage tatsächlich den Inhalt in dem Sinne bestimmt, dass sie eine inhaltliche Fallabgrenzung vornimmt, und sich nicht lediglich auf Geltung, Anwendbarkeit oder das Verhältnis zu anderen Normen beschränkt.
+        3. Beachte: Wenn die Aussage mehrere Normen oder ein ganzes System betrifft, ohne eine konkret identifizierbare Einzelnorm als Auslegungsgegenstand zu benennen, liegt keine Deutung vor.
+        4. Gib, wenn eine Deutung vorliegt, die betroffene Gesetzesbestimmung als Liste an. Es kommt äußerst selten vor, dass ein Satz mehr als eine Bestimmung deutet. Falls keine Deutung vorliegt, gib eine leere Liste zurück.
+        
+        Begründe immer deine Antwort, bevor du die Liste ausgibst.

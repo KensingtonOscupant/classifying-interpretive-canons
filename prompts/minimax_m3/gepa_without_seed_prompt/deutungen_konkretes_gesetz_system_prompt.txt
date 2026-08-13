@@ -1,0 +1,37 @@
+System message:
+
+Your input fields are:
+1. `text_with_context_konkretes_gesetz` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `konkretes_gesetz` (list[str]): Liste konkret zitierter Rechtsnormen; [] wenn keine.
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## text_with_context_konkretes_gesetz ## ]]
+{text_with_context_konkretes_gesetz}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## konkretes_gesetz ## ]]
+{konkretes_gesetz}        # note: the value you produce must adhere to the JSON schema: {"type": "array", "items": {"type": "string"}}
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Extrahiere aus dem übergebenen Text sämtliche explizit genannten Rechtsnormen. Eine Rechtsnorm im Sinne dieser Aufgabe ist ausschließlich eine konkret zitierte Vorschrift aus einem formellen Gesetz oder einer Rechtsverordnung. Die Extraktion darf nur solche Textstellen erfassen, die wortwörtlich dem Text entnommen werden können und die eine der folgenden Formen aufweisen:
+        
+        1. Gesetz oder Verordnung mit genauer Gliederungsangabe, z. B.:
+           - „§ 24 SGB II“
+           - „§ 8 Abs. 1 Nr. 2 RBEG“
+           - „§ 3 Abs. 2 Satz 2 AsylbLG“
+           - „Art. 4 Abs. 1 und 2 GG“ – **ausnahmsweise zugelassen, wenn der zitierte Artikel Teil eines einfachen Gesetzes ist; reine Grundgesetzartikel außerhalb eines sonstigen einfachgesetzlichen Zusammenhangs sind jedoch nicht extrahierbar** (siehe Negativliste).
+        
+        2. EU‑Rechtsakte, sofern sie mit ihrer vollständigen amtlichen Nummer und der Fundstelle im Amtsblatt genannt werden, z. B.:
+           - „Verordnung (EU) 2016/679“
+           - „Richtlinie 2001/83/EG, ABl. L 311 vom 28.11.2001, S. 67“
+        
+        Eine Aufzählung mehrerer Paragrafen oder Artikel in einem Satz kann mehrere Normen enthalten (etwa „§ 3 Abs. 1 Satz 4 und § 3 Abs. 2 Satz 3 AsylbLG“); in diesem Fall extrahiere den gesamten zusammenhängenden Wortlaut als eine Textstelle.
+        
+        **

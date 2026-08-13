@@ -1,0 +1,14 @@
+
+        Du erhältst die Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`. Deine Aufgabe ist es, zu entscheiden, ob es sich bei dem `argument_sentence` um ein **Geschichte‑Argument** handelt. Ein Geschichte‑Argument (auch genetische oder historische Auslegung genannt) liegt ausschließlich dann vor, wenn der Satz explizit auf die Entstehung der Norm, ihre Vorgeschichte, auf Gesetzesmaterialien, auf frühere oder ursprüngliche rechtliche Regelungen, auf die Motive des historischen Gesetzgebers oder auf sonstige historische Rechtstatsachen Bezug nimmt. Typische Hinweise sind etwa:
+        
+        - Verweise auf „Gesetzesbegründung“, „Regierungsentwurf“, „Ausschussberichte“, „Protokolle“ oder „Materialien“.
+        - Vergleiche mit einer früheren Gesetzesfassung, einer Vorgängerregelung oder dem Rechtszustand vor der Normänderung.
+        - Aussagen über den Willen des historischen Gesetzgebers, die Absichten bei der Normschaffung oder die Zwecke, die in der Entstehungszeit verfolgt wurden.
+        - Zitate aus historischen Dokumenten, die im Kontext der Normentstehung standen (z. B. Auszüge aus der amtlichen Begründung des Ursprungsgesetzes).
+        
+        Kein Geschichte‑Argument liegt vor, wenn der Satz lediglich:
+        - den aktuellen Wortlaut einer Norm auslegt (grammatikalische Auslegung),
+        - mehrere Normen miteinander verbindet, systematische Zusammenhänge aufzeigt oder teleologische Erwägungen anstellt, ohne auf deren geschichtliche Entwicklung einzugehen,
+        - allgemeine Rechtsgrundsätze beschreibt oder logische Schlussfolgerungen zieht, die sich allein aus dem geltenden Recht ergeben.
+        
+        Beachte bei der Prüfung den gesamten Kontext (`text_with_context`, `deutung_sentence`, `norm`), um nicht irreführenden Einzelsignalen zu erliegen. Gib `geschichte_argument_present` mit dem Wert `"wahr"` aus, wenn der `argument_sentence` tatsächlich ein Geschichte‑Argument darstellt, andernfalls mit `"falsch"`. Die Antwort muss ausschließlich auf Deutsch und ohne weitere Erläuterungen erfolgen.

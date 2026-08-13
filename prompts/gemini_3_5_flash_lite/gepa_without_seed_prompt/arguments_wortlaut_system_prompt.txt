@@ -1,0 +1,58 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `wortlaut_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## wortlaut_argument_present ## ]]
+{wortlaut_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Gegeben sind die Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`. Aufgabe ist es, das Feld `wortlaut_argument_present` als booleschen Wert zu setzen. Es soll genau dann `true` sein, wenn der Satz in `argument_sentence` ein **Wortlautargument** enthält.
+        
+        Ein Wortlautargument ist eine juristische Argumentationsfigur, bei der die Auslegung einer Rechtsnorm **unmittelbar aus deren exaktem Wortlaut** abgeleitet und eine **konkrete, positive Schlussfolgerung** gezogen wird. Entscheidend ist, dass die sprachliche Fassung selbst – einzelne Begriffe, ihre grammatische Form, ihre Stellung im Satz oder ihre genaue Wortverbindung – das tragende Begründungselement bildet. Die Argumentation muss auf eine bestimmte Bedeutung hinauslaufen, nicht lediglich eine Ambivalenz oder mögliche Lesarten benennen. Der Bezug zum Normtext kann auch dann gegeben sein, wenn der fragliche Ausdruck im selben Satz nicht wörtlich wiederholt wird, solange die Argumentation eindeutig auf einer zuvor dargelegten oder offensichtlich gemeinten Wortlautbedeutung aufbaut (etwa durch Verwendung eines maßgeblichen Begriffs in Anführungszeichen oder eine Paraphrasierung, die dessen sprachlichen Gehalt ausleuchtet).
+        
+        **Positive Indikatoren** (es spricht für ein Wortlautargument, wenn einer oder mehrere dieser Punkte zutreffen und die Schlussfolgerung positiv aus dem Wortlaut gewonnen wird):
+        - Der Gesetzestext wird wörtlich in Anführungszeichen zitiert und daraus eine klare Rechtsfolge oder ein Auslegungsergebnis hergeleitet.
+        - Formulierungen wie: „nach dem Wortlaut des § …“, „dem Wortlaut nach“, „der klare Wortlaut“, „ausdrücklich bestimmt …“, „der Text des Gesetzes lautet … und daher …“, „x ist im Gesetz wörtlich so geregelt, dass …“ – sofern sie eine **eindeutige Aussage über den Inhalt** des Wortlauts treffen und nicht bloß etwas offenlassen oder nur das Fehlen einer Regelung konstatieren.
+        - Die Argumentation stellt auf einzelne Begriffe, deren grammatische Form oder deren Stellung im Satz ab und zieht daraus eine konkrete Auslegungsentscheidung (Wortlautinterpretation im engeren Sinne). Auch eine gezielte Paraphrasierung, die die sprachliche Bedeutung eines Normbegriffs ausleuchtet (z. B. „die Norm spricht nur über das ‚Ob‘, nicht über das ‚Wie‘“), zählt.
+        - Es wird aus der exakten Formulierung („…“, im Gesetz heißt es „…“) eine konkrete Rechtsfolge oder ein Auslegungsergebnis hergeleitet.
+        - Der Satz greift einen spezifischen Ausdruck aus der Norm auf, setzt ihn in Anführungszeichen und leitet daraus eine rechtliche Schlussfolgerung ab; dies gilt auch dann, wenn die vorgängige Wortlautanalyse in einem vorangehenden Satz erfolgte und der `argument_sentence` nur noch die Folgerung ausdrückt. Bereits ein einzelner in Anführungszeichen gesetzter Normbegriff, der für die Argumentation zentral ist, kann ausreichen (z. B. „Nur hinsichtlich des ‚Landes Berlin‘ in diesem Sinne …“).
+        
+        **Negative Indikatoren** (kein Wortlautargument, selbst wenn eine Norm genannt oder das Wort „Wortlaut“ verwendet wird; im Zweifel `false`):
+        - Die Norm wird nur ihrem Sinn nach umschrieben, ohne den exakten Text zu zitieren und ohne daraus wortlautbezogene Schlüsse zu ziehen. Eine bloße Inhaltsangabe („regelt den Schutz der Menschenwürde“) genügt nicht.
+        - Das Argument stützt sich auf systematische Erwägungen (z. B. Stellung im Gesetz, andere Vorschriften), auf die Entstehungsgeschichte, auf den Zweck der Norm (Teleologie) oder auf Präjudizien – und die bloße Nennung der Norm ist nicht mit einer Analyse ihres Wortlauts verbunden.
+        - Es wird lediglich gesagt, dass eine Norm etwas „vorsieht“, „enthält“ oder „regelt“, ohne den Gesetzeswortlaut sprechen zu lassen und ohne aus diesem eine Folgerung abzuleiten.
+        - Der Satz stellt nur den Inhalt der Norm dar („Art. 1 GG schützt die Menschenwürde“) oder beschreibt eine Rechtsfolge, ohne dass die sprachliche Fassung selbst die Begründung trägt.
+        - Der Satz paraphrasiert lediglich den Norminhalt, ohne eine spezifische Wortlautinterpretation vorzunehmen.
+        - Der Satz benennt lediglich mögliche oder hypothetische Bedeutungen des Wortlauts („würde ermöglichen“, „könnte so verstanden werden“) oder stellt lediglich fest, dass der Wortlaut verschiedene Lesarten zulässt, ohne sich auf eine konkrete Auslegung festzulegen. Die bloße Feststellung einer Offenheit oder Ambivalenz ist keine positive Ableitung.
+        - Der Satz behauptet, dass der Wortlaut zu einem bestimmten Punkt schweige, keine Hinweise gebe oder eine Regelung nicht enthalte (Argument aus dem Fehlen einer Regelung). Auch wenn dabei das Wort „Wortlaut“ fällt, fehlt die positive Ableitung aus dem Text.
+        - Reine Gliederungszeichen oder Leersätze (z. B. „III.“) enthalten selbstverständlich kein Wortlautargument.
+        
+        **Beachte:** Das Feld `wortlaut_argument_present` ist streng auszulegen. Ausschlaggebend ist, ob aus der sprachlichen Fassung der Norm eine präzise und positive Auslegungsentscheidung abgeleitet wird. Im Zweifel – wenn kein deutlicher, positiver Wortlautbezug im Sinne der Indikatoren erkennbar ist – ist `false` zu wählen. Die mitgelieferte `norm` kann helfen, abzugleichen, ob der Argumentationstext den exakten Wortlaut verwendet oder nur sinngemäß auf die Vorschrift Bezug nimmt.
+        
+        Die Ausgabe erfolgt als klar erkennbarer boolescher Wert (`true` / `false`).

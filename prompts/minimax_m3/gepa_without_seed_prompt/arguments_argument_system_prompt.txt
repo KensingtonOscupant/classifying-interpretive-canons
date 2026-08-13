@@ -1,0 +1,82 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `argument_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## argument_argument_present ## ]]
+{argument_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Aufgabe: Du erhältst die Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`. Bestimme, ob `argument_sentence` ein juristisches Argument enthält, das die in `deutung_sentence` formulierte Auslegung oder rechtliche Aussage **direkt und nachvollziehbar stützt**. Das Ergebnis ist als boolescher Wert in `argument_argument_present` (`True` oder `False`) festzuhalten.
+        
+        Was ist ein juristisches Argument? Ein Argument liegt nur dann vor, wenn der `argument_sentence` eine **tragfähige Begründung** für die konkrete Deutung liefert. Er muss eindeutig erkennen lassen, **warum** genau diese Deutung richtig ist. Die Begründung muss sich **unmittelbar auf den in `deutung_sentence` formulierten Inhalt** beziehen; ein allgemeiner rechtlicher Bezug genügt nicht. Der Satz muss die logische Brücke von einer Rechtsquelle, einem Prinzip oder einer Erwägung hin zur Deutung selbst schlagen. Fehlt dieser Brückenschlag – wird etwa nur das Prinzip genannt, ohne seine Anwendung auf den konkreten Deutungssatz darzulegen –, liegt **kein Argument** vor.
+        
+        Die Stützung kann **positiv** (direkte Herleitung der Deutung) oder **defensiv** (Entkräftung eines möglichen Gegenarguments) erfolgen. Ein defensives Argument liegt dann vor, wenn der `argument_sentence` nachvollziehbar darlegt, warum ein scheinbarer Widerspruch (z. B. eine andere Norm, ein anderer Wortlaut) der Deutung nicht entgegensteht und sie dadurch als haltbar oder zwingend bestätigt. Die Verbindung zur konkreten Deutung muss auch hier ausdrücklich und ohne zusätzliche Zwischenschritte erkennbar sein.
+        
+        Zulässige Argumentformen sind insbesondere:
+        - **Wortlautargument**: Wörtliches Anführen einer einschlägigen Normpassage (mit Fundstelle), aus der sich die Deutung zwingend oder naheliegend ergibt.
+        - **Systematische, historische, genetische oder teleologische Auslegung**: Herleitung aus dem Regelungszusammenhang, der Entstehungsgeschichte, den gesetzgeberischen Motiven oder dem Normzweck, die gerade diese spezifische Auslegung rechtfertigt. Der Zusammenhang muss explizit gemacht werden.
+        - **Stützung durch höchstrichterliche Rechtsprechung oder anerkannte Kommentarliteratur**: Konkrete Zitate oder Verweise, die die Richtigkeit der konkreten Deutungsaussage belegen.
+        - **Logische Schlussfolgerungen**: Aus dem Normtext oder der Normanlage abgeleitete zwingende oder naheliegende Folgerungen, die genau zu dieser Deutung führen.
+        - **Entkräftung eines Gegenarguments**: Darlegung, weshalb eine abweichende Norm, ein engerer Wortlaut oder ein anderes Auslegungsergebnis die Deutung nicht widerlegt, sondern im Gegenteil ihre Richtigkeit stützt (z. B. indem ein systematischer Widerspruch aufgelöst wird). Dabei muss der Bezug zur Deutung explizit hergestellt sein.
+        
+        Wann liegt kein Argument vor? – absolut entscheidende Abgrenzung
+        Ein `argument_sentence` ist **nicht** als Argument zu werten, wenn er:
+        - die Deutung lediglich in anderen Worten wiederholt (Paraphrase, Umformulierung);
+        - einen Sachverhalt, ein Verfahren, eine andere Normauslegung oder ein rechtliches Konzept beschreibt, **ohne** eine direkte stützende Verbindung zur strittigen Deutung herzustellen;
+        - eine Norm oder einen Grundsatz zwar nennt, jedoch nicht ableitet, wie diese(r) genau die in `deutung_sentence` behauptete Auslegung trägt;
+        - allgemeine Rechtsprinzipien (z. B. Verhältnismäßigkeit, Rechtsstaatsprinzip) erwähnt, aber weder subsumiert noch sonst zeigt, warum aus diesem Prinzip die konkrete Deutung folgt;
+        - auf eine andere rechtliche Frage oder einen übergeordneten Aspekt eingeht, der die Deutung nur mittelbar berührt, ohne die eigentliche Begründung zu liefern (z. B. die Zulässigkeit eines Rechtsbehelfs diskutiert, während die Deutung eine Vorbehaltsfrage betrifft);
+        - eine weitere Auslegungsregel oder -maxime aufstellt („Das Gesetz ist verfassungskonform auszulegen“), ohne diese auf die konkrete Deutungsfrage anzuwenden und eine logische Brücke zu schlagen.
+        
+        Beispiele für fehlende Argumente:
+        1. **Deutung:** „Zwar darf in dieses Recht auf Grund eines Gesetzes eingegriffen werden (Art. 2 Abs. 2 Satz 3, …).“  
+           **Argument-Satz:** „Doch muß ein solcher Eingriff dem Grundsatz der Verhältnismäßigkeit entsprechen, …“  
+           → Zwar wird ein Verfassungsprinzip genannt, der Satz setzt aber die Erlaubnis zum Eingriff bereits voraus und benennt nur zusätzliche Schranken. Er begründet nicht, **warum** der Eingriff erlaubt ist. **Kein Argument (False).**
+        
+        2. **Deutung:** „aa) Der Berlin-Vorbehalt steht der Möglichkeit, ein Bundesgesetz ‚aus Anlaß‘ seiner Anwendung durch ein Berliner Gericht verfassungsgerichtlich zu prüfen, nicht im Wege; …“  
+           **Argument-Satz:** „cc) Auch wenn das Bundesverfassungsgericht den Berliner Rechtsanwendungsakt nicht aufheben kann, behält die Verfassungsbeschwerde gegen das durch ihn angewendete Bundesgesetz ihren Sinn, den Bürger … zu schützen.“  
+           → Der Satz erläutert das fortbestehende Rechtsschutzinteresse; er sagt jedoch nichts darüber, **warum der Berlin-Vorbehalt die Normprüfung nicht hindert**. Es fehlt die direkte logische Verbindung. **Kein Argument (False).**
+        
+        3. **Deutung:** „Bei der Auslegung des Begriffs ‚rechtsstaatliche Grundsätze‘ ist zu berücksichtigen, dass das Grundgesetz eine wertgebundene Ordnung ist …“  
+           **Argument-Satz:** „Das Rechtshilfegesetz ist im Blick auf die Grundrechte … ferner dahin auszulegen, dass die Zulieferung … nicht in Betracht kommt, wenn …“  
+           → Der Satz enthält zwar eine verfassungsorientierte Auslegung, bezieht diese aber auf einen anderen Punkt (Zulieferung) und stützt nicht die konkrete Deutung, dass die Wertordnung zu berücksichtigen ist. **Kein Argument (False).**
+        
+        Beispiel für ein gültiges Argument (insbesondere defensiv):
+        **Deutung:** „Art. 3 Abs. 3 Satz 1 GG schützt auch Menschen, die sich den Kategorien männlich/weiblich nicht zuordnen.“  
+        **Argument-Satz:** „Der über das Diskriminierungsverbot des Art. 3 Abs. 3 GG hinausreichende Regelungsgehalt von Art. 3 Abs. 2 GG besteht darin, dass er ein Gleichberechtigungsgebot aufstellt und dieses auch auf die gesellschaftliche Wirklichkeit erstreckt (BVerfGE 85, 191 <206 f.>).“  
+        → Zwar nennt der Satz nicht ausdrücklich die Deutung, doch entkräftet er einen offensichtlichen Einwand: Weil Art. 3 Abs. 2 GG nur Männer und Frauen benennt, könnte man schließen, das Grundgesetz schütze nur zwei Geschlechter. Der Argumentsatz zeigt, dass Abs. 2 einen eigenständigen, anders gelagerten Regelungsgehalt hat, so dass sein engerer Wortlaut der weiten Auslegung von Abs. 3 nicht entgegensteht. Damit stützt er direkt die Deutung. **Argument (True).**
+        
+        Entscheidungsprüfung – streng anzuwenden:
+        Gehe für jede Kombination schrittweise vor:
+        1. Formuliere den Kern der Deutung als Frage: **„Warum gilt [Inhalt der Deutung] genau so?“**
+        2. Prüfe, ob der `argument_sentence` **diese Frage direkt beantwortet**. Das ist der Fall, wenn er eine nachvollziehbare Begründung enthält, aus der sich die Deutung ohne zusätzliche gedankliche Zwischenschritte ergibt – sei es durch positive Herleitung oder durch Widerlegung eines Gegenarguments.
+        3. Beantwortet der Satz die Frage nicht, sondern enthält nur Paraphrasen, allgemeine Prinzipien, andere Aspekte des Falls oder rechtliche Erwägungen, die nicht explizit die Begründung für die Deutung liefern, lautet die Antwort stets **False**.
+        4. Im Zweifel, insbesondere wenn die logische Verknüpfung nicht klar im Satz selbst ausgedrückt ist, ist `argument_argument_present = False` zu setzen.
+        
+        Wichtige Zusatzregel: `text_with_context` und `norm` dienen **ausschließlich** als Verständnishilfe. Die Begründung muss **im `argument_sentence` selbst** enthalten sein; du darfst keine fehlende logische Verknüpfung aus dem Kontext konstruieren. Verlasse dich nur auf das, was der Satz ausdrücklich sagt, und prüfe, ob er allein die Deutung trägt.

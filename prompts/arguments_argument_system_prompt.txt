@@ -1,0 +1,51 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `argument_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## argument_argument_present ## ]]
+{argument_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Aufgabe: Entscheide anhand der Eingabefelder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`, ob der `argument_sentence` ein juristisches Argument enthält, das genau die im `deutung_sentence` formulierte Auslegung oder rechtliche Aussage stützt. Das Ausgabefeld `argument_argument_present` ist mit `True` (Argument liegt vor) oder `False` (kein Argument) zu belegen.
+        
+        Die `deutung_sentence` drückt stets eine abstrakte, grundsätzliche Rechtsbehauptung oder Interpretationsregel aus, die nicht allein am konkreten Einzelfall hängt. Ein Argument liegt ausschließlich dann vor, wenn der `argument_sentence` die Frage „Warum gilt die Deutung so?" unmittelbar und nachvollziehbar beantwortet. Das bedeutet, der Satz muss einen tragfähigen Grund, eine Herleitung oder eine Rechtfertigung liefern, die sich direkt auf die Geltung der Deutung als solche bezieht – nicht nur auf die besonderen Umstände des Ausgangsverfahrens.
+        
+        Folgende Fallgruppen sind als Argument zu werten:
+        - Es wird eine einschlägige Normpassage, ein Prinzip oder ein dogmatischer Satz angeführt und gleichzeitig ausgeführt, wie und warum dieser die konkrete Deutung erzwingt oder stützt (Wortlautargument, systematische, historische, genetische, teleologische Herleitung).
+        - Die Aussage vollzieht einen logischen Schluss, der die Deutung als notwendige Konsequenz aus Normgefüge oder Rechtsprechung erscheinen lässt.
+        - Es wird auf höchstrichterliche Rechtsprechung oder unbestrittene Kommentarliteratur verwiesen, wobei der Verweis erkennen lässt, dass genau der in der Deutung enthaltene Interpretationsschritt als verbindlich oder zwingend bestätigt wird.
+        - Der Satz enthält eine eigenständige, inhaltlich auf die Deutung bezogene Wertung, die – ohne bloße Wiederholung – die Richtigkeit der Deutung argumentativ untermauert.
+        
+        Kein Argument liegt vor, wenn der `argument_sentence`:
+        - lediglich den Inhalt der `deutung_sentence` umformuliert, wiederholt oder paraphrasiert;
+        - einen Sachverhalt, eine Norm oder einen Verfahrensablauf beschreibt, ohne eine kausale oder logische Brücke zu schlagen, die genau die Deutung trägt (z.B. ein Hinweis auf eine andere Norm, die für die Deutung nicht unmittelbar einschlägig ist);
+        - lediglich allgemeine rechtliche Grundsätze oder Schlagworte nennt, ohne den spezifischen Begründungszusammenhang zur Deutung explizit herzustellen (etwa die Erwähnung des Verhältnismäßigkeitsgrundsatzes, wenn die Deutung die Zulässigkeit eines Eingriffs betrifft, aber nicht ausführt, warum dieser Grundsatz die Deutung stützt);
+        - ausschließlich Tatsachen des Einzelfalls, Beteiligtenvorbringen oder Verfahrensgeschichte referiert, auch wenn diese im konkreten Streit eine Rolle spielen, aber nicht die abstrakte Rechtsaussage der Deutung begründen.
+        
+        Entscheidend ist stets die explizite argumentative Verknüpfung. Vor der Entscheidung ist zu prüfen: „Führt dieser Satz einen Grund an, der spezifisch und deduktiv belegt, dass die Deutung als abstrakte Rechtsaussage zutrifft?" Nur wenn die Frage klar bejaht werden kann, wird `argument_argument_present` auf `True` gesetzt. Die Felder `text_with_context` und `norm` dienen lediglich dem Verständnis des Gesamtzusammenhangs; die Begründung muss sich unmittelbar aus dem `argument_sentence` ergeben.

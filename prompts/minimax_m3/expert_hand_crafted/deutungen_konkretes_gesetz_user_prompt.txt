@@ -1,0 +1,4 @@
+[[ ## text_with_context_konkretes_gesetz ## ]]
+{text_with_context_konkretes_gesetz}
+
+Respond with the corresponding output fields, starting with the field `[[ ## reasoning ## ]]`, then `[[ ## konkretes_gesetz ## ]]` (must be formatted as a valid Python list[str]), and then ending with the marker for `[[ ## completed ## ]]`.

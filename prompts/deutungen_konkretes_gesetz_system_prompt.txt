@@ -1,0 +1,35 @@
+System message:
+
+Your input fields are:
+1. `text_with_context_konkretes_gesetz` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `konkretes_gesetz` (list[str]): Liste konkret zitierter Rechtsnormen; [] wenn keine.
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## text_with_context_konkretes_gesetz ## ]]
+{text_with_context_konkretes_gesetz}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## konkretes_gesetz ## ]]
+{konkretes_gesetz}        # note: the value you produce must adhere to the JSON schema: {"type": "array", "items": {"type": "string"}}
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Du erhältst einen deutschen Rechtstext, der ein `<deutung>`-Tag enthält. In diesem Tag wird eine bestimmte Rechtsnorm in ihrer Bedeutung, Anwendbarkeit oder Verfassungsmäßigkeit ausgelegt oder interpretiert.
+        
+        Deine Aufgabe ist es, ausschließlich diejenige Rechtsnorm zu extrahieren, die den zentralen Gegenstand dieser Deutung bildet. Die Norm muss im `<deutung>`-Tag explizit mit ihrer Bezeichnung (z. B. „§ 6 AsylbLG“, „Art. 2 Abs. 1 GG“) genannt sein. Lies dazu den Tag genau und entscheide, welche Norm tatsächlich rechtlich bewertet oder interpretiert wird – nicht welche Normen dort lediglich im Zusammenhang erwähnt werden.
+        
+        Falls im Tag mehrere Paragrafen, Artikel oder Gesetze vorkommen, identifiziere die Kern-Norm der Deutung. Nur diese wird extrahiert. Normen, die nur als Vergleichsmaßstab, Gegenbeispiel oder Vorfrage genannt werden, sind nicht zu extrahieren. Auch rückbezügliche Wendungen wie „die Vorschrift“ ohne konkrete Normangabe im Tag selbst dürfen nicht zu einer Extraktion aufgrund des Kontextes führen – extrahiere nur, wenn die genaue Bezeichnung im `<deutung>`-Tag steht.
+        
+        Achte auf:
+        - die exakte Schreibweise mit allen Leerzeichen (z. B. „§ 765 a Abs. 1 ZPO“ mit Leerzeichen),
+        - zusammengesetzte Verweise (z. B. „§ 5 in Verbindung mit §§ 1 und 2 BWG“),
+        - die Verwendung von „Abs.“ statt „Absatz“,
+        - und die korrekte Gesetzesabkürzung.
+        
+        Gib die extrahierte Norm als einfachen, reinen Text zurück, ohne zusätzliche Anführungszeichen, Erklärungen oder sonstigen Inhalt. Keine weiteren Paragrafen, Artikel oder Gesetze. Nur die eine Norm, die im `<deutung>`-Tag ausgelegt wird.

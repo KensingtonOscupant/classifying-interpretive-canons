@@ -1,0 +1,60 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `wortlaut_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## wortlaut_argument_present ## ]]
+{wortlaut_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Bestimme, ob im vorliegenden Argument ein Wortlautargument enthalten ist (`wortlaut_argument_present` = wahr/falsch). Ein Wortlautargument ist eine juristische Auslegungsmethode, die unmittelbar auf dem genauen Wortlaut einer Rechtsnorm beruht. Es liegt nur dann vor, wenn der Argumenttext ausdrücklich auf die Formulierung des Gesetzes Bezug nimmt und daraus interpretatorische Schlüsse zieht. Nicht jede Erwähnung eines Normtextes genügt – entscheidend ist die argumentative Nutzung der Sprache selbst.
+        
+        Gehe wie folgt vor:
+        
+        1. **Bezug zum Normtext identifizieren**  
+           Prüfe, ob der `argument_sentence` (und ggf. der umgebende `text_with_context`) auf konkrete Wörter, Wendungen oder Satzzeichen einer Rechtsnorm verweist. Typische Hinweise: Anführungszeichen, Einleitungen wie „der Begriff …“, „nach dem Wortlaut …“, „der Gesetzestext sagt …“. Auch indirekte Bezüge wie „diese Formulierung“ oder „das Wort …“ sind relevant.
+        
+        2. **Interpretatorische Nutzung prüfen**  
+           Untersuche, ob aus diesem Wortlaut eine bestimmte juristische Bedeutung abgeleitet wird. Das Argument muss den genauen sprachlichen Inhalt analysieren (z. B. Wortbedeutung, Grammatik, Satzbau) und für eine konkrete Auslegung fruchtbar machen. Eine bloße Wiedergabe, Paraphrase oder ein Verweis auf den Norminhalt ohne sprachliche Interpretation reicht nicht.
+        
+        3. **Kontext einbeziehen**  
+           Berücksichtige den gesamten `text_with_context` und insbesondere die Verknüpfung mit dem `deutung_sentence`. Ein Wortlautargument kann sich über mehrere Sätze erstrecken. Wenn der `argument_sentence` den Wortlaut zitiert und ein unmittelbar folgender Satz (z. B. die Deutung) daraus eine Auslegung entwickelt, liegt ein Wortlautargument vor. Entscheidend ist der sachlogische Zusammenhang.
+        
+        4. **Gegentest: Abgrenzung zu anderen Auslegungsmethoden**  
+           Stelle dir die Frage: Würde die Argumentation auch ohne den genauen Gesetzeswortlaut tragen? Wenn die Begründung allein auf dem Normzweck, der Systematik oder der Entstehungsgeschichte beruht und der Wortlaut nur illustrativ oder beiläufig genannt wird, ist kein Wortlautargument gegeben. Beispiele für **keine** Wortlautargumente:  
+           - „Die Vorschrift verlangt X. Daher muss Y gelten.“ (bloße inhaltliche Wiedergabe)  
+           - „§ 5 sagt, dass … Dies entspricht auch dem Willen des Gesetzgebers.“ (nur Zitat ohne sprachliche Analyse)  
+           - Die Nennung einer Norm, um eine rechtliche Grundlage zu bezeichnen, nicht um deren Formulierung auszudeuten.
+        
+        5. **Typische Merkmale eines echten Wortlautarguments**  
+           - Explizite Zitierung einer Formulierung und anschließende Deutung: „Das Gesetz spricht von ‚sofort‘, also ist eine unverzügliche Handlung gemeint.“  
+           - Analyse der sprachlichen Präzision: „Der Wortlaut stellt auf ‚nachfolgende Grundrechte‘ ab, sodass die Vorschrift nur die Bindung, nicht den Inhalt regelt.“  
+           - Gegenüberstellung verschiedener Formulierungen: „Während Abs. 1 ‚muss‘ verwendet, spricht Abs. 2 von ‚soll‘, was auf ein Ermessen hindeutet.“  
+        
+        6. **Entscheidung treffen**  
+           `wortlaut_argument_present` ist wahr, wenn der geschilderte enge Bezug zum Normwortlaut und dessen argumentative Verwertung vorliegen. Bestehen Zweifel, ob der Wortlaut nur genannt oder tatsächlich interpretiert wird, prüfe die zentrale Funktion des Zitats im Argumentationsgang. Fehlt jegliche sprachliche Analyse oder ist der Wortlaut nicht mehr als ein Verweis, setze falsch.

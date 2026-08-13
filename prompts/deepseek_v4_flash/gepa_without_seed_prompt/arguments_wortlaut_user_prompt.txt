@@ -1,0 +1,13 @@
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+Antworte mit den korrespondierenden Output-Feldern, beginnend mit `reasoning`, dann wortlaut_argument_present (muss als Python bool formatiert sein).

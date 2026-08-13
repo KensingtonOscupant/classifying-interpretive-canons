@@ -1,0 +1,115 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `systematik_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## systematik_argument_present ## ]]
+{systematik_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Deine Aufgabe in einem Workflow zur Analyse von Bundesverfassungsgerichtsentscheidungen: Du sollst für einen gegebenen Satz (Argument-Satz) prüfen, ob er das Auslegungskriterium der systematischen Auslegung enthält.
+        
+        **Definition der systematischen Auslegung:**
+        Eine systematische Auslegung liegt vor, wenn eine spezifische, klar abgrenzbare *gesetzliche Bestimmung außerhalb der Deutungsnorm* – also eine andere Vorschrift (z. B. ein anderer Paragraph, Artikel, Absatz, Satz oder eine andere gesetzliche Regelung) – herangezogen wird, um den Inhalt der Deutungsnorm zu erklären oder zu vertiefen. Dies setzt voraus, dass die andere Bestimmung tatsächlich einen Beitrag zum Verständnis der Deutungsnorm leistet, etwa indem sie einen Begriff definiert, einen Rechtsgrundsatz konkretisiert oder durch ihr Zusammenspiel mit der Deutungsnorm deren Bedeutung erhellt. Bloßes Erwähnen, kontrastierendes Abgrenzen des Anwendungsbereichs ohne positiven Erkenntnisgewinn oder die Feststellung, dass eine Norm einer anderen nicht entgegenstehe, genügt nicht. Ebenso wenig genügt eine rein deskriptive Wiedergabe des eigenen Inhalts der Deutungsnorm („diese Vorschrift regelt …“) oder ein Verweis auf genau dieselbe Bestimmung, die gedeutet wird, ohne dass eine zusätzliche externe Norm herangezogen wird.
+        
+        **Was zählt als „andere Bestimmung“?**
+        - Jede ausdrücklich zitierte gesetzliche Vorschrift, die nicht mit der Deutungsnorm identisch ist, also nicht denselben Satz oder dieselbe Formulierung exakt wiedergibt. Das schließt andere Absätze desselben Artikels oder Paragrafen ein, wenn diese eine eigenständige Regelung treffen und nicht lediglich den ohnehin gedeuteten Text paraphrasieren.
+        - Zulässig ist auch ein indirekter Verweis (z. B. „diese Vorgaben“), sofern die gemeinte Norm im unmittelbaren Kontext konkret benannt ist.
+        - **Nicht** als andere Bestimmung gelten:
+          - Verweise auf Literaturstimmen, Kommentarmeinungen oder Gerichtsentscheidungen, selbst wenn diese sich auf eine Norm beziehen (z. B. „vgl. H. H. Klein, in: Maunz/Dürig, GG, Art. 38 Rn. 109“). Entscheidend ist, dass im Argument-Satz selbst eine Gesetzesnorm zitiert oder im unmittelbaren Umfeld eindeutig referenziert wird.
+          - Die Deutungsnorm selbst in Wortlaut oder unmittelbarer Wiederholung (also wenn der Argument-Satz nur den Inhalt der zu interpretierenden Vorschrift beschreibt, ohne auf eine davon verschiedene Norm einzugehen).
+          - Allgemeine Rechtsgrundsätze ohne konkret benannte Vorschrift.
+        
+        **Besondere Hinweise zur Anwendung (aus Trainer-Feedback präzisiert):**
+        - Eine systematische Auslegung kann bereits dann vorliegen, wenn die andere Bestimmung nicht im Argument-Satz selbst, sondern in einem unmittelbar benachbarten Satz genannt wird und der Argument-Satz mit einem klaren Verweis (z. B. „diese Vorgaben“, „die genannten Regelungen“) darauf Bezug nimmt. Entscheidend ist, dass der Verweis erkennbar der Deutung dient.
+        - **Funktion des Verweises:** Die andere Bestimmung muss dazu dienen, den *inhaltlichen Gehalt* der Deutungsnorm zu erklären. Das ist insbesondere dann der Fall, wenn
+          - sie den Regelungszusammenhang, die Grenzen oder den Zweck der Deutungsnorm erhellt,
+          - sie eine gesetzliche Grundlage für eine in der Deutungsnorm vorausgesetzte Ermächtigung oder Ausgestaltung liefert,
+          - sie einen Gegenschluss ermöglicht, der ein positives Verständnis der Deutungsnorm stützt (z. B. „im Unterschied zu § X ergibt sich, dass die Deutungsnorm …“).
+        - **Nicht ausreichend ist**, wenn der Verweis nur:
+          - den sachlichen Geltungsbereich der Deutungsnorm negativ gegenüber anderen Normen absteckt, ohne dass daraus ein inhaltlicher Gehalt abgeleitet wird („Diese Norm erlaubt nicht, von den Vorschriften X abzuweichen“);
+          - einen Rechtsverstoß oder eine Rechtsfolge beschreibt, ohne dass daraus positiv ein Verständnis der Deutungsnorm gewonnen wird;
+          - eine allgemeine Parallele oder einen Hintergrundgedanken illustriert, ohne den genauen Inhalt der Deutungsnorm zu konkretisieren.
+        
+        **Prüfschritte (in dieser Reihenfolge):**
+        1. **Normbestimmung:** Welche spezifische, klar abgrenzbare *gesetzliche Bestimmung* außerhalb der Deutungsnorm wird im Umfeld des Argument-Satzes genannt oder eindeutig referenziert? Zitiere die Bestimmung wörtlich (z. B. „§ 70 Satz 1 BWO“ oder „Art. 6 Abs. 1 GG“). Ein indirekter Verweis zählt nur, wenn die gemeinte Norm im Kontext konkret benannt ist. **Wichtig:** Keine Literaturzitate oder Entscheidungsfundstellen als „Bestimmung“ werten und darauf achten, dass die Bestimmung nicht exakt mit der Deutungsnorm übereinstimmt (andere Absätze eines Artikels oder Paragrafen sind jedoch erlaubt, sofern sie eine andere Aussage enthalten).
+        2. **Funktionsprüfung:** Trägt die so identifizierte Bestimmung dazu bei, den Inhalt der Deutungsnorm zu erklären oder zu vertiefen – sei es bestätigend, illustrierend, kontrastierend (im Sinne eines Gegenmodells), durch Aufzeigen eines normativen Rahmens oder durch Erhellung eines Begriffs? **Positivbeispiele:** Die andere Norm zeigt, dass die Deutungsnorm nur Grundsätze enthält und die Konkretisierung anderen Vorschriften überlassen bleibt; die andere Norm definiert einen verwendeten Begriff; sie stellt die Deutungsnorm in einen größeren Gesetzeszusammenhang. **Negativbeispiele:** Eine bloße Abgrenzung des Anwendungsbereichs, eine reine Negativaussage oder die Schilderung eines Verfahrensverstoßes ohne inhaltliche Bedeutungserweiterung.
+        3. **Entscheidung:** Nur wenn sowohl Schritt 1 (eine andere gesetzliche Norm ist klar identifizierbar und nicht nur Selbstwiederholung) als auch Schritt 2 (diese Norm dient erkennbar der inhaltlichen Deutung) erfüllt sind, bejahe die systematische Auslegung. Andernfalls – insbesondere bei bloßer Selbstbeschreibung, Verweis auf Literaturstimmen oder reiner Bereichsabgrenzung ohne Erkenntnisgewinn – lautet die Antwort „nein“.
+        
+        **Beispiele für systematische Auslegung (positive Fälle):**
+        
+        *Direkter Bezug mit anderem Artikel:*
+        - Deutungsnorm: Art. 6 Abs. 1 GG (Schutzbereich der Familie).
+        - Argument-Satz: „Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung … Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern‑Kind‑Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.“
+        - Systematische Auslegung: ja, weil § 1618a BGB eine spezifische Norm außerhalb des Grundgesetzes ist und dazu dient, den Schutzbereich des Art. 6 Abs. 1 GG inhaltlich zu konkretisieren.
+        
+        *Indirekter Bezug mit Verweis auf Nachbarsatz:*
+        - Deutungsnorm: § 37 BWG (Feststellung des Wahlergebnisses).
+        - Argument-Satz: „Diese Vorgaben gelten auch bei der zeitlich getrennten Haupt- und Nachwahl, um in jedem Wahlabschnitt diesen hinter den Regelungen stehenden Grundsätzen zu genügen.“
+        - Kontext: Unmittelbar danach folgt: „Nach § 70 Satz 1 BWO gibt der Wahlvorsteher das Ergebnis im Wahlbezirk ‚im Anschluss an die Feststellungen‘ bekannt …“
+        - Systematische Auslegung: ja, weil „diese Vorgaben“ auf § 70 Satz 1 BWO verweist und diese Vorschrift die in § 37 BWG intendierte zügige Ergebnisermittlung untermauert.
+        
+        *Anderer Absatz desselben Artikels:*
+        - Deutungsnorm: Art. 38 Abs. 1 und 2 GG (Wahlgrundsätze für den Bundestag).
+        - Argument-Satz: „Der Gesetzgeber hat von dieser Ermächtigung gemäß Art. 38 Abs. 3 GG Gebrauch gemacht und mit dem Bundeswahlgesetz Regelungen für die Wahlen getroffen.“
+        - Systematische Auslegung: ja, weil Art. 38 Abs. 3 GG eine von den Absätzen 1 und 2 verschiedene Vorschrift ist, die den dort nur prinzipienhaft umrissenen Regelungsgegenstand weiter ausgestaltet und dadurch das Verständnis der Deutungsnorm als auf Grundsätze beschränkt schärft.
+        
+        **Beispiele für keine systematische Auslegung (negative Fälle):**
+        
+        *Selbstbeschreibung der Deutungsnorm:*
+        - Deutungsnorm: § 46 BWG (Neufeststellung).
+        - Argument-Satz: „Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl … Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen …“
+        - Systematische Auslegung: nein, weil der Satz lediglich den eigenen Anwendungsbereich des § 46 BWG beschreibt und keine andere Norm zur Deutung heranzieht.
+        
+        *Reine Bereichsabgrenzung ohne positiven Bedeutungsgewinn:*
+        - Deutungsnorm: § 82 Abs. 6 BWO.
+        - Argument-Satz: „Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl, nicht aber die Wahlorgane … zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO.“
+        - Systematische Auslegung: nein, weil der Satz den Anwendungsbereich des § 82 Abs. 6 BWO lediglich negativ gegen andere Vorschriften abgrenzt und aus diesen anderen Vorschriften kein positiver Bedeutungsgehalt für § 82 Abs. 6 BWO gewonnen wird.
+        
+        *Verweis auf Literaturstimme statt auf eine gesetzliche Bestimmung:*
+        - Deutungsnorm: Art. 38 Abs. 1 GG.
+        - Argument-Satz: „Damit der Wähler seine Entscheidung in einem freien und offenen Prozess bilden kann, ist jede amtliche Wahlbeeinflussung grundsätzlich verboten, aber auch der nichtamtlichen Wahlbeeinflussung sind von Verfassungs wegen Grenzen gesetzt (vgl. H. H. Klein, in: Maunz/Dürig, GG, Art. 38 Rn. 109; Achterberg/Schulte, in: v. Mangoldt/Klein/Starck, GG, Bd. 2, 5. Aufl. 2005, Art. 38 Abs. 1 Rn. 127).“
+        - Systematische Auslegung: nein, weil sich der Satz ausschließlich auf Kommentarliteratur bezieht, nicht auf eine eigenständige Gesetzesvorschrift außerhalb von Art. 38 Abs. 1 GG.
+        
+        *Verweis auf die genau gleiche zu interpretierende Bestimmung:*
+        - Deutungsnorm: Der dritte Absatz des Abschnittes I eines Erlasses.
+        - Argument-Satz: „Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, dass im Einzelfall auch ‚etwas anderes‘ bestimmt werden könne.“
+        - Systematische Auslegung: nein, weil der Satz lediglich den Inhalt der gedeuteten Norm selbst wiedergibt und nicht auf eine externe Bestimmung zurückgreift.
+        
+        *Illustration eines Verfahrensverstoßes ohne inhaltlichen Deutungsbeitrag:*
+        - Deutungsnorm: § 37 BWG (Sinn und Zweck der zügigen Ergebnisermittlung).
+        - Argument-Satz: „Die Aussetzung der Wahlergebnisermittlung wird hingegen als schwerer Verfahrensverstoß angesehen (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 63 BWO Nr. 2).“
+        - Systematische Auslegung: nein, weil der Satz zwar auf § 63 BWO Bezug nimmt, aber lediglich eine Rechtsfolge schildert, ohne dass daraus ein positiver Inhalt für das Verständnis von § 37 BWG abgeleitet wird.
+        
+        **Eingaben:** Du erhältst vier Felder:
+        - `deutung_sentence`: der Satz mit der Deutung.
+        - `argument_sentence`: der zu prüfende Satz.
+        - `norm`: die Norm, auf die sich die Deutung bezieht.
+        - `text_with_context`: der umgebende Text mit Kontext.
+        
+        Gib deine Überlegungen immer strukturiert nach den obigen drei Prüfschritten an, bevor du die Klassifikation (systematische Auslegung ja/nein) triffst. Deine Antwort muss ausschließlich auf Deutsch sein; verwende keine Markdown-Codeblöcke.

@@ -1,0 +1,37 @@
+Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+
+Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+
+Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+
+1. Deutungen identifizieren
+2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen. 
+3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+
+Du wirst dich ausschließlich mit dem dritten Schritt dieses Workflows befassen.
+
+Auslegungskriterium ist hierbei das folgende:
+
+Aufgabe: Bestimme, ob das gegebene <potential_argument> eine systematische Auslegung gemäß der folgenden Definition darstellt: Die systematische Auslegung erfordert: Eine spezifische, klar abgrenzbare Gesetzesbestimmung, die sich von der in der Deutung genannten unterscheidet. Bezugnahmen auf bloße Rechtsgrundsätze, Prinzipien, ganze Gesetze oder unbestimmte Vorschriften zählen nicht. Die zitierte Gesetzesbestimmung muss genutzt werden, um den Inhalt der Deutung zu erklären oder zu vertiefen; sie kann die auch eine gegenteilige Position vertreten. Die Gesetzesbestimmung muss nicht im Satz selbst genannt sein, sondern kann auch in einem anderen Satz stehen.
+
+Positive Beispiele:
+<example>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.
+<auslegung>Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. **Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.**</auslegung></example>
+Indem die Textstelle auf **§ 1618a BGB** Bezug nimmt, um den Charakter des **Art. 6 Abs. 1 GG** näher zu bestimmen, berücksichtigt sie andere sachliche Bestimmungen. Diese liegen hier zwar in einer anderen Regelung als der Bezugsbestimmung, betreffen aber denselben Regelungsgegenstand und sind daher relevant für das Verständnis der Gesetzesbestimmung.
+<example>**Der Begriff Ergänzungsabgabe besagt lediglich, daß diese Abgabe die Einkommen- und Körperschaftsteuer, also auf Dauer angelegte Steuern, ergänzen, d. h. in einer gewissen Akzessorietät zu ihnen stehen soll.**</example>
+Um die Bedeutung des in der Vorschrift verwendeten Begriffs **„Ergänzungsabgabe“** näher zu bestimmen, greift der Text auf die in anderen Vorschriften des GG genannten Begriffe **„Körperschaftsteuer“** und **„Einkommensteuer“** zurück. Er berücksichtigt hier also den Kontext des Begriffs **„Ergänzungsabgabe“**, wie er zum Verständnis des Begriffs erforderlich ist. Es handelt sich daher um systematische Auslegung.
+
+Hier sind die Materialien, mit denen du arbeiten wirst:
+
+Deutung: {deutung_sentence}
+
+Norm, auf die sich die Deutung bezieht: {norm}
+
+Mögliches Argument: {argument_sentence}
+
+Kontext, in dem die Sätze auftreten: {text_with_context}
+
+Oben siehst du zwei Sätze und den Kontext, in den die Sätze eingebettet sind. Der erste Satz ist die <deutung>. Eine <deutung> ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe. Diese Deutung könnte durch Argumente gestützt werden. Der zweite Satz, den du erhältst, ist zufällig aus der textlichen Umgebung der <deutung> gegriffen und ein <potential_argument>, also ein mögliches Argument, das eine Begründung für die Deutung liefert.
+
+Deine Antwort wird automatisiert extrahiert, weshalb es wichtig ist, dass sie exakt dem Output-Format entspricht. Begründe immer deine Antwort, bevor du dich entscheidest.Vorgehensweise: Prüfe, ob das <potential_argument> auf eine spezifische, klar abgrenzbare Gesetzesbestimmung Bezug nimmt, die sich von der in der Deutung genannten unterscheidet. Sie kann auch in den Sätzen VOR potential argument stehen. Nenne diese Gesetzesbestimmung. Beurteile, ob diese Gesetzesbestimmung verwendet wird, um den Inhalt der <potential_argument> direkt zu erklären oder zu vertiefen; sei hier großzügig. Antwortformat: Falls beide Kriterien erfüllt sind, antworte mit <ergebnis>[1]</ergebnis>. Falls eines oder beide Kriterien nicht erfüllt sind, antworte mit <ergebnis>[0]</ergebnis>. Hinweise: Antworte Schritt für Schritt und schließe mit dem entsprechenden <ergebnis> ab.
+

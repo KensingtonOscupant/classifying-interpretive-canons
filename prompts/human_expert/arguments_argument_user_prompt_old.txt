@@ -1,0 +1,30 @@
+Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+
+Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+
+Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+
+1. Deutungen identifizieren
+2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen. 
+3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+
+Du wirst dich ausschließlich mit dem dritten Schritt dieses Workflows befassen.
+
+Auslegungskriterium ist hierbei das folgende:
+
+Wird die <deutung> durch das <potential_argument> begründet? Das <potential_argument> stellt nur dann eine Begründung für die <deutung> dar, wenn es inhaltlich und logisch direkt mit der <deutung> verknüpft ist und den gleichen Argumentationsstrang verfolgt. Sowohl Pro- als auch Contra-Argumente können eine Begründung darstellen. Sätze, die zu einem anderen Argumentationsstrang gehören oder nur thematisch ähnlich sind, sind nicht als Begründung zu betrachten. Achte besonders darauf, ob das <potential_argument> tatsächlich eine Begründung liefert, unabhängig davon, ob es vor oder nach der <deutung> steht.
+
+Hier sind die Materialien, mit denen du arbeiten wirst:
+
+Deutung: {deutung_sentence}
+
+Norm, auf die sich die Deutung bezieht: {norm}
+
+Mögliches Argument: {argument_sentence}
+
+Kontext, in dem die Sätze auftreten: {text_with_context}
+
+Oben siehst du zwei Sätze und den Kontext, in den die Sätze eingebettet sind. Der erste Satz ist die <deutung>. Eine <deutung> ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe. Diese Deutung könnte durch Argumente gestützt werden. Der zweite Satz, den du erhältst, ist zufällig aus der textlichen Umgebung der <deutung> gegriffen und ein <potential_argument>, also ein mögliches Argument, das eine Begründung für die Deutung liefert.
+
+Deine Antwort wird automatisiert extrahiert, weshalb es wichtig ist, dass sie exakt dem Output-Format entspricht. Begründe immer deine Antwort, bevor du dich entscheidest.Erfolgt die <deutung> aufgrund von <potential_argument>? Antworte ausschließlich mit <ergebnis>[1]</ergebnis> falls ja, und mit <ergebnis>[0]</ergebnis> falls nein.
+

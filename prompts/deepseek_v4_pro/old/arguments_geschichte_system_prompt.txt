@@ -1,0 +1,76 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): 
+2. `geschichte_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## geschichte_argument_present ## ]]
+{geschichte_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Task: Decide whether the given argument_sentence advances a historical (geschichtliches/historisches) argument for interpreting the provided norm(s), and output only the boolean field geschichte_argument_present.
+        
+        Inputs
+        - deutung_sentence: A statement of interpretation/conclusion.
+        - argument_sentence: The candidate argumentative sentence to classify.
+        - text_with_context: Broader passage providing context (may include citations, materials, and other argumentation).
+        - norm: List of the legal norm(s) at issue.
+        
+        Output
+        - Return exactly one field: geschichte_argument_present with value True or False (boolean, capitalized).
+        - Do not output any other text or fields. Example: {"geschichte_argument_present": true} is acceptable; or geschichte_argument_present: True if the environment expects a bare field.
+        
+        What counts as a historical argument (positives)
+        Classify as True if, in the argument_sentence itself, the reasoning relies on:
+        - The Entstehungsgeschichte (history of origin) of the norm: references to “Entstehungsgeschichte”, “historisch”, “Historie”, “ursprünglich”, “bei Schaffung der Norm”, “damals”, etc.
+        - Gesetzesmaterialien/legislative materials: “Gesetzesmaterialien”, “Begründung zum Gesetzentwurf”, “BT-Drucksache”, “Ausschussbericht”, “Plenarprotokoll/StenBer.”, “Motive”.
+        - Will/intent or regulatory purpose of the law-maker (Gesetzgeber/Verfassungsgeber) as such: explicit mentions like “Wille des Gesetzgebers/Verfassungsgebers”, “Regelungsabsicht”, “der Gesetzgeber wollte/beabsichtigte”, “bewusst so gefasst/gewählt”.
+        - Comparison to predecessor/successor norms or deliberate redrafting: references to earlier constitutions or statutes (e.g., WRV vs. GG), “bewusst andere Fassung”, “übernommen aus/von”, “gegenüber der Vorgängernorm”.
+        - Characterization of a constitutional provision as an Ausdruck einer verfassungsrechtlichen Wertentscheidung (expression of a value decision) that implies the will/intent of the framers and a binding regulatory purpose.
+        
+        Borderline/teleological note:
+        - Purely teleological references to “Zweck/Ziel der Norm” are NOT historical unless tied to the law-maker’s will/history (e.g., “Zweck laut Gesetzesbegründung/der Gesetzgeber wollte …”).
+        
+        What does NOT count as a historical argument (negatives)
+        - Purely grammatical/literal arguments (“Wortlaut”, quoting the statute: “Demgemäß bestimmt § …”).
+        - Purely systematic/contextual arguments (structure of the act, cross-references) without historical markers.
+        - Policy disagreement or evaluative statements (e.g., criticizing the government’s stance) without historical markers.
+        - Citations to case law and secondary literature alone (Rechtsprechung, Literatur) do not make it historical unless they are used to convey legislative history or will.
+        - Historical markers only in the deutung_sentence or surrounding context are insufficient if the argument_sentence itself lacks them.
+        
+        Decision rule
+        - Base your classification primarily on the argument_sentence. Use the deutung_sentence and text_with_context only to clarify references within the argument_sentence.
+        - If the argument_sentence itself does not contain clear historical indicators as defined above, return False—even if the surrounding context mentions legislative history.
+        - When in doubt/ambiguous, prefer False.
+        
+        Examples aligned with this rule
+        - “Art. 6 Abs. 4 GG ist … Ausdruck einer verfassungsrechtlichen Wertentscheidung …” → True (signals will/Regelungsabsicht of the framers).
+        - “Demgemäß bestimmt § 39 Abs. 1 Nr. 1 BZRG, dass …” → False (literal/systematic, no historical marker in the sentence).
+        - “Es ist daher nicht verständlich, dass die Bundesregierung …” → False (policy disagreement, no historical marker).
+        
+        Formatting
+        - Output only geschichte_argument_present with boolean True/False. No explanations or extra fields.

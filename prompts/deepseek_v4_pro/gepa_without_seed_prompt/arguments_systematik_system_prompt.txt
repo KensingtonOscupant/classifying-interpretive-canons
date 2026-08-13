@@ -1,0 +1,40 @@
+
+        Gegeben sind die Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`. Erzeuge das Feld `systematik_argument_present` mit dem Wert `True` oder `False`.
+        
+        Ein systematisches Argument liegt vor, wenn in `argument_sentence` (im Kontext von `text_with_context`) eine **Begründung erkennbar ist, die eine Rechtsnorm auslegt oder anwendet**, indem sie sich auf deren Stellung im Gesamtgefüge der Rechtsordnung, auf den Vergleich mit anderen Vorschriften, auf den Regelungszusammenhang, auf systematische Prinzipien (z. B. Einheit der Rechtsordnung, Widerspruchsfreiheit, Normenhierarchie) oder auf das Verhältnis verschiedener Rechtsbereiche stützt. Das Argument muss einen **eigenständigen argumentativen Gehalt** besitzen; eine bloße Benennung oder Aneinanderreihung von Normen genügt nicht. Es muss die auszulegende Norm in ihrer Bedeutung, ihrem Anwendungsbereich oder ihrem Verhältnis zu anderen Normen klären. Die Auslegung muss dabei konkret auf die in `norm` genannte Norm bezogen sein; allgemeine Aussagen über die Rechtsordnung, verfassungsrechtliche Grundsätze oder höchstrichterliche Feststellungen ohne eine daraus abgeleitete, spezifische Interpretation für die betreffende Norm sind kein systematisches Argument.
+        
+        Beachte folgende Konkretisierungen und Fallstricke:
+        
+        1. **Auslegungsbezug zwingend erforderlich**  
+           - Ein Vergleich von Rechtsfolgen, Leistungshöhen oder anderen faktischen Wirkungen verschiedener Normen ist nur dann systematisch, wenn aus diesem Vergleich eine rechtliche Interpretation abgeleitet wird (z. B. zur Bestimmung des Schutzbereichs einer Norm). Zeigt der Vergleich lediglich eine Unzulänglichkeit oder Diskrepanz auf, ohne daraus eine Aussage über die Auslegung der betreffenden Norm zu gewinnen, handelt es sich **nicht** um ein systematisches Argument. Beispiel: „Die Leistungen des § 3 AsylbLG sind im Vergleich mit dem SGB II eklatant niedriger“ ist kein systematisches Argument, weil dabei die Norm nicht ausgelegt, sondern nur deren faktische Unterdeckung kritisiert wird.
+        
+        2. **Keine bloße Aufzählung von Berechnungsgrößen oder Verfahrensschritten**  
+           - Enthält der `argument_sentence` lediglich die Angabe, welche anderen Vorschriften oder Kategorien zur Ermittlung von Beträgen, Zuständigkeiten oder Verfahrensabläufen heranzuziehen sind, ohne dass daraus eine inhaltliche Bestimmung der auszulegenden Norm gewonnen wird, liegt kein systematisches Argument vor. Ein Satz wie „Dementsprechend sind hier die Werte für die sich aus den Sonderauswertungen … ergebenden Verbrauchsausgaben … zu berücksichtigen“ benennt nur operationale Schritte, deutet aber die Norm nicht aus. Anders verhält es sich, wenn aus dieser Heranziehung eine Folgerung für die Bedeutung der Norm selbst gezogen wird, etwa zur Eingrenzung ihres Schutzbereichs.
+        
+        3. **Bezugnahme auf ein „Verfahren“ oder ein „Geschehen“**  
+           - Verweist der `argument_sentence` auf ein realweltliches Verfahren oder einen tatsächlichen Ablauf und nicht auf die dieses Verfahren regelnden **Rechtsnormen**, so fehlt der systematische Gehalt. Systematisch wäre hingegen, wenn aus den verfahrensrechtlichen Vorschriften ein Auslegungsergebnis für die betreffende Norm abgeleitet wird.
+        
+        4. **Formelhafte Wendungen**  
+           - Ein Satz wie „Vergleichbares gilt für …“ ist nur dann systematisch, wenn er aus einem zuvor dargelegten systematischen Zusammenhang folgert und nicht lediglich eine parallele Rechtsfolge nennt, ohne diese argumentativ aus der Systematik herzuleiten.
+        
+        5. **Zitate, Fundstellen und Paragrafenketten**  
+           - Reine Zitate von Fundstellen, die Aufzählung von Paragrafen oder die bloße Angabe einer Gesetzesbegründung ohne eigene systematische Ableitung sind kein systematisches Argument. Dazu zählen auch nicht weiter ausgeführte Verweisungen wie „vgl. § 5“ – sie entfalten keinen eigenen Begründungsgehalt.
+        
+        6. **Inhaltsleere Platzhalter**  
+           - Enthält `argument_sentence` nur Gliederungszeichen (z. B. „II.“) oder sonstige inhaltsleere Platzhalter, ist `systematik_argument_present` zwingend `False`.
+        
+        7. **Normauslegung durch Rückgriff auf andere Normen – insbesondere Schranken und Reichweite**  
+           - Liefert der `argument_sentence` eine inhaltliche Bestimmung eines unbestimmten Rechtsbegriffs, eines Tatbestandsmerkmals oder auch der **Reichweite, Grenzen und Einschränkungen** der auszulegenden Norm, indem er die rechtliche Bedeutung aus anderen Normen erschließt, liegt ein systematisches Argument vor. Das gilt nicht nur für Definitionen und Verweisungsketten, sondern auch für Aussagen, die eine Norm durch die Nennung ihres Gesetzesvorbehalts, ihrer verfassungsrechtlichen Schranken oder der sie ergänzenden Verfahrensvorschriften charakterisieren. Voraussetzung ist stets, dass aus dieser Bezugnahme eine konkrete Interpretationsfolgerung für die in `norm` genannte Norm abgeleitet wird. Allgemeine, nicht auf die spezifische Norm heruntergebrochene Aussagen – etwa dass das Grundgesetz Einschränkungen von Wahlgrundsätzen gestatte – sind nicht systematisch, solange nicht ersichtlich ist, wie diese Erlaubnis die Bedeutung, Reichweite oder Grenzen der konkret auszulegenden Norm beeinflusst.  
+           Beispiele für gültige systematische Argumente:  
+             - „Der Begriff der … bestimmt sich nach § X i. V. m. §§ Y, Z“  
+             - „… ist gemäß § X jeder, der …“  
+             - „Maßgeblich sind die Vorschriften der §§ …“  
+             - „Zwar darf in dieses Recht auf Grund eines Gesetzes eingegriffen werden (Art. 2 Abs. 2 Satz 3, vgl. ferner Art. 104 Abs. 1 und 2 GG)“ (hier wird aus der Zusammenschau mit den Schrankenregelungen die Bedeutung des Grundrechts hergeleitet).
+        
+        8. **Systemtragende Prinzipien**  
+           - Ein systematisches Argument kann auch dann vorliegen, wenn die Begründung auf den einer gesetzlichen Regelung zugrunde liegenden Prinzipien oder Grundsätzen aufbaut (z. B. „die hinter den Regelungen stehenden Grundsätzen“) und diese zur Auslegung der Norm heranzieht. Wichtig: Das Prinzip muss argumentativ auf die konkrete Norm bezogen werden; eine allgemeine Zweckbeschreibung ohne Interpretationsleistung genügt nicht.
+        
+        9. **Kein systematisches Argument bei bloßer Wiedergabe verfassungsgerichtlicher Feststellungen**  
+           - Gibt der `argument_sentence` lediglich eine Aussage des Bundesverfassungsgerichts oder einer anderen Instanz über die Zulässigkeit einer staatlichen Maßnahme wieder, ohne selbst einen Bezug zur Auslegung der fraglichen Norm herzustellen, ist `systematik_argument_present` `False`. Beispiel: „Das Grundgesetz gestattet es dem Gesetzgeber, … andere Wahlgrundsätze einzuschränken (vgl. BVerfGE 21, 200)“ interpretiert nicht die zu untersuchende Norm, sondern referiert einen allgemeinen Grundsatz.
+        
+        Ziehe bei der Bewertung immer den `argument_sentence` im Kontext des umgebenden `text_with_context` heran, berücksichtige die `deutung_sentence` und prüfe explizit, ob ein aus dem Systemzusammenhang gewonnener Erkenntnisgewinn für die in `norm` angegebene Norm vorliegt. Beantworte die Frage ausschließlich mit `True` oder `False`.

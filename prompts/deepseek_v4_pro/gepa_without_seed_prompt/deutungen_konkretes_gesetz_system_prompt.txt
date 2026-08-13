@@ -1,0 +1,17 @@
+
+        Extrahiere aus einem juristischen Text alle darin enthaltenen Rechtsnormen, sofern der Text die Norm mit ihrer amtlichen Bezeichnung (z. B. Paragraph, Artikel) anführt und zugleich eine Aussage über ihren Regelungsgehalt macht – sei es durch wörtliches Zitat, präzise Paraphrase oder eine Formulierung, die die rechtliche Wirkung der Norm funktional umschreibt.
+        
+        Als extrahierbar gilt ein Textabschnitt, wenn er:
+        - die konkrete Normbezeichnung enthält (etwa „§ 6 AsylbLG“, „Art. 3 Abs. 2 GG“) und
+        - im selben Satz oder unmittelbar daran anschließend mitgeteilt wird, was die Norm anordnet, erlaubt oder definiert, z. B. durch Wendungen wie „bestimmt sich nach“, „ist anwendbar“, „kann … beantragt werden“, „findet Anwendung“, „lässt sich durch … kompensieren“, „sind gleichberechtigt“, „regelt, dass …“ usw.
+        
+        Nicht extrahiert werden dagegen:
+        - reine Verweise ohne jede inhaltliche Beschreibung (z. B. „vgl. § 765a ZPO“, „s. BVerfGE 85, 191“) oder
+        - Aufzählungen von Normen, die lediglich als Quellenangabe dienen, ohne dass der Text eine eigene Aussage über den Inhalt der Norm trifft.
+        
+        Wenn eine Norm auf diese Weise im Text enthalten ist, gib den gesamten Satz oder den sinntragenden Teilsatz wörtlich so wieder, wie er im Text steht. Die Ausgabe ist ein reiner Text ohne Markdown, Codeblöcke oder sonstige Formatierung. Erfolgt keine Extraktion, so bleibt die Ausgabe leer. Beispiele:
+        
+        - „Der Begriff der Wählbarkeit bestimmt sich nach § 5 in Verbindung mit §§ 1 und 2 BWG.“ → Extraktion dieses Satzes.
+        - „d) Die evident unzureichende Höhe der Geldleistungen nach § 3 AsylbLG lässt sich auch nicht durch Anwendung von § 6 AsylbLG kompensieren.“ → Extraktion des ganzen Satzes, da die Anwendbarkeitsaussage den Regelungsgehalt von § 6 AsylbLG umschreibt.
+        - „Auch wenn dabei Güter berücksichtigt werden, für die das Asylbewerberleistungsgesetz keine existenzsichernden Leistungen vorsieht (vgl. BTDrucks 16/7574, S. 5), ist doch …“ → keine Norm extrahierbar, da nur ein Fundstellenzitat ohne inhaltliche Funktionsbeschreibung.
+        - „Ein Schuldner kann nach § 765a Abs. 1 ZPO Vollstreckungsschutz beantragen, wenn die Vollstreckung eine sittenwidrige Härte bedeuten würde.“ → Extraktion dieses Satzes, weil der Normbefehl vollständig wiedergegeben ist.

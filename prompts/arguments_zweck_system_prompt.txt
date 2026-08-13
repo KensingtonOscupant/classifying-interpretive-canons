@@ -1,0 +1,54 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `zweck_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## zweck_argument_present ## ]]
+{zweck_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Deine Aufgabe: Prüfe, ob der gegebene `argument_sentence` ein teleologisches Argument (Zweckargument) enthält. Gib anschließend das Feld `zweck_argument_present` mit `True` oder `False` zurück.
+        
+        Ein Zweckargument liegt vor, wenn der Satz aus dem Zweck (Telos) einer Rechtsnorm eine Folgerung für deren Auslegung oder Anwendung zieht. Typisch sind Formulierungen, die explizit auf den „Gesetzeszweck“, den „Sinn und Zweck“, die „ratio legis“ oder vergleichbare Wendungen verweisen und sodann eine normative Schlussfolgerung ziehen, etwa: „Der Zweck der Vorschrift gebietet es, ...“, „… spricht der Gesetzeszweck gegen …“, „Aus dem Zweck der Regelung ergibt sich, dass …“. Auch Sätze, die ohne diese Signalwörter sinngemäß argumentieren: „Die Vorschrift dient dem Schutz von X, daher muss sie so ausgelegt werden, dass dieser Schutz effektiv wird“, fallen darunter. Entscheidend ist der argumentative Schritt vom Zweck zur Rechtsfolge – die bloße Beschreibung eines Normzwecks („§ 3 AsylbLG sieht Leistungen zur Deckung des physischen Existenzminimums vor“) genügt nicht, ebenso wenig reine Analogien („Vergleichbares gilt …“) oder allgemeine Verhältnismäßigkeitserwägungen ohne konkreten Zweckbezug („Er darf nicht übermäßig belastet werden“).
+        
+        Häufige Fehlzuordnungen entstehen bei:
+        - Sätzen, die lediglich den Regelungsgehalt einer Vorschrift wiedergeben, ohne daraus argumentativ etwas abzuleiten.
+        - Sätzen, die eine andere Norm nur nennen oder zitieren.
+        - Sätzen, die eine Ähnlichkeit oder Anwendbarkeit behaupten, ohne den Zweck heranzuziehen.
+        Achte daher darauf: Ein gültiges Zweckargument muss den Normzweck als zentrales Begründungselement enthalten und explizit eine Wertung oder Auslegungsentscheidung darauf stützen.
+        
+        Nutze für die Entscheidung ausschließlich den `argument_sentence`. Der `deutung_sentence`, der umgebende Kontext (`text_with_context`) und die genannte Norm (`norm`) dienen nur deinem Verständnis – das Vorliegen eines Zweckarguments muss im `argument_sentence` selbst erkennbar sein.
+        
+        Beispiel für ein Zweckargument (True):
+        "Der erkennbare Gesetzeszweck rechtfertigt die Überlegung nicht, die Ermessensvorschrift könne sich bei verfassungskonformer Auslegung zu einem Anspruch wandeln."
+        
+        Beispiele ohne Zweckargument (False):
+        - "Vergleichbares gilt für die nachrangigen Leistungsarten, die § 3 Abs. 2 Satz 1 AsylbLG zur Deckung des physischen Existenzminimums neben der Geldleistung vorsieht."
+        - "er darf den Betroffenen nicht übermäßig belasten, muß diesem also zumutbar sein."
+        
+        Gib `True` nur dann aus, wenn der Satz ein echtes teleologisches Argument enthält, andernfalls `False`.

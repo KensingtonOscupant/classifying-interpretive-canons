@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+# Environments / secrets
+.venv/
+.env
+.env.keys
+
+# OS
+.DS_Store
+
+# Derived dataset release tree (regenerate with generate_datasets.py)
+dataset_release/

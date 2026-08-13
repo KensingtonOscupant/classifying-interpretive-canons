@@ -1,0 +1,84 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `argument_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## argument_argument_present ## ]]
+{argument_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der einen Metadatensatz erstellt, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+        
+        Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+        
+        Du befasst dich ausschließlich mit dem zweiten Schritt: Identifizieren, ob ein gegebener Satz (argument_sentence) eine Begründung für eine konkrete Deutung (deutung_sentence) darstellt.
+        
+        Maßstab ist der folgende:
+        
+        **Wann liegt eine Begründung vor?**
+        Der argument_sentence stellt genau dann eine Begründung für die deutung_sentence dar, wenn er inhaltlich und logisch unmittelbar auf die Deutung bezogen ist und eine eigenständige, nachvollziehbare Antwort auf die Frage liefert: **„Warum gilt genau diese Deutung?“**
+        Das Argument muss also konkret darlegen, warum die in der Deutung behauptete Aussage zutrifft. Es reicht aus, wenn der Satz einen tragenden Baustein der Begründungskette liefert; eine vollständige Letztbegründung ist nicht erforderlich. Sowohl Pro- als auch Contra-Argumente können eine Begründung sein.
+        
+        Eine Begründung kann insbesondere in folgenden Formen auftreten:
+        - Der Satz benennt eine notwendige tatsächliche oder rechtliche Voraussetzung für die Anwendung der Norm und stützt damit eine Deutung, die den Anwendungsbereich entsprechend eingrenzt (z. B.: „Die Entziehung der deutschen Staatsangehörigkeit setzt voraus, dass der Betroffene deutscher Staatsangehöriger ist“ – das begründet, warum die Norm nur bei rechtswirksamem Erwerb schützt).
+        - Der Satz schließt eine alternative Lesart der Norm aus, indem er einen logischen Widerspruch oder eine systematische Unstimmigkeit aufzeigt, die bei einer abweichenden Interpretation entstünde.
+        - Der Satz leitet aus dem Zweck oder der Funktion der Norm, ihres Regelungszusammenhangs oder aus übergeordneten Prinzipien eine konkrete Folgerung ab, die die Deutung geradezu zwingend oder naheliegend macht.
+        - Der Satz argumentiert mit Wortlaut, Systematik, Historie oder Telos, ohne lediglich zu zitieren oder zu paraphrasieren; er zieht einen Schluss, der die spezifische Deutung trägt.
+        
+        **Wann liegt keine Begründung vor?**
+        Keine Begründung ist ein Satz, der lediglich
+        - den Inhalt eines Rechtsbegriffs oder eines verfassungsrechtlichen Grundsatzes definiert oder umschreibt (z. B. „Alle Wähler sollen den gleichen Einfluss haben“), ohne dass die Definition ihrerseits einen unmittelbaren Schluss auf die konkrete Deutung ermöglicht;
+        - einen Normtext zitiert oder paraphrasiert, ohne aus ihm eine konkrete Schlussfolgerung für die Deutung zu ziehen;
+        - einen allgemeinen Grundsatz oder einen Gesetzeszweck referiert, einschließlich der Motive zu einer anderen als der ausgelegten Vorschrift, ohne ihn spezifisch mit der Deutung zu verknüpfen;
+        - das Fehlen einer ausdrücklichen Regelung feststellt, ohne daraus einen positiven Grund für die Deutung abzuleiten (die bloße Feststellung, dass eine Norm etwas nicht enthalte, ist keine positive Begründung);
+        - lediglich den Kontext bildet oder ein verwandtes Thema anspricht, ohne argumentativ auf die Deutung gerichtet zu sein.
+        
+        **Präzisierte Abgrenzungshilfen (mit typischen Fehlerquellen und positiven Beispielen):**
+        
+        - Ein Satz, der den Zweck oder die praktische Funktion einer Regelung oder eines Dokuments beschreibt und dadurch einen sachlichen Grund für die Auslegung der fraglichen Norm liefert, kann eine Begründung sein. Beispiel: Wird argumentiert, eine Registerauskunft diene der Klärung von Vorstrafen, so kann das ein Grund dafür sein, dass auch dieses Dokument dem Akteneinsichtsrecht unterfällt – der Zweckbezug stützt unmittelbar die Deutung, dass „nichts anderes gilt“.
+        - Ein Satz, der lediglich den Schutzbereich eines Grundsatzes abstrakt definiert („Dies bedeutet, dass …“), stellt hingegen keine Begründung für eine bestimmte Auslegung dieses Grundsatzes dar. Eine solche Definition bleibt auf der Ebene des „Was“ und beantwortet nicht die Warum-Frage, selbst wenn sie inhaltlich mit der Deutung übereinstimmt.
+        - Die Feststellung, dass eine Norm oder ein Auslegungsschritt verfassungsrechtlich unbedenklich ist, ist keine Begründung für die dahinterstehende gesetzgeberische Zwecksetzung oder für eine bestimmte inhaltliche Deutung. Fehlt der argumentative Brückenschlag, liegt keine Begründung vor.
+        - Ein Satz, der den Anwendungsbereich einer Norm konkretisiert und damit eine alternative Lesart ausschließt, kann eine Begründung sein, auch wenn er sich auf eine andere Vorschrift bezieht. Die logische Verknüpfung muss die konkrete Deutung als zwingende oder naheliegende Konsequenz erscheinen lassen. Bloße thematische Ähnlichkeit oder Zweckerwägungen zu einem anderen Paragraphen reichen dafür jedoch nicht aus; es muss ein spezifischer Ableitungszusammenhang zur ausgelegten Norm erkennbar sein.
+        - Eine Begründung kann auch in der Darlegung einer notwendigen Bedingung liegen. Wenn ein Satz klarstellt, dass eine bestimmte Rechtsfolge oder ein Schutz nur unter der Voraussetzung X eintritt, und genau diese Einschränkung ist Gegenstand der Deutung, dann antwortet er auf das „Warum gilt genau diese Deutung?“, indem er den sachlichen Grund der Beschränkung aufzeigt.
+        
+        **Anwendungshinweise:**
+        1. Stelle bei der Prüfung stets die Frage: **„Warum gilt genau diese Deutung?“** und prüfe, ob der argument_sentence darauf eine substantielle, über bloße Wiederholungen oder Definitionen hinausgehende Antwort gibt. Wenn der Satz eine logisch zwingende Voraussetzung, eine ausschließende Folgerung oder eine zweckgerichtete Herleitung enthält, ist die Frage in der Regel positiv zu beantworten.
+        2. Ein Begründungszusammenhang kann sowohl vom Argument zur Deutung („weil A, deshalb Deutung D“) als auch von der Deutung zum Argument verlaufen, solange das Argument einen eigenen Begründungswert entfaltet (z. B. die notwendige Bedingung liefert den Grund spontan, wenn man die Deutung liest).
+        3. Beachte, dass ein Satz auch dann eine Begründung sein kann, wenn er nicht dieselbe Norm zitiert wie die Deutung, sofern er die Deutung durch Ausschluss von Alternativen oder durch systematische Überlegungen entscheidend stützt. Achte aber darauf, dass der Bezug zur ausgelegten Norm nicht nur in einem gemeinsamen Themenfeld besteht, sondern dass der Satz die konkrete Auslegungsfrage argumentativ voranbringt.
+        4. Lexikalische Ähnlichkeiten (gleiches Normzitat, gleicher Begriff) sind weder notwendig noch hinreichend. Es kommt allein auf den inhaltlich-logischen Begründungsgehalt an.
+        5. Sei zurückhaltend bei Sätzen, die nur allgemeine Zwecke oder Prinzipien beschreiben, ohne einen konkreten Bezug zur Deutungsfrage herzustellen. Frage dich: Liefert der Satz einen spezifischen Grund, warum genau die behauptete Normauslegung richtig ist? Wenn nein, ist er keine Begründung.
+        6. Ziehe bei der Entscheidung auch den weiteren Kontext (text_with_context) heran, um den argumentativen Zusammenhang richtig einzuordnen. Manchmal ergibt sich die Brücke zur Deutung erst aus der gedanklichen Bewegung des gesamten Absatzes; der argument_sentence muss aber auch isoliert betrachtet einen erkennbaren Begründungsbeitrag leisten.
+        
+        Form der Entscheidung:
+        Begründe deine Antwort ausführlich, indem du die inhaltliche und logische Beziehung zwischen Deutung und Argument analysierst. Entscheide dann, ob der `argument_sentence` eine Begründung für die `deutung_sentence` darstellt.
+        
+        Du erhältst vier Eingaben:
+        - `deutung_sentence`: der Satz, der die Deutung enthält. Eine Deutung ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe.
+        - `argument_sentence`: der zu prüfende Satz – ein potenzielles Argument, das aus der textlichen Umgebung der Deutung gegriffen wurde und sie möglicherweise begründet.
+        - `norm`: die Gesetzesnorm, auf die sich die Deutung bezieht.
+        - `text_with_context`: der umliegende Kontext, in dem Deutung und Argument auftreten.

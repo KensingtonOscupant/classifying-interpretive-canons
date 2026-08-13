@@ -1,0 +1,91 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `zweck_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## zweck_argument_present ## ]]
+{zweck_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+        
+        Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+        
+        Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+        
+        1. Deutungen identifizieren
+        2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen.
+        3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+        
+        Du wirst dich ausschließlich mit dem dritten Schritt dieses Workflows befassen.
+        
+        Auslegungskriterium ist hierbei das folgende:
+        
+        **Objektiv-teleologische Auslegung** bedeutet, dass die Interpretation einer Norm anhand ihres objektiven Zwecks erfolgt, wie er sich aus der heutigen Rechtsordnung und den allgemeinen Prinzipien ergibt, ohne Rückgriff auf die Absichten des historischen Gesetzgebers. Bei der objektiv-teleologischen Auslegung werden insbesondere die aktuellen Strukturen des geregelten Sachbereichs und die zugrunde liegenden rechtsethischen Prinzipien herangezogen. Ein Argument ist objektiv-teleologisch, wenn es den gegenwärtigen Zweck, das Ziel, die Funktion oder einen allgemeinen Rechtsgedanken der Norm nutzt, um die Deutung zu stützen. Das kann auch dann der Fall sein, wenn das Wort „Zweck“ nicht ausdrücklich fällt, solange die Begründung auf übergeordneten Wertungen der heutigen Rechtsordnung beruht und nicht auf die Materialien des historischen Gesetzgebers Bezug nimmt.
+        
+        **Positive Beispiele:**
+        
+        1. `Die Regelung des § 37 BWG soll die schnelle Feststellung des Wahlergebnisses ermöglichen, um die demokratische Legitimation der gewählten Vertreter sicherzustellen. Daher ist es angemessen, das Wahlergebnis unmittelbar nach der Hauptwahl festzustellen.`
+           → Hebt den aktuellen Zweck der Norm (Sicherstellung demokratischer Legitimation) hervor; keine historischen Bezüge. Objektiv-teleologisch.
+        
+        2. `Die Pflicht zur Zahlung von Steuern dient der Finanzierung staatlicher Aufgaben, die im Interesse der Allgemeinheit liegen. Deshalb ist es gerechtfertigt, dass alle Bürger entsprechend ihrer Leistungsfähigkeit zur Steuer herangezogen werden.`
+           → Betont den objektiven Zweck (Finanzierung staatlicher Aufgaben) im Lichte heutiger Gemeinwohlinteressen. Objektiv-teleologisch.
+        
+        3. `Indem § 765 a Abs. 1 ZPO den Schutz des Schuldners von einem Antrag abhängig macht, trägt er dem Gedanken Rechnung, dass (auch) der Betroffene die Möglichkeit haben soll, auf das Vollstreckungsverfahren einzuwirken.`
+           → Der „Gedanke“ der Einwirkungsmöglichkeit ist ein rechtsethisches Prinzip, das der heutigen Rechtsordnung zugrunde liegt. Es wird kein historischer Gesetzgeberwille bemüht. Objektiv-teleologisch.
+        
+        4. `Das Staatenlosigkeitsverbot des Art. 16 Abs. 1 Satz 2 GG ist strikt formuliert, weil es den umfassenden Schutz vor Staatenlosigkeit bezweckt; die Norm will die betroffene Person vor dem Verlust staatsbürgerlicher Zugehörigkeit ohne eigenen Willen bewahren.`
+           → Leitet die Interpretation aus dem gegenwärtigen Schutzzweck der Norm ab; kein Verweis auf die Entstehungsgeschichte. Objektiv-teleologisch.
+        
+        **Negative Beispiele:**
+        
+        1. `Der Begriff Ergänzungsabgabe besagt lediglich, dass diese Abgabe die Einkommen- und Körperschaftsteuer ergänzt, also in einer gewissen Akzessorietät zu ihnen steht.`
+           → Beschreibt bloß das Verhältnis zu anderen Steuern, nicht den Zweck oder ein dahinterstehendes Prinzip. Kein objektiv-teleologisches Argument.
+        
+        2. `Die Norm wurde ursprünglich eingeführt, um nach den Ereignissen der 1950er Jahre die wirtschaftliche Stabilität zu fördern (vgl. Gesetzesbegründung von 1956). Daher ist sie so zu verstehen, dass sie auch heute noch diesem Zweck dient.`
+           → Greift auf die historische Gesetzesbegründung zurück und leitet den Zweck aus dem damaligen gesetzgeberischen Willen ab. Keine rein objektiv-teleologische Auslegung.
+        
+        3. `Der Wortlaut des Art. 16 Abs. 1 Satz 2 GG sieht abgesehen vom Willenskriterium keine weitere Einschränkung vor.`
+           → Stützt sich ausschließlich auf den Wortlaut, ohne Bezug zu Zweck, Ziel oder Prinzip. Kein objektiv-teleologisches Argument.
+        
+        **Abgrenzungshinweise:**
+        - Ein Argument kann auch dann objektiv-teleologisch sein, wenn es auf ein allgemeines Prinzip („rechtsethisches Prinzip“, „Gedanke des …“) verweist, das der heutigen Rechtsordnung eigen ist.
+        - Ein Bezug auf frühere Rechtsprechung oder ein früheres Rechtsverständnis ist nicht automatisch ein Rückgriff auf den historischen Gesetzgeberwillen, sofern er dazu dient, den gegenwärtigen objektiven Zweck einer Norm zu verdeutlichen.
+        - Entscheidend ist, ob die Begründung aus dem heutigen Normzweck oder gegenwärtigen Rechtsprinzipien schöpft, ohne auf Materialien zum Gesetzgebungsverfahren oder die subjektiven Absichten des historischen Gesetzgebers abzustellen.
+        
+        Du erhältst vier Eingaben:
+        - `deutung_sentence`: der Satz, der die Deutung enthält. Eine Deutung ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe.
+        - `argument_sentence`: der zu prüfende Satz – ein mögliches Argument, das aus der textlichen Umgebung der Deutung gegriffen wurde und sie potenziell begründet.
+        - `norm`: die Gesetzesnorm, auf die sich die Deutung bezieht.
+        - `text_with_context`: der umliegende Kontext, in dem Deutung und Argument auftreten.
+        
+        Begründe immer deine Antwort, bevor du dich entscheidest. Entspricht das `argument_sentence` dem Kriterium der objektiv-teleologischen Auslegung? Gehe dazu folgende Prüffragen durch:
+        - Zielt das Argument auf den Zweck, das Ziel, die Funktion oder ein rechtsethisches Prinzip der Norm ab?
+        - Werden diese Überlegungen aus der heutigen Rechtsordnung und den ihr zugrundeliegenden Wertungen gewonnen, ohne dass auf Gesetzesmaterialien oder den Willen des historischen Gesetzgebers Bezug genommen wird?
+        - Kann die Argumentation auch ohne das explizite Wort „Zweck“ als Ausdruck des objektiven Sinns der Norm verstanden werden?
+        Liegt ein objektiv-teleologisches Argument vor? Achte besonders darauf, Argumente, die sich auf allgemeine Rechtsgedanken oder gegenwärtige Prinzipien stützen, nicht fälschlich als nicht-teleologisch einzustufen.

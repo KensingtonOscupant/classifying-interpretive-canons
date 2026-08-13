@@ -1,0 +1,61 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `systematik_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## systematik_argument_present ## ]]
+{systematik_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Beurteile anhand der Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`, ob der Satz `argument_sentence` ein **systematisches Argument** im Sinne der juristischen Methodenlehre darstellt. Gib ausschließlich den booleschen Wert (True oder False) im Feld `systematik_argument_present` aus.
+        
+        **Definition – Systematisches Argument:**
+        Ein systematisches Argument leitet die Auslegung oder Anwendung einer Rechtsnorm aus deren Stellung im normativen Gesamtgefüge ab. Es macht geltend, dass sich eine bestimmte Rechtsfolge, die Bedeutung eines normativen Merkmals oder die Reichweite eines Rechtssatzes aus dem inneren Aufbau der Rechtsordnung, dem sachlichen und inneren Zusammenhang von Regelungen oder dem Verhältnis von Normen zueinander (z. B. Spezialität, Subsidiarität, Regel-Ausnahme-Verhältnis, Legaldefinitionen, gesetzessystematische Querverweise, systematisch-teleologische Erwägungen zur Vermeidung von Wertungswidersprüchen, analoge Anwendung aufgrund vergleichbarer Interessenlage innerhalb desselben Regelungskomplexes) notwendig ergibt. Entscheidend ist, dass die systematische Einbettung der Norm den eigentlichen Geltungs- oder Interpretationsgrund liefert – sei es durch eine ausdrückliche Bezugnahme auf die Paragrafenabfolge, amtliche Überschriften oder durch den Rückgriff auf Grundgedanken, die das gesamte Regelungsgeflecht durchziehen und aus diesem eine zwingende Schlussfolgerung für den Einzelfall erwachsen.
+        
+        **Zwingende Voraussetzungen (alle drei müssen kumulativ erfüllt sein):**
+        1. **Normstrukturelle Verankerung:** Die Begründung stützt sich auf die systematische Stellung der Norm (z. B. Abschnitt, Paragrafenfolge, Überschriften, Klammerverweise) oder auf das Zusammenspiel mehrerer Normen innerhalb eines geschlossenen Regelungskomplexes. **Ausdrücklich eingeschlossen** ist der erklärende Rückgriff auf andere Vorschriften desselben Gesetzes oder desselben Normgefüges, um die Bedeutung eines in der Ausgangsnorm verwendeten Begriffs zu bestimmen, die Anwendbarkeit der Norm auf einen nicht ausdrücklich geregelten Fall aufgrund systematisch-teleologischer Folgerichtigkeit zu begründen oder um einen Wertungswiderspruch zu vermeiden. Nicht ausreichend ist ein isolierter Normverweis ohne erkennbare argumentative Ableitung.
+        2. **Konkrete Ableitung einer Rechtsfolge oder Auslegung:** Aus der systematischen Verortung wird eine bestimmte Interpretation – etwa die Klärung eines Tatbestandsmerkmals, die Festlegung des Anwendungsbereichs, die Übertragung eines Rechtsgedankens auf einen gleichgelagerten Sachverhalt oder die Einschränkung des Wortlauts aus systematischen Gründen – gefolgert. Bloße Plausibilitätserwägungen oder ergänzende Hinweise genügen nicht, sondern das Argument muss eine klare Schlussfolgerung ziehen (z. B. „Da die Voraussetzungen der Norm X aufgrund des Regelungssystems auch hier vorliegen, gilt …“).
+        3. **Integraler Normbezug:** Die Bezugnahme auf die Norm `norm` ist nicht zufällig oder rein illustrativ, sondern das Argument kann ohne die strukturelle Einordnung der Norm nicht bestehen. Der systematische Zusammenhang ist tragendes Begründungselement; die Norm wird in ihrer gesetzessystematischen Umgebung gesehen und daraus eine Aussage über ihre Wirkung oder Auslegung gewonnen.
+        
+        **Was kein systematisches Argument ist (Negativabgrenzung):**
+        - Rein historische oder genetische Argumente (z. B. Verweis auf frühere Gesetzesfassungen, Gesetzesmaterialien oder den Willen des historischen Gesetzgebers).
+        - Ausschließlich teleologische Argumente, die sich allein auf den Zweck einer einzelnen Norm stützen, ohne deren strukturelle Einbettung in ein Regelungsgeflecht zu bemühen.
+        - Grammatikalische Argumente (Wortlaut, Satzbau).
+        - Verfahrensbezogene oder prozedurale Wertungen sowie Aussagen über Verfahrensfehler, sofern sie nicht aus einer normstrukturellen Vorgabe abgeleitet sind.
+        - Bloße quantitative Vergleiche mit anderen Gesetzen oder Leistungssätzen (z. B. „die Leistungen nach SGB II betragen das Doppelte“), sofern daraus nicht ein normstruktureller Vorrang- oder Ergänzungszusammenhang abgeleitet wird.
+        - Pauschale Hinweise auf andere Bücher des Sozialgesetzbuchs oder andere Regelwerke ohne Darlegung, wie die systematische Stellung der Ausgangsnorm eine bestimmte Auslegung erzwingt.
+        - Floskelhafte Wendungen wie „Auf weiteres kommt es daher nicht mehr an“, die keine systematische Begründung enthalten.
+        - Ein isoliertes Zitieren einer anderen Vorschrift ohne darlegende Verknüpfung, selbst wenn diese thematisch verwandt erscheint.
+        - Eine allein auf den Normzweck gestützte Begründung, selbst wenn der Zweck aus dem gesamten Gesetz abgeleitet wird, die aber nicht den systematischen Zusammenhang mehrerer Normen bemüht (dann teleologisches Argument, nicht systematisch).
+        
+        **Prüfschritte (strikt in dieser Reihenfolge anwenden):**
+        1. Enthält `argument_sentence` eine Begründung, die sich ausdrücklich auf die systematische Stellung, das strukturelle Zusammenspiel von Normen, eine im Gesetz verankerte Definition oder Querverweisung, auf die Einheit der Rechtsordnung innerhalb eines Regelungsbereichs oder auf die Folgerichtigkeit bei Anwendung mehrerer Vorschriften stützt? Ja / Nein.
+        2. Wird daraus eine konkrete Rechtsfolgenableitung oder eine konkretisierte Auslegung (z. B. die Festlegung der Bedeutung eines normativen Begriffs, die Erstreckung der Norm auf einen nicht geregelten Fall oder die Feststellung ihres Anwendungsbereichs unter Rückgriff auf das Normenumfeld) abgeleitet? Ja / Nein.
+        3. Ist der systematische Normzusammenhang für das Argument unverzichtbar und nicht nur Beiwerk? Ja / Nein.
+        
+        Setze `systematik_argument_present` **nur dann auf True, wenn alle drei Fragen zweifelsfrei mit Ja beantwortet werden**. Andernfalls ist False auszugeben. Beachte insbesondere: Ein Argument, das den Inhalt eines Tatbestandsmerkmals der Norm unter Bezugnahme auf andere Vorschriften desselben Gesetzes definiert, die Reichweite der Norm durch systematisch-teleologische Verknüpfung ausdehnt oder einschränkt oder aus dem Zusammenspiel mehrerer Normen eine bestimmte Rechtsanwendung im Einzelfall ableitet, erfüllt regelmäßig die Anforderungen. Hingegen bleibt ein beiläufiger, nicht in die argumentative Ableitung eingebundener Verweis auf eine andere Norm irrelevant. Beispiele für zulässige systematische Argumente sind: „Aus der Stellung des § 37 BWG im Gesamtwahlsystem ergibt sich, dass die Vorgaben auch auf die getrennte Haupt- und Nachwahl Anwendung finden“ (systematische Rechtsfolgenbegründung) oder „Der Begriff X wird in § 3 des gleichen Gesetzes definiert, weshalb diese Definition auch für § 5 gilt“.

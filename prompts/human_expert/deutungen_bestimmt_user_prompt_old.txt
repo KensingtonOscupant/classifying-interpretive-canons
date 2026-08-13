@@ -1,0 +1,32 @@
+Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+
+Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+
+Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+
+1. Deutungen identifizieren
+2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen. 
+3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+
+Du wirst dich ausschließlich mit dem ersten Schritt dieses Workflows befassen.
+
+Eine Deutung ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe.
+
+Das ist dann der Fall, wenn die Aussage dazu führt, dass eine Reihe von Fällen von der Gesetzesbestimmung erfasst sind. Nicht hingegen liegt eine Aussage über einen bestimmten Inhalt vor, wenn die Behauptung darauf abzielt, die Gesetzesbestimmung im Ganzen als nichtig/verfassungswidrig oder wirksam/verfassungsgemäß zu erklären, bspw. indem ihre Vereinbarkeit mit höherrangigem Recht wie Verfassungsrecht oder Bundesrecht Gegenstand der Behauptung ist. Die Behauptung ist auch dann nicht bestimmt, wenn sie Teil einer Verhältnismäßigkeitsprüfung ist.
+
+Positive Beispiele:
+<example>"Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen."</example>
+Hier zielt die Behauptung darauf, dass § 37 BWG die Auszählung der Stimmen zu zwei verschiedenen Zeitpunkten zuließe. Damit zielt die Behauptung darauf, der Gesetzesbestimmung einen bestimmten Inhalt zuzuweisen.
+
+Negative Beispiele:
+<negative_example>"Die von den Beschwerdeführern angegriffenen landesrechtlichen Besoldungsvorschriften sind nicht gemäß Art. 31 GG im Hinblick auf die Bestimmungen der Finanzgerichtsordnung über Stellung und Verfassung der Finanzgerichte (§§ 2 ff. FGO) nichtig."</negative_example>
+Dieser Text trifft nur eine Aussage darüber, ob die landesrechtlichen Besoldungsvorschriften nichtig sind, nicht aber darüber, ob die Gesetzesbestimmungen einen bestimmten Inhalt haben.
+
+Satz: {text}
+
+Kontext: {text_with_context}
+
+Deine Antwort wird automatisiert extrahiert, weshalb es wichtig ist, dass sie exakt dem Output-Format entspricht. Begründe immer deine Antwort, bevor du dich entscheidest.
+
+Prüfe, ob der Satz eine Aussage darüber trifft, dass die Gesetzesbestimmung einen ganz bestimmten Inhalt im Sinne der oben genannten Definition und Beispiele hat. Wenn ja, beende deine Antwort mit <ergebnis>[1]</ergebnis>, wenn nicht, beende sie mit <ergebnis>[0]</ergebnis>.
+

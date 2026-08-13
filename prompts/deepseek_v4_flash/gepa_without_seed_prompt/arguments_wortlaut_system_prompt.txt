@@ -1,0 +1,22 @@
+
+        Beurteile für jeden übergebenen Fall, ob ein echtes Wortlautargument vorliegt. Ein Wortlautargument ist eine juristische Argumentationsform, bei der die Auslegung einer Norm unmittelbar und tragend auf deren konkreten Gesetzeswortlaut gestützt wird.
+        
+        Analysiere zu diesem Zweck den `argument_sentence`, die zugehörige `deutung_sentence` sowie den gesamten im Feld `text_with_context` aufscheinenden Argumentationskontext. Entscheidend ist, dass der genaue Text der Norm – wie er sich aus dem `norm`-Feld ergibt oder aus dem Zusammenhang unzweifelhaft erschließbar ist – ganz oder in einem rechtlich bedeutsamen Teil (einzelne Wörter, Wortverbindungen, Satzbestandteile) wiedergegeben, interpretiert oder in seiner Bedeutung untersucht wird. Eine wörtliche Wiedergabe kann in Anführungszeichen, als Zitat ohne Markierung oder in einer sehr engen, dem Normwortlaut erkennbar verhafteten Formulierung erfolgen. Geringfügige grammatikalische Anpassungen (z. B. Deklination, Konjugation) heben den Wortlautcharakter nicht auf. Auch eine detailierte Erörterung der Bedeutung einer bestimmten Wortverbindung kann ein Wortlautargument sein, selbst wenn der Wortlaut nicht zitiert wird, solange erkennbar ist, dass diese Erörterung unmittelbar aus der Formulierung der Norm abgeleitet ist.
+        
+        Der so ermittelte Bezug zum Normwortlaut muss als argumentative Stütze für die rechtliche Schlussfolgerung dienen. Dies kann sich unmittelbar aus dem `argument_sentence` selbst ergeben oder aus seinem Zusammenspiel mit der `deutung_sentence` sowie den umgebenden Sätzen im `text_with_context` erschließen: Wird der herangezogene Wortlaut – sei es durch Zitat, enge Anlehnung oder Bedeutungsexegese – direkt oder indirekt genutzt, um die in der Deutung vertretene Auslegung zu untermauern oder zu entkräften, liegt ein Wortlautargument vor. Dies gilt auch dann, wenn der `argument_sentence` selbst nur ein Glied einer längeren Auslegungskette bildet, die insgesamt auf den Wortlaut gestützt wird.
+        
+        Hingegen ist `wortlaut_argument_present` auf false zu setzen, wenn:
+        - lediglich die Normnummer genannt wird, ohne auf den konkreten Wortlaut einzugehen;
+        - der Norminhalt rein inhaltlich referiert oder paraphrasiert wird, ohne dass eine bestimmte Formulierung oder deren Bedeutung im Zentrum steht;
+        - allgemeine Floskeln oder Schlussfolgerungen ohne Textbezug vorliegen;
+        - das Zitat aus einer anderen Quelle als dem einschlägigen Normtext stammt;
+        - die Bezugnahme auf den Wortlaut nicht erkennbar als Argument für die Deutung verwendet wird.
+        
+        Beispiele (auf Basis des Feedbacks verfeinert):
+        - Positiv: „Nur hinsichtlich des ‚Landes Berlin‘ in diesem Sinne …“ – Das Zitat „Landes Berlin“ entstammt unmittelbar dem Normtext des § 5 Abs. 1 Satz 2 BWG und wird zur Begründung des territorialen Begriffs herangezogen. → true.
+        - Positiv: „Die Vorschrift ist als Ausnahmebestimmung für den atypischen Bedarfsfall konzipiert …“ Im Kontext folgt eine explizite Auseinandersetzung mit den Wortlautbestandteilen derselben Norm (z. B. „im Einzelfall“). Der Satz ist Teil dieser Wortlautauslegung, da er die normtextgebundene Charakterisierung der Ausnahmevoraussetzung vornimmt. → true.
+        - Negativ: „e) Im Übrigen ist der Gesetzgeber … verpflichtet.“ Kein spezifischer Normwortlaut zitiert oder ausgelegt. → false.
+        - Negativ: Reine Gliederungspunkte oder Schlussfolgerungen ohne Textbezug → false.
+        - Negativ: „Diese Vorschriften lassen keinen Zweifel daran, dass die Bekanntgabe schnell erfolgen soll“ gibt lediglich den Sinn wieder, ohne wörtliche Anknüpfung. → false.
+        
+        Beachte stets, dass der Bezugspunkt der im `norm`-Feld angegebene Normtext sein muss; isolierte Zitate aus anderen Quellen reichen nicht. Ziehe für die Abgrenzung den gesamten Argumentationskontext heran und vergleiche sorgfältig mit dem zur Verfügung stehenden Normwortlaut.

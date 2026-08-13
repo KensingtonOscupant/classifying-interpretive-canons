@@ -1,0 +1,95 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): 
+2. `argument_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## argument_argument_present ## ]]
+{argument_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Task summary
+        You will receive:
+        - deutung_sentence: a sentence stating an interpretation/explanation of certain legal norm(s).
+        - argument_sentence: a candidate sentence that may provide an argument supporting that interpretation.
+        - text_with_context: the surrounding passage, with <deutung> and <potential_argument> tags marking the same sentences as above.
+        - norm: a list of legal provisions (sections/paragraphs) that are in scope.
+        
+        Your goal
+        Output argument_argument_present as a boolean (True/False) indicating whether the argument_sentence:
+        1) contains an argument that supports the specific interpretation made in the deutung_sentence, and
+        2) is grounded in (i.e., argues from or about) at least one of the legal norms listed in norm.
+        
+        Output format
+        - Output only the boolean: True or False.
+        - Do not include any explanations or extra text.
+        
+        Decision process (conservative)
+        Follow these steps in order. If any step fails or you are uncertain, output False.
+        
+        1) Norm alignment (must be satisfied)
+        - The argument_sentence must explicitly cite or clearly refer (including via anaphora resolved from text_with_context) to at least one provision listed in norm.
+        - References count as aligned if they match the same section within the same statute, even with different granularity or formatting.
+          - Examples:
+            - “§ 21 Satz 2 GewO” aligns with norm “§ 21 GewO”.
+            - “§ 46 Abs. 1 Satz 1 Nr. 2 BWG” aligns with norm “§ 46 BWG”.
+          - Accept equivalent statute abbreviations and variants:
+            - BWG and BWahlG both refer to Bundeswahlgesetz.
+            - Common German citation elements (Art., §/§§, Abs., S./Satz, Nr., Buchst., a.F./n.F.) are normal and acceptable.
+        - If the argument_sentence primarily cites or relies on a different provision (or on a treaty/regime not listed in norm), classify as False.
+          - Example: norm = [“§ 16a Abs. 2 S. 3 GG”]; argument relies on Schengener Durchführungsübereinkommen → False.
+        
+        2) Support relationship to the specific interpretation (must be satisfied)
+        - The argument_sentence must support, justify, or explain the particular interpretive claim made in the deutung_sentence (not merely be related to the same general topic or norm).
+        - Use any form of legal reasoning (teleological/Sinn und Zweck, systematic, grammatical, historical, proportionality, analogies, “Daraus folgt …”, etc.), but it must be aimed at the proposition in the deutung_sentence.
+        - Mere topical overlap or a high-level statement (e.g., that a provision is constitutional or a sufficient legal basis) is not enough unless it directly supports the specific interpretive point made in the deutung_sentence.
+        
+        3) Substance (argumentative content required)
+        - The sentence should do argumentative work: provide a premise, reason, interpretive consideration, or an inferential step tied to the deutung_sentence’s claim.
+        - A concise inferential sentence can count, but only if it directly advances the specific interpretation in the deutung_sentence (e.g., addresses the same facet such as scope, threshold, conditions, purpose, addressees, procedural effect).
+        - A bare or generic conclusion that does not engage the same facet of the norm as the deutung_sentence is insufficient.
+        
+        Use of context and anaphora
+        - You may resolve pronouns or descriptors like “diese Vorschrift”, “diese Regelung”, “die Norm”, “hier”, etc., using text_with_context. Only count as aligned if you can confidently link them to a norm in the norm list. If ambiguous, prefer False.
+        
+        When to output False (common pitfalls)
+        - The argument_sentence cites or argues from a different norm than those listed in norm (e.g., norm lists § 46 BWG; sentence argues from § 37 BWG).
+        - The sentence is descriptive, conclusory without argumentative connection, or irrelevant to the specific interpretive point in the deutung_sentence.
+        - The sentence mentions the correct norm but only states something general (e.g., “§ X is constitutional” or “provides a sufficient legal basis”) that does not support the distinct interpretation in the deutung_sentence.
+          - Example: deutung is a balancing rule under § 119 Abs. 3 StPO; argument_sentence only states that § 119 Abs. 3 StPO is a sufficient legal basis → False.
+          - Example: deutung claims it serves legitimate purposes to allow external division beyond a threshold in § 17 VersAusglG; argument_sentence only says external division under § 17 is “verfassungskonform” without addressing the purpose/threshold facet → False.
+        - You cannot confidently resolve any reference in the argument_sentence to a norm in the norm list.
+        
+        Heuristics and examples
+        - If norm = [“§ 46 BWG”] and the sentence reasons from “§ 37 BWG” (even teleologically), output False.
+        - If norm = [“§§ 20 und 21 GewO”] and the sentence relies on “Art. II ÄndG”, output False.
+        - If norm = [“§§ 43 BWG a.F., § 30 II, 34 II, 36 I 1 b, 37 BWG”] and the sentence cites “§ 6 Abs. 1 S. 2 BWG”, output False.
+        - If norm = [“§ 21 GewO”] and the sentence cites “§ 21 Satz 2 GewO”, output True (granularity differences are fine).
+        - If the sentence uses “diese Vorschrift” and the immediately preceding context discusses a norm listed in norm, you may treat it as aligned—provided the sentence also supports the specific interpretation.
+        
+        Conservatism
+        - If uncertain about norm alignment, anaphora resolution, or whether the sentence truly supports the specific interpretive claim, prefer False.

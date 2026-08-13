@@ -1,0 +1,1124 @@
+[
+  {
+    "id": 1,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.",
+      "argument_start_index": 15266,
+      "argument_end_index": 15461,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 3,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. <potential_argument>Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.</potential_argument> Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43). Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO).",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 2,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie.",
+      "argument_start_index": 14968,
+      "argument_end_index": 15111,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 1,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> <potential_argument>Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie.</potential_argument> Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 3,
+    "row": {
+      "decision_name": "BVerfGE32,273",
+      "deutung_id": "3tDBjYneKo",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte.",
+      "argument_sentence": "Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist.",
+      "argument_start_index": 7391,
+      "argument_end_index": 7601,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 1,
+      "text_with_context": "Danach hat jede Mutter Anspruch auf den Schutz und die Fürsorge der Gemeinschaft. Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht. <deutung>Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte.</deutung> <potential_argument>Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist.</potential_argument> Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist. Es kann hier offenbleiben, ob diese Norm eine Frau nur während der Schwangerschaft schützt oder ob sie darüber hinaus auch einen verfassungsrechtlichen Schutz jeder Frau bedeutet, die Mutter geworden ist.",
+      "norm": [
+        "Art. 6 IV GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Indem darauf abgestellt wird, dass der Wortlaut des Art. 6 IV GG im Vergleich zur Weimarer Reichsverfassung \"bewußt\" eine andere Fassung erhalten hat, wird mit der Regelungsabsicht des Gesetzgebers argumentiert. Damit liegt eine historische Auslegung vor."
+    }
+  },
+  {
+    "id": 4,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "WTrPtzfG6l",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "5",
+      "deutung_sentence": "Diese Auslegung entspricht auch dem Zweck des Erlasses.",
+      "argument_sentence": "Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.",
+      "argument_start_index": 11115,
+      "argument_end_index": 11289,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "5",
+      "relative_position": 1,
+      "text_with_context": "Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig. <deutung>Diese Auslegung entspricht auch dem Zweck des Erlasses.</deutung> <potential_argument>Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.</potential_argument> Dem steht nicht entgegen, daß diese Ausländer mit der Verkündung des Erlasses oder mit ihrem Eintritt in die Wehrmacht deutsche Staatsangehörige werden sollten; der Erwerb der Staatsangehörigkeit wurde mit Rückwirkung auf diese Zeitpunkte festgestellt.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 5,
+    "row": {
+      "decision_name": "BVerfGE62,374",
+      "deutung_id": "79mpBpOiWz",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "14",
+      "deutung_sentence": "Da aber die Besoldungsordnungen der Länder im Aufbau der Besoldungsgruppen den Bundesbesoldungsordnungen entsprechen müssen (vgl. § 20 Abs. 3 BBesG) und somit in ihrer Ausgestaltung diesen angeglichen sind, können die im Bremischen Landesbesoldungsgesetz mit Spiegelstrich von der Amtsbezeichnung abgetrennten Zusätze ebensowenig Teil der Amtsbezeichnung sein wie im Bundesbesoldungsgesetz.",
+      "argument_sentence": "Da aber die Besoldungsordnungen der Länder im Aufbau der Besoldungsgruppen den Bundesbesoldungsordnungen entsprechen müssen (vgl. § 20 Abs. 3 BBesG) und somit in ihrer Ausgestaltung diesen angeglichen sind, können die im Bremischen Landesbesoldungsgesetz mit Spiegelstrich von der Amtsbezeichnung abgetrennten Zusätze ebensowenig Teil der Amtsbezeichnung sein wie im Bundesbesoldungsgesetz.",
+      "argument_start_index": 20846,
+      "argument_end_index": 21236,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "14",
+      "relative_position": 0,
+      "text_with_context": "Sie enthalten lediglich Hinweise auf die Einstufungsvoraussetzungen, so z.B.: \"Lehrer\" - als Leiter einer Grundschule, Hauptschule oder Grund- und Hauptschule mit bis zu 80 Schülern\" - (BesGr. A 12). Zwar enthält die Bremische Landesbesoldungsordnung selbst keine Bestimmung über die Beifügung von Zusätzen. <deutung><potential_argument>Da aber die Besoldungsordnungen der Länder im Aufbau der Besoldungsgruppen den Bundesbesoldungsordnungen entsprechen müssen (vgl. § 20 Abs. 3 BBesG) und somit in ihrer Ausgestaltung diesen angeglichen sind, können die im Bremischen Landesbesoldungsgesetz mit Spiegelstrich von der Amtsbezeichnung abgetrennten Zusätze ebensowenig Teil der Amtsbezeichnung sein wie im Bundesbesoldungsgesetz.</potential_argument></deutung> Das aber bedeutet für den vorliegenden Fall, daß die Beschwerdeführer nur die Amtsbezeichnung \"Lehrer für das Lehramt an öffentlichen Schulen\" zu führen haben. Dem entspricht im übrigen auch die Praxis, die in der Ernennungsurkunde die Beschwerdeführer ohne irgendeinen Zusatz nur als \"Lehrer für das Lehramt an öffentlichen Schulen\" bezeichnet.",
+      "norm": [
+        "die im Bremischen Landesbesoldungsgesetz mit Spiegelstrich von der Amtsbezeichnung abgetrennten Zusätze"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 6,
+    "row": {
+      "decision_name": "BVerfGE32,273",
+      "deutung_id": "E6K9OK8LAi",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Es kann hier offenbleiben, ob diese Norm eine Frau nur während der Schwangerschaft schützt oder ob sie darüber hinaus auch einen verfassungsrechtlichen Schutz jeder Frau bedeutet, die Mutter geworden ist.",
+      "argument_sentence": "Denn wenn der Mutterschutz überhaupt Bedeutung haben soll, dann vor allem für die Zeit der Schwangerschaft, um die es hier allein geht.",
+      "argument_start_index": 8071,
+      "argument_end_index": 8206,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 1,
+      "text_with_context": "Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist. Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist. <deutung>Es kann hier offenbleiben, ob diese Norm eine Frau nur während der Schwangerschaft schützt oder ob sie darüber hinaus auch einen verfassungsrechtlichen Schutz jeder Frau bedeutet, die Mutter geworden ist.</deutung> <potential_argument>Denn wenn der Mutterschutz überhaupt Bedeutung haben soll, dann vor allem für die Zeit der Schwangerschaft, um die es hier allein geht.</potential_argument> Es bedarf keiner abschließenden Prüfung, wie weit der Schutz der Mutter durch den Gesetzgeber verfassungsrechtlich geboten ist. Es kann unterstellt werden, daß Art. 6 Abs. 4 GG den Bestand des Arbeitsverhältnisses einer schwangeren Arbeitnehmerin gewährleistet und den Gesetzgeber anweist, die werdende Mutter gegen den Verlust des Arbeitsplatzes zu schützen.",
+      "norm": [
+        "Art. 6 Abs. 4 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 7,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "oy9jrUpIh1",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.",
+      "argument_sentence": "\"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte.",
+      "argument_start_index": 10335,
+      "argument_end_index": 10590,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": -2,
+      "text_with_context": "Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne. Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen. <potential_argument>\"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte.</potential_argument> Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. <deutung>Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.</deutung> Diese Auslegung entspricht auch dem Zweck des Erlasses. Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 8,
+    "row": {
+      "decision_name": "BVerfGE32,273",
+      "deutung_id": "yxgon87Nk9",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht.",
+      "argument_sentence": "Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist.",
+      "argument_start_index": 7602,
+      "argument_end_index": 7865,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 3,
+      "text_with_context": "1. Die Regelung verstößt nicht gegen Art. 6 Abs. 4 GG. Danach hat jede Mutter Anspruch auf den Schutz und die Fürsorge der Gemeinschaft. <deutung>Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht.</deutung> Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte. Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist. <potential_argument>Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist.</potential_argument> Es kann hier offenbleiben, ob diese Norm eine Frau nur während der Schwangerschaft schützt oder ob sie darüber hinaus auch einen verfassungsrechtlichen Schutz jeder Frau bedeutet, die Mutter geworden ist. Denn wenn der Mutterschutz überhaupt Bedeutung haben soll, dann vor allem für die Zeit der Schwangerschaft, um die es hier allein geht.",
+      "norm": [
+        "Art. 6 Abs. 4 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Art. 6 IV GG wird als \"Ausdruck einer Wertentscheidung\" bezeichnet; dem wohnt ein zielgerichtetes Element inne, das auf eine Regelungsabsicht gerichtet ist. Damit handelt es sich um eine historische Auslegung."
+    }
+  },
+  {
+    "id": 9,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "WTrPtzfG6l",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "5",
+      "deutung_sentence": "Diese Auslegung entspricht auch dem Zweck des Erlasses.",
+      "argument_sentence": "Dem steht nicht entgegen, daß diese Ausländer mit der Verkündung des Erlasses oder mit ihrem Eintritt in die Wehrmacht deutsche Staatsangehörige werden sollten;",
+      "argument_start_index": 11290,
+      "argument_end_index": 11450,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "5",
+      "relative_position": 2,
+      "text_with_context": "Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig. <deutung>Diese Auslegung entspricht auch dem Zweck des Erlasses.</deutung> Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei. <potential_argument>Dem steht nicht entgegen, daß diese Ausländer mit der Verkündung des Erlasses oder mit ihrem Eintritt in die Wehrmacht deutsche Staatsangehörige werden sollten;</potential_argument> der Erwerb der Staatsangehörigkeit wurde mit Rückwirkung auf diese Zeitpunkte festgestellt. Der Runderlaß änderte den Erlaß vom 19. Mai 1943 daher weder ab noch schränkte er ihn ein, wenn in seinem zweiten Absatz bestimmt wurde, daß es zur Geltendmachung der Staatsangehörigkeit \"einer von Fall zu Fall zu treffenden Feststellung des Staatsangehörigkeitserwerbs durch die Einwandererzentralstelle\" bedarf und diese im Einzelfall feststellen kann, daß \"der Staatsangehörigkeitserwerb nicht eingetreten ist\".",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 10,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "oy9jrUpIh1",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.",
+      "argument_sentence": "Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.",
+      "argument_start_index": 10111,
+      "argument_end_index": 10334,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": -3,
+      "text_with_context": "Nach dem Gesamtinhalt des Erlasses, aus dem sich erst sein Sinn und Zweck ergeben, kann ihm aber eine solche Wirkung nicht beigelegt werden. Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne. <potential_argument>Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.</potential_argument> \"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte. Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. <deutung>Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.</deutung> Diese Auslegung entspricht auch dem Zweck des Erlasses. Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 11,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "D-215FHe6F",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.",
+      "argument_sentence": "Der die Briefkontrolle ausübende Richter hat indessen zu berücksichtigen, daß bei einer den Grundrechten und dem Verhältnismäßigkeitsgrundsatz Rechnung tragenden Auslegung von § 119 Abs. 3 StPO Beschränkungen gegenüber Untersuchungsgefangenen nur dann zulässig sind, wenn konkrete Anhaltspunkte für eine Störung der Anstaltsordnung vorliegen (BVerfGE 35, 5 [10]; 42, 234 [236]).",
+      "argument_start_index": 13293,
+      "argument_end_index": 13671,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "4",
+      "relative_position": -2,
+      "text_with_context": "Das Bundesverfassungsgericht hat keine Bedenken, daß § 119 Abs. 3 StPO eine verfassungsrechtlich zureichende gesetzliche Grundlage für Einschränkungen grundrechtlicher Freiheiten des Untersuchungsgefangenen bildet (BVerfGE 35, 311 [316]; st. Rspr.). Es hat entschieden, daß der Briefverkehr eines Untersuchungsgefangenen der richterlichen Kontrolle unterworfen werden kann, um eine Gefährdung der in § 119 Abs. 3 StPO bezeichneten öffentlichen Interessen zu verhindern (BVerfGE 35, 35 [39 f.]). <potential_argument>Der die Briefkontrolle ausübende Richter hat indessen zu berücksichtigen, daß bei einer den Grundrechten und dem Verhältnismäßigkeitsgrundsatz Rechnung tragenden Auslegung von § 119 Abs. 3 StPO Beschränkungen gegenüber Untersuchungsgefangenen nur dann zulässig sind, wenn konkrete Anhaltspunkte für eine Störung der Anstaltsordnung vorliegen (BVerfGE 35, 5 [10]; 42, 234 [236]).</potential_argument> Im Hinblick auf die Bedeutung des Art. 2 Abs. 1 GG als Freiheitsgrundrecht besagt dies für die Briefkontrolle: <deutung>Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.</deutung> Die Auslegung des § 119 Abs. 3 StPO und seine Anwendung auf den einzelnen Fall obliegen in erster Linie den zuständigen Strafgerichten. Das Bundesverfassungsgericht kann hier nur eingreifen, wenn Verfassungsrecht verletzt ist, insbesondere die angegriffene Entscheidung Auslegungsfehler erkennen läßt, die auf einer grundsätzlich unrichtigen Anschauung von der Bedeutung und Reichweite eines Grundrechts beruhen (BVerfGE 18, 85 [92 f.]; st. Rspr.).",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 12,
+    "row": {
+      "decision_name": "BVerfGE62,374",
+      "deutung_id": "bMwj4QxbNs",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "22",
+      "deutung_sentence": "Entsprechend weist die Bundesbesoldungsordnung A auch Ämter aus, die verschiedenen Besoldungsgruppen zugeordnet sind und für die dennoch dieselbe Amtsbezeichnung festgesetzt ist, so z.B.: Konrektor (A 12/A 13), Rektor (A 13/A 14), Realschulrektor (A 14/A15).",
+      "argument_sentence": "In solchen Fällen soll jedoch mit der Ausbringung von zwei verschiedenen Ämtern unter Beibehaltung einer einzigen Amtsbezeichnung ersichtlich nur der Tatsache Rechnung getragen werden, daß bei gleicher Vorbildung und im wesentlichen gleichem schulischen Aufgabenkreis die Belastung und die Verantwortung des Amtsinhabers infolge der Zahl der Schüler, die den Maßstab für den Umfang der zusätzlich anfallenden Verwaltungsarbeit bildet, um soviel höher sind, daß die Einstufung in eine höhere Besoldungsgruppe als gerechtfertigt erscheint.",
+      "argument_start_index": 29353,
+      "argument_end_index": 29890,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "22",
+      "relative_position": 1,
+      "text_with_context": "So müssen die im Sekundarbereich II eingesetzten Stufenlehrer grundsätzlich 23 Stunden Unterricht pro Woche erteilen (§ 6 Abs. 2 des Gesetzes zur Regelung der Unterrichtsverpflichtung für Lehrer an öffentlichen Schulen im Lande Bremen vom 29. März 1982 [GBl. S. 96]), während für Lehrer im Sekundarbereich I die Unterrichtsverpflichtung grundsätzlich 25 Stunden pro Woche (§ 4 Abs. 1) und für Lehrer im Primarbereich 27 Stunden pro Woche (§ 3) beträgt. c) Allerdings bedingen verschiedene Ämter im statusrechtlichen Sinne nicht in jedem Fall auch unterschiedliche Amtsbezeichnungen (vgl. § 19 Abs. 1 BBesG). <deutung>Entsprechend weist die Bundesbesoldungsordnung A auch Ämter aus, die verschiedenen Besoldungsgruppen zugeordnet sind und für die dennoch dieselbe Amtsbezeichnung festgesetzt ist, so z.B.: Konrektor (A 12/A 13), Rektor (A 13/A 14), Realschulrektor (A 14/A15).</deutung> <potential_argument>In solchen Fällen soll jedoch mit der Ausbringung von zwei verschiedenen Ämtern unter Beibehaltung einer einzigen Amtsbezeichnung ersichtlich nur der Tatsache Rechnung getragen werden, daß bei gleicher Vorbildung und im wesentlichen gleichem schulischen Aufgabenkreis die Belastung und die Verantwortung des Amtsinhabers infolge der Zahl der Schüler, die den Maßstab für den Umfang der zusätzlich anfallenden Verwaltungsarbeit bildet, um soviel höher sind, daß die Einstufung in eine höhere Besoldungsgruppe als gerechtfertigt erscheint.</potential_argument> Hat, wie hier, ein Amt jedoch einen qualitativ - also nicht ausschließlich quantitativ (Schülerzahl) - andersartigen Amtsinhalt, ist es zudem noch einer höheren Laufbahngruppe zugeordnet als andere Ämter mit derselben Amtsbezeichnung, so führt jedenfalls in diesen Fällen die Festsetzung einer einheitlichen Amtsbezeichnung zu einer verfassungsrechtlich unzulässigen Vereinheitlichung. Mit dem in Art. 33 Abs. 5 GG als zu beachtendem Strukturprinzip verankerten Leistungsgedanken ist eine solche Einebnung nicht vereinbar, vor allem dann nicht, wenn einer Differenzierung keine durchgreifenden, unüberwindlichen Schwierigkeiten entgegenstehen.",
+      "norm": [
+        "Das Wort \"Konrektor\" in den Abschnitten A12/A13 in der Bundesbesoldungsordnung A",
+        "Das Wort \"Rektor\" in den Abschnitten A13/A14 in der Bundesbesoldungsordnung A",
+        "Das Wort \"Realschuldirektor\" in den Abschnitten A14/A15 in der Bundesbesoldungsordnung A"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 13,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "oy9jrUpIh1",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.",
+      "argument_sentence": "Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne.",
+      "argument_start_index": 9950,
+      "argument_end_index": 10110,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": -4,
+      "text_with_context": "Es trifft zwar zu, daß der Erlaß nach dem Wortlaut der beiden ersten Absätze seines Abschnittes I eine konstitutive Bedeutung für den Erwerb der Staatsangehörigkeit haben könnte. Nach dem Gesamtinhalt des Erlasses, aus dem sich erst sein Sinn und Zweck ergeben, kann ihm aber eine solche Wirkung nicht beigelegt werden. <potential_argument>Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne.</potential_argument> Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen. \"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte. Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. <deutung>Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.</deutung> Diese Auslegung entspricht auch dem Zweck des Erlasses. Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 14,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "D-215FHe6F",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.",
+      "argument_sentence": "Es hat entschieden, daß der Briefverkehr eines Untersuchungsgefangenen der richterlichen Kontrolle unterworfen werden kann, um eine Gefährdung der in § 119 Abs. 3 StPO bezeichneten öffentlichen Interessen zu verhindern (BVerfGE 35, 35 [39 f.]).",
+      "argument_start_index": 13048,
+      "argument_end_index": 13292,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "4",
+      "relative_position": -3,
+      "text_with_context": "Beschränkungen aufgrund von Vorschriften, die formell und materiell der Verfassung gemäß sind, verletzen daher nicht das Grundrecht aus Art. 2 Abs. 1 GG. Das Bundesverfassungsgericht hat keine Bedenken, daß § 119 Abs. 3 StPO eine verfassungsrechtlich zureichende gesetzliche Grundlage für Einschränkungen grundrechtlicher Freiheiten des Untersuchungsgefangenen bildet (BVerfGE 35, 311 [316]; st. Rspr.). <potential_argument>Es hat entschieden, daß der Briefverkehr eines Untersuchungsgefangenen der richterlichen Kontrolle unterworfen werden kann, um eine Gefährdung der in § 119 Abs. 3 StPO bezeichneten öffentlichen Interessen zu verhindern (BVerfGE 35, 35 [39 f.]).</potential_argument> Der die Briefkontrolle ausübende Richter hat indessen zu berücksichtigen, daß bei einer den Grundrechten und dem Verhältnismäßigkeitsgrundsatz Rechnung tragenden Auslegung von § 119 Abs. 3 StPO Beschränkungen gegenüber Untersuchungsgefangenen nur dann zulässig sind, wenn konkrete Anhaltspunkte für eine Störung der Anstaltsordnung vorliegen (BVerfGE 35, 5 [10]; 42, 234 [236]). Im Hinblick auf die Bedeutung des Art. 2 Abs. 1 GG als Freiheitsgrundrecht besagt dies für die Briefkontrolle: <deutung>Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.</deutung> Die Auslegung des § 119 Abs. 3 StPO und seine Anwendung auf den einzelnen Fall obliegen in erster Linie den zuständigen Strafgerichten. Das Bundesverfassungsgericht kann hier nur eingreifen, wenn Verfassungsrecht verletzt ist, insbesondere die angegriffene Entscheidung Auslegungsfehler erkennen läßt, die auf einer grundsätzlich unrichtigen Anschauung von der Bedeutung und Reichweite eines Grundrechts beruhen (BVerfGE 18, 85 [92 f.]; st. Rspr.).",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Es könnte sich um eine historische Auslegung handeln, weil die im Wortlaut festgehaltenen öffentlichen Interessen auch der Regelungsabsicht des Gesetzgebers entsprechen. Dies ließe sich aber für jedes Tatbestandsmerkmal behaupten, damit würde der Begriff der Regelungsabsicht verwässert. Es liegt daher keine historische Auslegung vor."
+    }
+  },
+  {
+    "id": 15,
+    "row": {
+      "decision_name": "BVerfGE37,057",
+      "deutung_id": "LCFcrVZD6I",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.",
+      "argument_sentence": "Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271).",
+      "argument_start_index": 7048,
+      "argument_end_index": 7219,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 2,
+      "text_with_context": "Die Verfassungsbeschwerde ist zu verwerfen. 1. Soweit die Beschwerdeführerin begehrt, daß ihre Zulieferung an die Strafverfolgungsbehörden der DDR und der Vollzug des dort erlassenen Haftbefehls in Westberlin durch das Bundesverfassungsgericht verhindert werden, gilt ihre Verfassungsbeschwerde ersichtlich Maßnahmen von Berliner Behörden oder Gerichten, also Akten der öffentlichen Gewalt des Landes Berlin. <deutung>Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.</deutung> Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500). <potential_argument>Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271).</potential_argument> Der angegriffene Beschluß des Kammergerichts vom 21. Dezember 1973, der sich als Hoheitsakt des Landes Berlin darstellt, läßt sich entgegen der Ansicht der Beschwerdeführerin der öffentlichen Gewalt des Bundes nicht deswegen zurechnen, weil er in den Gründen auf eine Rechtsauffassung Bezug nimmt, die die Bundesregierung in ihrer Stellungnahme gegenüber der Europäischen Kommission für Menschenrechte vertreten hat; denn dieser Umstand ändert nichts daran, daß die Entscheidung von einem unabhängigen Berliner Gericht in eigener Verantwortung getroffen worden ist.",
+      "norm": [
+        "Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416)"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "In Gerichtsentscheidungen mögen zwar auch Erwägungen zur Regelungsabsicht des Gesetzgebers im Wege der historischen Auslegung zum Ausdruck kommen; allein aus dem Umstand, dass Präjudizien zitiert werden, ergibt sich dies aber nicht. Es fehlt auch an einer inhaltlichen Beschreibung, die nähere Auskunft geben könnte: Die Phrase \"hat [...] Rechnung getragen\" ist zu vage. Daher keine historische Auslegung."
+    }
+  },
+  {
+    "id": 16,
+    "row": {
+      "decision_name": "BVerfGE32,273",
+      "deutung_id": "3tDBjYneKo",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte.",
+      "argument_sentence": "Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist.",
+      "argument_start_index": 7602,
+      "argument_end_index": 7865,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 2,
+      "text_with_context": "Danach hat jede Mutter Anspruch auf den Schutz und die Fürsorge der Gemeinschaft. Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht. <deutung>Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte.</deutung> Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist. <potential_argument>Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist.</potential_argument> Es kann hier offenbleiben, ob diese Norm eine Frau nur während der Schwangerschaft schützt oder ob sie darüber hinaus auch einen verfassungsrechtlichen Schutz jeder Frau bedeutet, die Mutter geworden ist. Denn wenn der Mutterschutz überhaupt Bedeutung haben soll, dann vor allem für die Zeit der Schwangerschaft, um die es hier allein geht.",
+      "norm": [
+        "Art. 6 IV GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Art. 6 IV GG wird als \"Ausdruck einer Wertentscheidung\" bezeichnet; dem wohnt ein zielgerichtetes Element inne, das auf eine Regelungsabsicht gerichtet ist. Damit handelt es sich um eine historische Auslegung."
+    }
+  },
+  {
+    "id": 17,
+    "row": {
+      "decision_name": "BVerfGE62,374",
+      "deutung_id": "S8p-o0eN-R",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "18",
+      "deutung_sentence": "Dies korrespondiert mit der nach der Reform des Bremer Schulsystems erfolgten Einteilung des Schulwesens in Stufen oder Bereiche (Primarbereich, Sekundarbereich I, Sekundarbereich II: vgl. § 3 des Bremischen Schulgesetzes - Brem. SchulG - vom 8. Dezember 1981 [GBl. S. 251]), durch die das herkömmliche System von Haupt- und Realschule sowie Gymnasium abgelöst werden soll.",
+      "argument_sentence": "Dies korrespondiert mit der nach der Reform des Bremer Schulsystems erfolgten Einteilung des Schulwesens in Stufen oder Bereiche (Primarbereich, Sekundarbereich I, Sekundarbereich II: vgl. § 3 des Bremischen Schulgesetzes - Brem. SchulG - vom 8. Dezember 1981 [GBl. S. 251]), durch die das herkömmliche System von Haupt- und Realschule sowie Gymnasium abgelöst werden soll.",
+      "argument_start_index": 26258,
+      "argument_end_index": 26631,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "18",
+      "relative_position": 0,
+      "text_with_context": "Im einzelnen ist hierzu zu bemerken: Neben der Lehramtsbefähigung haben in Bremen ausgebildete Lehrer auch die Qualifikation für den gewählten stufenbezogenen Schwerpunkt nachzuweisen (§ 9 Brem. Lehrerausbildungsgesetz). <deutung><potential_argument>Dies korrespondiert mit der nach der Reform des Bremer Schulsystems erfolgten Einteilung des Schulwesens in Stufen oder Bereiche (Primarbereich, Sekundarbereich I, Sekundarbereich II: vgl. § 3 des Bremischen Schulgesetzes - Brem. SchulG - vom 8. Dezember 1981 [GBl. S. 251]), durch die das herkömmliche System von Haupt- und Realschule sowie Gymnasium abgelöst werden soll.</potential_argument></deutung> Für die verschiedenen Bereiche werden unterschiedliche Lernziele vorgegeben. So dient der Unterricht in dem Sekundarbereich I einer wissenschaftlich orientierten Grundausbildung, während der Sekundarbereich II berufsqualifizierende und studienbezogene Bildungsgänge zusammenfaßt (§§ 5, 6 Brem. SchulG).",
+      "norm": [
+        "§ 3 des Bremischen Schulgesetzes"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 18,
+    "row": {
+      "decision_name": "BVerfGE37,057",
+      "deutung_id": "LCFcrVZD6I",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.",
+      "argument_sentence": "denn dieser Umstand ändert nichts daran, daß die Entscheidung von einem unabhängigen Berliner Gericht in eigener Verantwortung getroffen worden ist.",
+      "argument_start_index": 7638,
+      "argument_end_index": 7786,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "3",
+      "relative_position": 4,
+      "text_with_context": "Die Verfassungsbeschwerde ist zu verwerfen. 1. Soweit die Beschwerdeführerin begehrt, daß ihre Zulieferung an die Strafverfolgungsbehörden der DDR und der Vollzug des dort erlassenen Haftbefehls in Westberlin durch das Bundesverfassungsgericht verhindert werden, gilt ihre Verfassungsbeschwerde ersichtlich Maßnahmen von Berliner Behörden oder Gerichten, also Akten der öffentlichen Gewalt des Landes Berlin. <deutung>Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.</deutung> Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500). Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271). Der angegriffene Beschluß des Kammergerichts vom 21. Dezember 1973, der sich als Hoheitsakt des Landes Berlin darstellt, läßt sich entgegen der Ansicht der Beschwerdeführerin der öffentlichen Gewalt des Bundes nicht deswegen zurechnen, weil er in den Gründen auf eine Rechtsauffassung Bezug nimmt, die die Bundesregierung in ihrer Stellungnahme gegenüber der Europäischen Kommission für Menschenrechte vertreten hat; <potential_argument>denn dieser Umstand ändert nichts daran, daß die Entscheidung von einem unabhängigen Berliner Gericht in eigener Verantwortung getroffen worden ist.</potential_argument> Richtete sich die Verfassungsbeschwerde unmittelbar gegen die Stellungnahme der Bundesregierung, so wäre sie schon deshalb unzulässig, weil eine Meinungsäußerung zur Rechtslage kein Akt der öffentlichen Gewalt im Sinne des § 90 Abs. 1 BVerfGG ist (vgl. BVerfGE 3, 162 [172]; 29, 304 [309]). 2. Soweit die Beschwerdeführerin unter Bezugnahme auf die Entscheidung des Bundesverfassungsgerichts über die Verfassungsmäßigkeit des Grundlagenvertrags (BVerfGE 36, 1) die Feststellung beantragt, daß die Bundesregierung verpflichtet sei, geeignete Maßnahmen gegen die Zulieferung und die Haftfortdauer zu treffen, ist ihr Begehren unzulässig.",
+      "norm": [
+        "Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416)"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 19,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "argument_start_index": 15462,
+      "argument_end_index": 15631,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 4,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert. <potential_argument>Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).</potential_argument> Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO). Für die seelische Stabilisierung auch von erwachsenen Familienmitgliedern gewinnt das Eltern-Kind-Verhältnis in Krisensituationen der Persönlichkeit erhöhte Bedeutung.",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Begründet durch eine Bundestagsdrucksache die Erwägungen hinter § 1618a, die hier als systematisches Argument zur Auslegung von Art. 2 Abs. 1 GG ins Feld geführt werden. Fraglich ist, ob diese Vorschrift (§ 52 StPO) auch \"zum Verständnis relevant\" ist. Das BVerfG zieht in seiner Auslegung vorliegend einfaches Recht heran, um eine Verfassungsbestimmung zumindest näher zu beleuchten, indem es den Umstand für erwähnenswert hält, dass \"schon nach der gesetzlichen Ausgestaltung\" eine bestimmte Konzeption vorherrsche. Das einfache Recht kann nicht bindend den Inhalt der Verfassung vorgeben. Gegenstand der vorliegenden Untersuchung ist es aber nicht, die Qualität einer Auslegung zu bewerten, sondern allein nach dem äußeren Erscheinungsbild zu klassifizieren. Das BVerfG hält die Bestimmungen des Unterhaltsrechts hier für relevant zum Verständnis der Ausgestaltung des Art. 2 Abs. 1 GG, andernfalls würde es die Vorschrift nicht erwähnen. Damit liegt eine systematische Auslegung im Sinne dieser Untersuchung vor."
+    }
+  },
+  {
+    "id": 20,
+    "row": {
+      "decision_name": "BVerfGE37,057",
+      "deutung_id": "LCFcrVZD6I",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.",
+      "argument_sentence": "Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500).",
+      "argument_start_index": 6558,
+      "argument_end_index": 7047,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 1,
+      "text_with_context": "Die Verfassungsbeschwerde ist zu verwerfen. 1. Soweit die Beschwerdeführerin begehrt, daß ihre Zulieferung an die Strafverfolgungsbehörden der DDR und der Vollzug des dort erlassenen Haftbefehls in Westberlin durch das Bundesverfassungsgericht verhindert werden, gilt ihre Verfassungsbeschwerde ersichtlich Maßnahmen von Berliner Behörden oder Gerichten, also Akten der öffentlichen Gewalt des Landes Berlin. <deutung>Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.</deutung> <potential_argument>Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500).</potential_argument> Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271). Der angegriffene Beschluß des Kammergerichts vom 21. Dezember 1973, der sich als Hoheitsakt des Landes Berlin darstellt, läßt sich entgegen der Ansicht der Beschwerdeführerin der öffentlichen Gewalt des Bundes nicht deswegen zurechnen, weil er in den Gründen auf eine Rechtsauffassung Bezug nimmt, die die Bundesregierung in ihrer Stellungnahme gegenüber der Europäischen Kommission für Menschenrechte vertreten hat;",
+      "norm": [
+        "Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416)"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Die Erwägung, dass der Vorbehalt fortbesteht und deshalb die in der Deutung beschriebene Wirkung entfalten kann, ergibt sich u.a. aus dem durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500. Beide legen die Regelungsabsicht des Gesetzgebers dar."
+    }
+  },
+  {
+    "id": 21,
+    "row": {
+      "decision_name": "BVerfGE62,374",
+      "deutung_id": "XeUDHJkxKI",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "22",
+      "deutung_sentence": "c) Allerdings bedingen verschiedene Ämter im statusrechtlichen Sinne nicht in jedem Fall auch unterschiedliche Amtsbezeichnungen (vgl. § 19 Abs. 1 BBesG).",
+      "argument_sentence": "In solchen Fällen soll jedoch mit der Ausbringung von zwei verschiedenen Ämtern unter Beibehaltung einer einzigen Amtsbezeichnung ersichtlich nur der Tatsache Rechnung getragen werden, daß bei gleicher Vorbildung und im wesentlichen gleichem schulischen Aufgabenkreis die Belastung und die Verantwortung des Amtsinhabers infolge der Zahl der Schüler, die den Maßstab für den Umfang der zusätzlich anfallenden Verwaltungsarbeit bildet, um soviel höher sind, daß die Einstufung in eine höhere Besoldungsgruppe als gerechtfertigt erscheint.",
+      "argument_start_index": 29353,
+      "argument_end_index": 29890,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "22",
+      "relative_position": 2,
+      "text_with_context": "Hier gibt es nicht - wie der Gedanke des einheitlichen Lehramtes es eigentlich nahegelegt hätte - eine einheitliche Unterrichtsverpflichtung für alle Stufenlehrer, sondern es wird nach der Eigenart der Ämter differenziert. So müssen die im Sekundarbereich II eingesetzten Stufenlehrer grundsätzlich 23 Stunden Unterricht pro Woche erteilen (§ 6 Abs. 2 des Gesetzes zur Regelung der Unterrichtsverpflichtung für Lehrer an öffentlichen Schulen im Lande Bremen vom 29. März 1982 [GBl. S. 96]), während für Lehrer im Sekundarbereich I die Unterrichtsverpflichtung grundsätzlich 25 Stunden pro Woche (§ 4 Abs. 1) und für Lehrer im Primarbereich 27 Stunden pro Woche (§ 3) beträgt. <deutung>c) Allerdings bedingen verschiedene Ämter im statusrechtlichen Sinne nicht in jedem Fall auch unterschiedliche Amtsbezeichnungen (vgl. § 19 Abs. 1 BBesG).</deutung> Entsprechend weist die Bundesbesoldungsordnung A auch Ämter aus, die verschiedenen Besoldungsgruppen zugeordnet sind und für die dennoch dieselbe Amtsbezeichnung festgesetzt ist, so z.B.: Konrektor (A 12/A 13), Rektor (A 13/A 14), Realschulrektor (A 14/A15). <potential_argument>In solchen Fällen soll jedoch mit der Ausbringung von zwei verschiedenen Ämtern unter Beibehaltung einer einzigen Amtsbezeichnung ersichtlich nur der Tatsache Rechnung getragen werden, daß bei gleicher Vorbildung und im wesentlichen gleichem schulischen Aufgabenkreis die Belastung und die Verantwortung des Amtsinhabers infolge der Zahl der Schüler, die den Maßstab für den Umfang der zusätzlich anfallenden Verwaltungsarbeit bildet, um soviel höher sind, daß die Einstufung in eine höhere Besoldungsgruppe als gerechtfertigt erscheint.</potential_argument> Hat, wie hier, ein Amt jedoch einen qualitativ - also nicht ausschließlich quantitativ (Schülerzahl) - andersartigen Amtsinhalt, ist es zudem noch einer höheren Laufbahngruppe zugeordnet als andere Ämter mit derselben Amtsbezeichnung, so führt jedenfalls in diesen Fällen die Festsetzung einer einheitlichen Amtsbezeichnung zu einer verfassungsrechtlich unzulässigen Vereinheitlichung. Mit dem in Art. 33 Abs. 5 GG als zu beachtendem Strukturprinzip verankerten Leistungsgedanken ist eine solche Einebnung nicht vereinbar, vor allem dann nicht, wenn einer Differenzierung keine durchgreifenden, unüberwindlichen Schwierigkeiten entgegenstehen.",
+      "norm": [
+        "§ 19 Abs. 1 BBesG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 22,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "AT4Eg0qhC_",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "In Rechtsprechung und Schrifttum wird die Auffassung vertreten, daß dies auch im Rahmen der Briefkontrolle nach § 119 Abs. 3 StPO zu gelten hat;",
+      "argument_sentence": "denn es ist angesichts der Ähnlichkeit der Ausgangslage bei Durchsuchung und Briefkontrolle nicht einzusehen, daß Briefe, die strafbare Handlungen enthalten, unabhängig von der Frage ihres Ausschlusses von der Beförderung grundsätzlich nicht einstweilen in Beschlag genommen werden dürften.",
+      "argument_start_index": 20712,
+      "argument_end_index": 21002,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "12",
+      "relative_position": 1,
+      "text_with_context": "Bei dieser Sachlage kann die \"Beschlagnahmeanordnung\" nur so verstanden werden, daß der Richter diese über die Voraussetzungen des § 119 Abs. 3 StPO hinausgreifende Maßnahme in sinngemäßer Anwendung des § 108 StPO getroffen hat. Nach dieser Vorschrift sind bei Gelegenheit einer Durchsuchung gefundene Gegenstände, die zwar in keiner Beziehung zu der Untersuchung stehen, aber auf die Verübung einer anderen Straftat hindeuten, unter Benachrichtigung der Staatsanwaltschaft einstweilen in Beschlag zu nehmen. <deutung>In Rechtsprechung und Schrifttum wird die Auffassung vertreten, daß dies auch im Rahmen der Briefkontrolle nach § 119 Abs. 3 StPO zu gelten hat;</deutung> <potential_argument>denn es ist angesichts der Ähnlichkeit der Ausgangslage bei Durchsuchung und Briefkontrolle nicht einzusehen, daß Briefe, die strafbare Handlungen enthalten, unabhängig von der Frage ihres Ausschlusses von der Beförderung grundsätzlich nicht einstweilen in Beschlag genommen werden dürften.</potential_argument> b) Wird der Brief eines Untersuchungsgefangenen, wie hier, in sinngemäßer Anwendung des § 108 StPO sichergestellt und der Staatsanwaltschaft zur weiteren Veranlassung zugeleitet, so kann sich der Betroffene mit dem Ziel der Herausgabe des Briefes an die Staatsanwaltschaft wenden, jederzeit auf Entscheidung des zuständigen Richters antragen (§ 98 Abs. 2 StPO) und gegen eine etwaige Beschlagnahme im Vorverfahren Beschwerde einlegen (§ 304 Abs. 1 StPO). Beruht die spätere Verurteilung des Betroffenen auf der nach seiner Ansicht verfassungswidrigen Verwertung des beschlagnahmten Gegenstandes, so kann er sich gegen sie - nach Erschöpfung des Rechtswegs - mit der Verfassungsbeschwerde wenden.",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 23,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "HH57DB9J_n",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.",
+      "argument_sentence": "Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.",
+      "argument_start_index": 18475,
+      "argument_end_index": 18641,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": -1,
+      "text_with_context": "Im vorliegenden Fall ist nicht auszuschließen, daß das Oberlandesgericht bei der Beurteilung der Frage, ob eine konkrete Gefährdung der Anstaltsordnung durch den Brief zu besorgen war, bei Anwendung des dargelegten verfassungsrechtlichen Maßstabs zu einer anderen rechtlichen Würdigung gelangt wäre. § 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr. <potential_argument>Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.</potential_argument> <deutung>Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.</deutung> 2. Der Beschluß des Oberlandesgerichts behandelt die Frage einer \"Beschlagnahme\" des Briefes weder im Tatbestand noch in den Gründen der Entscheidung. Diese Frage ist auch nicht Gegenstand der gegen den Beschluß erhobenen Verfassungsbeschwerde.",
+      "norm": [
+        "§ 185 StGB"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 24,
+    "row": {
+      "decision_name": "BVerfGE62,374",
+      "deutung_id": "_j-B_fOPua",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "16",
+      "deutung_sentence": "Nichts deutet darauf hin, daß dies lediglich im Blick auf die bundesrechtlichen Rahmenvorschriften (§§ 77, 80 BBesG) geschehen sei.",
+      "argument_sentence": "Die Entstehungsgeschichte des Gesetzes belegt, daß der Landesgesetzgeber sich insoweit durchaus seiner Gestaltungsfreiheit bewußt und auch darauf bedacht war, nicht den Eindruck aufkommen zu lassen, das Amt des Stufenlehrers mit der Befähigung für die Sekundarstufe II sei in seiner Zuordnung zum höheren Dienst nicht genügend von den anderen Ämtern der übrigen Stufenlehrer abgesetzt (vgl. Bremische Bürgerschaft - Prot. 9. Wp., 64. Sitzung vom 13. Juli 1978, S. 4090, 4092).",
+      "argument_start_index": 23603,
+      "argument_end_index": 24079,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "16",
+      "relative_position": 2,
+      "text_with_context": "Folgerichtig hatte deshalb auch der Innenausschuß des Deutschen Bundestages empfohlen, die Zulage künftig in das Grundgehalt einzubeziehen (BTDrucks. VI/1885). Die Regelung der Besoldung der Stufenlehrer durch den bremischen Gesetzgeber weist danach aus, daß er - ungeachtet seines Ziels, ein einheitliches Lehramt zu schaffen - von unterschiedlichen Amtsinhalten ausgegangen ist und daran anknüpfend differenziert hat. <deutung>Nichts deutet darauf hin, daß dies lediglich im Blick auf die bundesrechtlichen Rahmenvorschriften (§§ 77, 80 BBesG) geschehen sei.</deutung> Im Gegenteil: <potential_argument>Die Entstehungsgeschichte des Gesetzes belegt, daß der Landesgesetzgeber sich insoweit durchaus seiner Gestaltungsfreiheit bewußt und auch darauf bedacht war, nicht den Eindruck aufkommen zu lassen, das Amt des Stufenlehrers mit der Befähigung für die Sekundarstufe II sei in seiner Zuordnung zum höheren Dienst nicht genügend von den anderen Ämtern der übrigen Stufenlehrer abgesetzt (vgl. Bremische Bürgerschaft - Prot. 9. Wp., 64. Sitzung vom 13. Juli 1978, S. 4090, 4092).</potential_argument> Diese Differenzierung, der die Verschiedenartigkeit der Ämter der Stufenlehrer in ihrer tatsächlichen Ausgestaltung entspricht, läßt sich nicht mit dem allgemeinen Hinweis relativieren, alle Stufenlehrer hätten im Grunde doch die gleiche Aufgabe, nämlich Unterricht zu erteilen. So kann der Wesensgehalt eines Amtes nicht bestimmt werden.",
+      "norm": [
+        "Art. 1 Nr. 1 a) des Gesetzes zur Änderung des Bremischen Besoldungsgesetzes vom 16.10.1978 (GBl. S. 219) – Einfügung der Amtsbezeichnung ‚Lehrer für das Lehramt an öffentlichen Schulen‘ in BesGr. A 13 nebst Fußnote 2 (ruhegehaltfähige Stellenzulage gem. Art. II § 6 Abs. 4 des 1. BesVNG)"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 25,
+    "row": {
+      "decision_name": "BVerfGE62,374",
+      "deutung_id": "lIn2a-D9Am",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "16",
+      "deutung_sentence": "Die Regelung der Besoldung der Stufenlehrer durch den bremischen Gesetzgeber weist danach aus, daß er - ungeachtet seines Ziels, ein einheitliches Lehramt zu schaffen - von unterschiedlichen Amtsinhalten ausgegangen ist und daran anknüpfend differenziert hat.",
+      "argument_sentence": "Die Entstehungsgeschichte des Gesetzes belegt, daß der Landesgesetzgeber sich insoweit durchaus seiner Gestaltungsfreiheit bewußt und auch darauf bedacht war, nicht den Eindruck aufkommen zu lassen, das Amt des Stufenlehrers mit der Befähigung für die Sekundarstufe II sei in seiner Zuordnung zum höheren Dienst nicht genügend von den anderen Ämtern der übrigen Stufenlehrer abgesetzt (vgl. Bremische Bürgerschaft - Prot. 9. Wp., 64. Sitzung vom 13. Juli 1978, S. 4090, 4092).",
+      "argument_start_index": 23603,
+      "argument_end_index": 24079,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "16",
+      "relative_position": 3,
+      "text_with_context": "Sie knüpft mithin an die herausgehobene statusrechtliche Position des Amtsinhabers an und ist insoweit den Amtszulagen gleichzuerachten, die ebenfalls eng mit dem Amt und dem herausgehobenen Amtsinhalt als solchem verbunden sind und die dazu dienen, dem Gesetzgeber erforderlich erscheinende weitere besoldungsrechtliche Abstufungen zu schaffen (BVerfGE 56, 353 [360]). Folgerichtig hatte deshalb auch der Innenausschuß des Deutschen Bundestages empfohlen, die Zulage künftig in das Grundgehalt einzubeziehen (BTDrucks. VI/1885). <deutung>Die Regelung der Besoldung der Stufenlehrer durch den bremischen Gesetzgeber weist danach aus, daß er - ungeachtet seines Ziels, ein einheitliches Lehramt zu schaffen - von unterschiedlichen Amtsinhalten ausgegangen ist und daran anknüpfend differenziert hat.</deutung> Nichts deutet darauf hin, daß dies lediglich im Blick auf die bundesrechtlichen Rahmenvorschriften (§§ 77, 80 BBesG) geschehen sei. Im Gegenteil: <potential_argument>Die Entstehungsgeschichte des Gesetzes belegt, daß der Landesgesetzgeber sich insoweit durchaus seiner Gestaltungsfreiheit bewußt und auch darauf bedacht war, nicht den Eindruck aufkommen zu lassen, das Amt des Stufenlehrers mit der Befähigung für die Sekundarstufe II sei in seiner Zuordnung zum höheren Dienst nicht genügend von den anderen Ämtern der übrigen Stufenlehrer abgesetzt (vgl. Bremische Bürgerschaft - Prot. 9. Wp., 64. Sitzung vom 13. Juli 1978, S. 4090, 4092).</potential_argument> Diese Differenzierung, der die Verschiedenartigkeit der Ämter der Stufenlehrer in ihrer tatsächlichen Ausgestaltung entspricht, läßt sich nicht mit dem allgemeinen Hinweis relativieren, alle Stufenlehrer hätten im Grunde doch die gleiche Aufgabe, nämlich Unterricht zu erteilen. So kann der Wesensgehalt eines Amtes nicht bestimmt werden.",
+      "norm": [
+        "Art. 1 Nr. 1 a) des Gesetzes zur Änderung des Bremischen Besoldungsgesetzes vom 16.10.1978 (GBl. S. 219) – Einfügung der Amtsbezeichnung ‚Lehrer für das Lehramt an öffentlichen Schulen‘ in BesGr. A 13 nebst Fußnote 2 (ruhegehaltfähige Stellenzulage gem. Art. II § 6 Abs. 4 des 1. BesVNG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "\"vgl. Bremische Bürgerschaft - Prot. 9. Wp., 64. Sitzung vom 13. Juli 1978, S. 4090, 4092).\""
+    }
+  },
+  {
+    "id": 26,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "N-yDg9xthd",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.",
+      "argument_sentence": "\"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte.",
+      "argument_start_index": 10335,
+      "argument_end_index": 10590,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": 1,
+      "text_with_context": "Nach dem Gesamtinhalt des Erlasses, aus dem sich erst sein Sinn und Zweck ergeben, kann ihm aber eine solche Wirkung nicht beigelegt werden. Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne. <deutung>Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.</deutung> <potential_argument>\"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte.</potential_argument> Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 27,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "oRdxLvg3I7",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "argument_sentence": "Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "argument_start_index": 15462,
+      "argument_end_index": 15631,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 0,
+      "text_with_context": "Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert. <deutung><potential_argument>Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).</potential_argument></deutung> Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO). Für die seelische Stabilisierung auch von erwachsenen Familienmitgliedern gewinnt das Eltern-Kind-Verhältnis in Krisensituationen der Persönlichkeit erhöhte Bedeutung.",
+      "norm": [
+        "§ 1618a BGB"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Bundestagsdrucksache"
+    }
+  },
+  {
+    "id": 28,
+    "row": {
+      "decision_name": "BVerfGE32,273",
+      "deutung_id": "yxgon87Nk9",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht.",
+      "argument_sentence": "Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte.",
+      "argument_start_index": 7320,
+      "argument_end_index": 7390,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 1,
+      "text_with_context": "1. Die Regelung verstößt nicht gegen Art. 6 Abs. 4 GG. Danach hat jede Mutter Anspruch auf den Schutz und die Fürsorge der Gemeinschaft. <deutung>Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht.</deutung> <potential_argument>Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte.</potential_argument> Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist. Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist.",
+      "norm": [
+        "Art. 6 Abs. 4 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Die Behauptung allein, dass \"auch die Entstehungsgeschichte\" hierfür spreche ist noch keine Auslegung nach der Entstehungsgeschichte und auch nicht Teil des infolge dessen aufgemachten historischen Arguments, sondern nur eine klarstellende Bemerkung, dass ein solches Argument folgt."
+    }
+  },
+  {
+    "id": 29,
+    "row": {
+      "decision_name": "BVerfGE37,057",
+      "deutung_id": "Ah1vb3XCL3",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500).",
+      "argument_sentence": "Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500).",
+      "argument_start_index": 6558,
+      "argument_end_index": 7047,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 0,
+      "text_with_context": "1. Soweit die Beschwerdeführerin begehrt, daß ihre Zulieferung an die Strafverfolgungsbehörden der DDR und der Vollzug des dort erlassenen Haftbefehls in Westberlin durch das Bundesverfassungsgericht verhindert werden, gilt ihre Verfassungsbeschwerde ersichtlich Maßnahmen von Berliner Behörden oder Gerichten, also Akten der öffentlichen Gewalt des Landes Berlin. Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird. <deutung><potential_argument>Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500).</potential_argument></deutung> Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271). Der angegriffene Beschluß des Kammergerichts vom 21. Dezember 1973, der sich als Hoheitsakt des Landes Berlin darstellt, läßt sich entgegen der Ansicht der Beschwerdeführerin der öffentlichen Gewalt des Bundes nicht deswegen zurechnen, weil er in den Gründen auf eine Rechtsauffassung Bezug nimmt, die die Bundesregierung in ihrer Stellungnahme gegenüber der Europäischen Kommission für Menschenrechte vertreten hat;",
+      "norm": [
+        "Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416)"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Die Erwägung, dass der Vorbehalt fortbesteht und deshalb die in der Deutung beschriebene Wirkung entfalten kann, ergibt sich u.a. aus dem durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500. Beide legen die Regelungsabsicht des Gesetzgebers dar."
+    }
+  },
+  {
+    "id": 30,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "WTrPtzfG6l",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "5",
+      "deutung_sentence": "Diese Auslegung entspricht auch dem Zweck des Erlasses.",
+      "argument_sentence": "der Erwerb der Staatsangehörigkeit wurde mit Rückwirkung auf diese Zeitpunkte festgestellt.",
+      "argument_start_index": 11451,
+      "argument_end_index": 11542,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "5",
+      "relative_position": 3,
+      "text_with_context": "Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig. <deutung>Diese Auslegung entspricht auch dem Zweck des Erlasses.</deutung> Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei. Dem steht nicht entgegen, daß diese Ausländer mit der Verkündung des Erlasses oder mit ihrem Eintritt in die Wehrmacht deutsche Staatsangehörige werden sollten; <potential_argument>der Erwerb der Staatsangehörigkeit wurde mit Rückwirkung auf diese Zeitpunkte festgestellt.</potential_argument> Der Runderlaß änderte den Erlaß vom 19. Mai 1943 daher weder ab noch schränkte er ihn ein, wenn in seinem zweiten Absatz bestimmt wurde, daß es zur Geltendmachung der Staatsangehörigkeit \"einer von Fall zu Fall zu treffenden Feststellung des Staatsangehörigkeitserwerbs durch die Einwandererzentralstelle\" bedarf und diese im Einzelfall feststellen kann, daß \"der Staatsangehörigkeitserwerb nicht eingetreten ist\". Mit dieser Regelung stimmt auch die Handhabung des Erlasses in der Praxis überein.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 31,
+    "row": {
+      "decision_name": "BVerfGE37,057",
+      "deutung_id": "Ah1vb3XCL3",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500).",
+      "argument_sentence": "Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271).",
+      "argument_start_index": 7048,
+      "argument_end_index": 7219,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 1,
+      "text_with_context": "1. Soweit die Beschwerdeführerin begehrt, daß ihre Zulieferung an die Strafverfolgungsbehörden der DDR und der Vollzug des dort erlassenen Haftbefehls in Westberlin durch das Bundesverfassungsgericht verhindert werden, gilt ihre Verfassungsbeschwerde ersichtlich Maßnahmen von Berliner Behörden oder Gerichten, also Akten der öffentlichen Gewalt des Landes Berlin. Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird. <deutung>Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500).</deutung> <potential_argument>Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271).</potential_argument> Der angegriffene Beschluß des Kammergerichts vom 21. Dezember 1973, der sich als Hoheitsakt des Landes Berlin darstellt, läßt sich entgegen der Ansicht der Beschwerdeführerin der öffentlichen Gewalt des Bundes nicht deswegen zurechnen, weil er in den Gründen auf eine Rechtsauffassung Bezug nimmt, die die Bundesregierung in ihrer Stellungnahme gegenüber der Europäischen Kommission für Menschenrechte vertreten hat; denn dieser Umstand ändert nichts daran, daß die Entscheidung von einem unabhängigen Berliner Gericht in eigener Verantwortung getroffen worden ist.",
+      "norm": [
+        "Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416)"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "In Gerichtsentscheidungen mögen zwar auch Erwägungen zur Regelungsabsicht des Gesetzgebers im Wege der historischen Auslegung zum Ausdruck kommen; allein aus dem Umstand, dass Präjudizien zitiert werden, ergibt sich dies aber nicht. Es fehlt auch an einer inhaltlichen Beschreibung, die nähere Auskunft geben könnte: Die Phrase \"hat [...] Rechnung getragen\" ist zu vage. Daher keine historische Auslegung."
+    }
+  },
+  {
+    "id": 32,
+    "row": {
+      "decision_name": "BVerfGE32,273",
+      "deutung_id": "yxgon87Nk9",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht.",
+      "argument_sentence": "Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist.",
+      "argument_start_index": 7391,
+      "argument_end_index": 7601,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "2",
+      "relative_position": 2,
+      "text_with_context": "1. Die Regelung verstößt nicht gegen Art. 6 Abs. 4 GG. Danach hat jede Mutter Anspruch auf den Schutz und die Fürsorge der Gemeinschaft. <deutung>Diese Norm enthält nicht nur einen Programmsatz, sondern einen bindenden Auftrag an den Gesetzgeber, dessen Erfüllung nicht in seinem freien Belieben steht.</deutung> Dafür spricht schon der Wortlaut, aber auch die Entstehungsgeschichte. <potential_argument>Gegenüber Art. 119 Abs. 3 WRV hat Art. 6 Abs. 4 GG bewußt eine andere konkretere Fassung erhalten, wonach der Schutz nicht mehr allgemein auf \"die Mutterschaft\" bezogen, sondern \"jeder Mutter\" zugesprochen ist.</potential_argument> Art. 6 Abs. 4 GG ist ebenso wie Art. 6 Abs. 1 GG (vgl. BVerfGE 6, 55 [76]) und Art. 6 Abs. 5 GG (vgl. BVerfGE 25, 167 [173]) Ausdruck einer verfassungsrechtlichen Wertentscheidung, die für den gesamten Bereich des privaten und öffentlichen Rechts verbindlich ist. Es kann hier offenbleiben, ob diese Norm eine Frau nur während der Schwangerschaft schützt oder ob sie darüber hinaus auch einen verfassungsrechtlichen Schutz jeder Frau bedeutet, die Mutter geworden ist.",
+      "norm": [
+        "Art. 6 Abs. 4 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Indem darauf abgestellt wird, dass der Wortlaut des Art. 6 IV GG im Vergleich zur Weimarer Reichsverfassung \"bewußt\" eine andere Fassung erhalten hat, wird mit der Regelungsabsicht des Gesetzgebers argumentiert. Damit liegt eine historische Auslegung vor."
+    }
+  },
+  {
+    "id": 33,
+    "row": {
+      "decision_name": "BVerfGE37,057",
+      "deutung_id": "LCFcrVZD6I",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "2",
+      "deutung_sentence": "Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.",
+      "argument_sentence": "Der angegriffene Beschluß des Kammergerichts vom 21. Dezember 1973, der sich als Hoheitsakt des Landes Berlin darstellt, läßt sich entgegen der Ansicht der Beschwerdeführerin der öffentlichen Gewalt des Bundes nicht deswegen zurechnen, weil er in den Gründen auf eine Rechtsauffassung Bezug nimmt, die die Bundesregierung in ihrer Stellungnahme gegenüber der Europäischen Kommission für Menschenrechte vertreten hat;",
+      "argument_start_index": 7221,
+      "argument_end_index": 7637,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "3",
+      "relative_position": 3,
+      "text_with_context": "Die Verfassungsbeschwerde ist zu verwerfen. 1. Soweit die Beschwerdeführerin begehrt, daß ihre Zulieferung an die Strafverfolgungsbehörden der DDR und der Vollzug des dort erlassenen Haftbefehls in Westberlin durch das Bundesverfassungsgericht verhindert werden, gilt ihre Verfassungsbeschwerde ersichtlich Maßnahmen von Berliner Behörden oder Gerichten, also Akten der öffentlichen Gewalt des Landes Berlin. <deutung>Solche Entscheidungen unterliegen aber derzeit nicht der verfassungsgerichtlichen Kontrolle, weil die Ausübung der Gerichtsbarkeit des Bundesverfassungsgerichts insoweit durch den in Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416) enthaltenen Berlinvorbehalt beschränkt wird.</deutung> Mit Rücksicht auf die Sonderstellung Berlins ist dieser Vorbehalt trotz Beendigung des Besatzungsregimes durch den Vertrag über die Beziehungen zwischen der Bundesrepublik Deutschland und den Drei Mächten vom 26. Mai 1952/23. Oktober 1954 aufrechterhalten geblieben (vgl. Art. 2 Satz 1 des Vertrages und das durch den Briefwechsel X vom 23. Oktober 1954 bestätigte Schreiben Nr. 1 der drei Hohen Kommissare an den Bundeskanzler vom 26. Mai 1952 - BGBl. 1955 II S. 301, 306, 495, 498, 500). Dem hat das Bundesverfassungsgericht in ständiger Rechtsprechung Rechnung getragen (vgl. BVerfGE 1, 70; 7, 1; 7, 190; 7, 192; 10, 229; 19, 323; 19, 377; 20, 257; 20, 271). <potential_argument>Der angegriffene Beschluß des Kammergerichts vom 21. Dezember 1973, der sich als Hoheitsakt des Landes Berlin darstellt, läßt sich entgegen der Ansicht der Beschwerdeführerin der öffentlichen Gewalt des Bundes nicht deswegen zurechnen, weil er in den Gründen auf eine Rechtsauffassung Bezug nimmt, die die Bundesregierung in ihrer Stellungnahme gegenüber der Europäischen Kommission für Menschenrechte vertreten hat;</potential_argument> denn dieser Umstand ändert nichts daran, daß die Entscheidung von einem unabhängigen Berliner Gericht in eigener Verantwortung getroffen worden ist. Richtete sich die Verfassungsbeschwerde unmittelbar gegen die Stellungnahme der Bundesregierung, so wäre sie schon deshalb unzulässig, weil eine Meinungsäußerung zur Rechtslage kein Akt der öffentlichen Gewalt im Sinne des § 90 Abs. 1 BVerfGG ist (vgl. BVerfGE 3, 162 [172]; 29, 304 [309]).",
+      "norm": [
+        "Nr. 4 des Genehmigungsschreibens der Militärgouverneure zum Grundgesetz vom 12. Mai 1949 (VOBl.BZ S. 416)"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 34,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "N-yDg9xthd",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.",
+      "argument_sentence": "Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde.",
+      "argument_start_index": 10591,
+      "argument_end_index": 10930,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": 2,
+      "text_with_context": "Nach dem Gesamtinhalt des Erlasses, aus dem sich erst sein Sinn und Zweck ergeben, kann ihm aber eine solche Wirkung nicht beigelegt werden. Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne. <deutung>Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.</deutung> \"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte. <potential_argument>Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde.</potential_argument> Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig. Diese Auslegung entspricht auch dem Zweck des Erlasses.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 35,
+    "row": {
+      "decision_name": "BVerfGE32,273",
+      "deutung_id": "Qfin7InBrl",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "3",
+      "deutung_sentence": "Als Vorkehrung gegen den Verlust des Arbeitsplatzes erweist sich schon § 5 Abs. 1 Satz 1 MuSchG, wonach die werdenden Mütter dem Arbeitgeber ihre Schwangerschaft mitteilen sollen, sobald ihnen ihr Zustand bekannt ist.",
+      "argument_sentence": "Verhält sich eine werdende Mutter nach dieser Vorschrift, ist sie schon dadurch vor einer Kündigung geschützt.",
+      "argument_start_index": 10118,
+      "argument_end_index": 10228,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "3",
+      "relative_position": 1,
+      "text_with_context": "Der Gesetzgeber verpflichtet nämlich den Arbeitgeber mit mehr als drei beschäftigten Frauen, einen Abdruck des Mutterschutzgesetzes an geeigneter Stelle zur Einsicht auszulegen oder auszuhängen (§ 18 Abs. 1 MuSchG); damit wird eine gewisse Vorsorge dagegen getroffen, daß Frauen aus Rechtsunkenntnis ihre Rechte aus dem Mutterschutzgesetz nicht geltend machen. <deutung>Als Vorkehrung gegen den Verlust des Arbeitsplatzes erweist sich schon § 5 Abs. 1 Satz 1 MuSchG, wonach die werdenden Mütter dem Arbeitgeber ihre Schwangerschaft mitteilen sollen, sobald ihnen ihr Zustand bekannt ist.</deutung> <potential_argument>Verhält sich eine werdende Mutter nach dieser Vorschrift, ist sie schon dadurch vor einer Kündigung geschützt.</potential_argument> Selbst wenn sie § 5 Abs. 1 Satz 1 MuSchG bis zu einer Kündigung nicht beachtet hat, kann sie die Wirkung der Kündigung noch dadurch abwenden, daß sie die Schwangerschaft innerhalb von zwei Wochen nach Zugang der Kündigung dem Arbeitgeber anzeigt. Demnach ist die Zweiwochenfrist des § 9 Abs. 1 Satz 1 MuSchG jedenfalls dann mit Art. 6 Abs. 4 GG vereinbar, wenn die werdende Mutter wie die Klägerin im Ausgangsverfahren die Schwangerschaft bereits im Zeitpunkt der Kündigung kannte und schuldhaft die Frist des § 9 Abs. 1 Satz 1 MuSchG hat verstreichen lassen.",
+      "norm": [
+        "§ 5 Abs. 1 Satz 1 MuSchG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 36,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "r12E_33HcD",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.",
+      "argument_sentence": "Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.",
+      "argument_start_index": 18642,
+      "argument_end_index": 18853,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 2,
+      "text_with_context": "Das gilt hier auch für die im Strafverfahren festgestellten Charaktereigenschaften, die die Persönlichkeit des Beschwerdeführers prägen, für dessen Verhalten in der Untersuchungshaft, für die Umstände, die ihn Mitglied der Gefangenenmitverantwortung werden ließen, für die persönliche Einstellung zu seiner Tätigkeit dort, die sich in der Art der Ausübung widerspiegeln wird, und möglicherweise auch für den Umstand, daß sich der Beschwerdeführer wegen des Inhalts seines Schreibens später beim Strafkammervorsitzenden entschuldigt hat. Im vorliegenden Fall ist nicht auszuschließen, daß das Oberlandesgericht bei der Beurteilung der Frage, ob eine konkrete Gefährdung der Anstaltsordnung durch den Brief zu besorgen war, bei Anwendung des dargelegten verfassungsrechtlichen Maßstabs zu einer anderen rechtlichen Würdigung gelangt wäre. <deutung>§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.</deutung> Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt. <potential_argument>Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.</potential_argument> 2. Der Beschluß des Oberlandesgerichts behandelt die Frage einer \"Beschlagnahme\" des Briefes weder im Tatbestand noch in den Gründen der Entscheidung. Diese Frage ist auch nicht Gegenstand der gegen den Beschluß erhobenen Verfassungsbeschwerde.",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 37,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "oy9jrUpIh1",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.",
+      "argument_sentence": "Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde.",
+      "argument_start_index": 10591,
+      "argument_end_index": 10930,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": -1,
+      "text_with_context": "Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen. \"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte. <potential_argument>Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde.</potential_argument> <deutung>Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.</deutung> Diese Auslegung entspricht auch dem Zweck des Erlasses. Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 38,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "r12E_33HcD",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.",
+      "argument_sentence": "Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.",
+      "argument_start_index": 18475,
+      "argument_end_index": 18641,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 1,
+      "text_with_context": "Das gilt hier auch für die im Strafverfahren festgestellten Charaktereigenschaften, die die Persönlichkeit des Beschwerdeführers prägen, für dessen Verhalten in der Untersuchungshaft, für die Umstände, die ihn Mitglied der Gefangenenmitverantwortung werden ließen, für die persönliche Einstellung zu seiner Tätigkeit dort, die sich in der Art der Ausübung widerspiegeln wird, und möglicherweise auch für den Umstand, daß sich der Beschwerdeführer wegen des Inhalts seines Schreibens später beim Strafkammervorsitzenden entschuldigt hat. Im vorliegenden Fall ist nicht auszuschließen, daß das Oberlandesgericht bei der Beurteilung der Frage, ob eine konkrete Gefährdung der Anstaltsordnung durch den Brief zu besorgen war, bei Anwendung des dargelegten verfassungsrechtlichen Maßstabs zu einer anderen rechtlichen Würdigung gelangt wäre. <deutung>§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.</deutung> <potential_argument>Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.</potential_argument> Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt. 2. Der Beschluß des Oberlandesgerichts behandelt die Frage einer \"Beschlagnahme\" des Briefes weder im Tatbestand noch in den Gründen der Entscheidung.",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 39,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "-VN7gaV17J",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "1. Art. 16 Abs. 1 Satz 1 GG soll nicht nur nach der Entstehungsgeschichte und seinem Wortlaut, sondern auch nach seinem Sinn verhindern, daß einem deutschen Staatsangehörigen durch hoheitliche Gewalt die Staatsangehörigkeit entzogen wird.",
+      "argument_sentence": "Die Entziehung der deutschen Staatsangehörigkeit setzt aber voraus, daß der Betroffene deutscher Staatsangehöriger ist, d. h. diese Staatsangehörigkeit rechtswirksam erworben hat.",
+      "argument_start_index": 14299,
+      "argument_end_index": 14478,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "13",
+      "relative_position": 1,
+      "text_with_context": "§ 10 StARegG ist jedoch entgegen der Auffassung des vorlegenden Gerichts auch insoweit verfassungsrechtlich nicht zu beanstanden. Die erwähnte Anordnung enthält keine Verletzung des Art. 16 Abs. 1 Satz 1 GG und Art. 3 Abs. 1 GG. <deutung>1. Art. 16 Abs. 1 Satz 1 GG soll nicht nur nach der Entstehungsgeschichte und seinem Wortlaut, sondern auch nach seinem Sinn verhindern, daß einem deutschen Staatsangehörigen durch hoheitliche Gewalt die Staatsangehörigkeit entzogen wird.</deutung> <potential_argument>Die Entziehung der deutschen Staatsangehörigkeit setzt aber voraus, daß der Betroffene deutscher Staatsangehöriger ist, d. h. diese Staatsangehörigkeit rechtswirksam erworben hat.</potential_argument> Das ist bei den Personen, die sich für den Erwerb auf den Erlaß vom 19. Mai 1943 berufen, erst der Fall, wenn ein entsprechender Feststellungsbescheid ergangen ist; die bloße Möglichkeit des Erwerbs der Staatsangehörigkeit steht dem nicht gleich.",
+      "norm": [
+        "Art. 16 Abs. 1 Satz 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 40,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO).",
+      "argument_start_index": 15632,
+      "argument_end_index": 15856,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 5,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert. Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43). <potential_argument>Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO).</potential_argument> Für die seelische Stabilisierung auch von erwachsenen Familienmitgliedern gewinnt das Eltern-Kind-Verhältnis in Krisensituationen der Persönlichkeit erhöhte Bedeutung. Die Familie gewährt den von öffentlicher Kontrolle freien Raum für eine entlastende Selbstdarstellung;",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Schwieriger Fall; das Strafprozessrecht wurde zwar nicht vom das Gesetz erlassenden Gesetzgeber erschaffen, auf den es grundsätzlich ankommt. Gleichzeitig steht der GG-Gesetzgeber in der Tradition des StPO-Gesetzgebers und hat sich dafür entschieden, -- wie auch das restliche Recht aus der Zeit vor dem Zusammentritt des Bundestages --  die StPO gem. Art. 123 I GG weitergelten zu lassen. Die spätere Neufassung hat an den hier relevanten Stellen nichts verändert. Daher liegt es näher, hier eine historische Auslegung anzunehmen. Das Gegenteil wäre mit entsprechender Begründung ebenfalls vertretbar"
+    }
+  }
+]

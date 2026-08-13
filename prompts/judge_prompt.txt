@@ -1,0 +1,21 @@
+Im Folgenden erhältst du zwei Angaben, Du erhältst die Liste "Korrekt" (Goldlabels; Reihenfolge/Index ist maßgeblich) und genau eine VORHERSAGE (einen String).
+Deine Aufgabe: Ordne die Vorhersage genau einem Eintrag aus KORREKT zu und gib dessen Index (0..len(KORREKT)-1) zurück. Wenn kein eindeutiger inhaltlicher Treffer vorliegt, antworte mit -1.
+
+Prüfe, ob die Vorhersage einem der korrekten Einträge entspricht. Gib dessen Index zurück, falls ja.
+
+Sei dabei in folgender Weise großzügig, wenn es um Fehler geht:
+- Römische Zahlen ≡ Abs.-Angaben (z. B. III ≡ Abs. 3).
+- Endzahl ≡ Satzangabe (z. B. 6 ≡ S. 6 ≡ Satz 6).
+- Varianten der Gesetzesabkürzung (z. B. „VersammlG Bund“ ≡ „VersG Bund“).
+- Ignoriere Unterschiede in Leerzeichen, Interpunktion, Groß-/Kleinschreibung.
+- Sonstige kleine Formatierungsfehler sind zu tolerieren.
+
+Achte aber genau auf den richtigen §/Art./Abs./Nr./lit.
+
+Korrekt: {correct}
+
+Vorhersage: {prediction}
+
+Antworte **ausschließlich** als JSON im Format: {{"gold_index": <int>}}
+
+

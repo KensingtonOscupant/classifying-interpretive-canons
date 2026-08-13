@@ -1,0 +1,1122 @@
+[
+  {
+    "id": 1,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>).",
+      "argument_start_index": 39834,
+      "argument_end_index": 39963,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 5,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution. <potential_argument>Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>).</potential_argument> Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind. b) Der Wortlaut des Elterngrundrechts steht einer Anwendung auf zwei Personen gleichen Geschlechts nicht entgegen.",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 2,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "r12E_33HcD",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.",
+      "argument_sentence": "Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.",
+      "argument_start_index": 18642,
+      "argument_end_index": 18853,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 2,
+      "text_with_context": "Das gilt hier auch für die im Strafverfahren festgestellten Charaktereigenschaften, die die Persönlichkeit des Beschwerdeführers prägen, für dessen Verhalten in der Untersuchungshaft, für die Umstände, die ihn Mitglied der Gefangenenmitverantwortung werden ließen, für die persönliche Einstellung zu seiner Tätigkeit dort, die sich in der Art der Ausübung widerspiegeln wird, und möglicherweise auch für den Umstand, daß sich der Beschwerdeführer wegen des Inhalts seines Schreibens später beim Strafkammervorsitzenden entschuldigt hat. Im vorliegenden Fall ist nicht auszuschließen, daß das Oberlandesgericht bei der Beurteilung der Frage, ob eine konkrete Gefährdung der Anstaltsordnung durch den Brief zu besorgen war, bei Anwendung des dargelegten verfassungsrechtlichen Maßstabs zu einer anderen rechtlichen Würdigung gelangt wäre. <deutung>§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.</deutung> Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt. <potential_argument>Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.</potential_argument> 2. Der Beschluß des Oberlandesgerichts behandelt die Frage einer \"Beschlagnahme\" des Briefes weder im Tatbestand noch in den Gründen der Entscheidung. Diese Frage ist auch nicht Gegenstand der gegen den Beschluß erhobenen Verfassungsbeschwerde.",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Legt dar, dass nicht immer beide Tatbestände zugleich erfüllt sein müssen, keine zwangsläufige Verbindung zum Strafrecht."
+    }
+  },
+  {
+    "id": 3,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "K-cKvHV0aq",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "11",
+      "deutung_sentence": "In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu.",
+      "argument_sentence": "Der Bundesminister der Justiz und der Justizminister des Landes Niedersachsen weisen zutreffend darauf hin, daß sie lediglich bezweckt, der unnötigen Verbreitung der Registerauskunft innerhalb der auskunftsberechtigten Behörden entgegenzuwirken.",
+      "argument_start_index": 14546,
+      "argument_end_index": 14791,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "11",
+      "relative_position": 1,
+      "text_with_context": "Das Landgericht verliert eines der Grundanliegen des Bundeszentralregistergesetzes aus den Augen, wenn es meint, aus § 42 BZRG entnehmen zu müssen, daß die Auskünfte auch dann nicht an Dritte weitergegeben werden dürften, wenn dies in der Strafprozeßordnung für die Zwecke eines rechtsstaatlichen Verfahrens vorgesehen ist. Wäre dies allgemein zutreffend, könnten die Vorstrafen des Angeklagten auch nicht im Beisein des Verteidigers oder gar der Öffentlichkeit in der Hauptverhandlung verlesen oder erörtert werden. <deutung>In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu.</deutung> <potential_argument>Der Bundesminister der Justiz und der Justizminister des Landes Niedersachsen weisen zutreffend darauf hin, daß sie lediglich bezweckt, der unnötigen Verbreitung der Registerauskunft innerhalb der auskunftsberechtigten Behörden entgegenzuwirken.</potential_argument> Dies kann mit der wünschenswerten Klarheit auch aus den Gesetzesmaterialien entnommen werden (Schriftlicher Bericht des Sonderausschusses für die Strafrechtsreform, BTDrucks. VI/1550, S. 20; Deutscher Bundestag, 6. Wp., 24. Sitzung des Sonderausschusses für die Strafrechtsreform vom 15. Oktober 1970, StenBer. S. 765 bis 768; vgl. ferner 26. Sitzung vom 5. November 1970, StenBer. S. 798 f.). Für die Weitergabe der Daten an Dritte verbleibt es bei den allgemeinen Verschwiegenheitspflichten der Bediensteten;",
+      "norm": [
+        "§ 42 BZRG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 4,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "argument_start_index": 15462,
+      "argument_end_index": 15631,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 4,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert. <potential_argument>Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).</potential_argument> Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO). Für die seelische Stabilisierung auch von erwachsenen Familienmitgliedern gewinnt das Eltern-Kind-Verhältnis in Krisensituationen der Persönlichkeit erhöhte Bedeutung.",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Teil des vorangegangenen systematischen Arguments"
+    }
+  },
+  {
+    "id": 5,
+    "row": {
+      "decision_name": "BVerfGE17,306",
+      "deutung_id": "S4pPztjI72",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "Der Inhaber der Mitfahrerzentrale macht sich der Beihilfe schuldig.",
+      "argument_sentence": "Der Kraftwagenbesitzer bedürfte zur Mitnahme des ihm von der Mitfahrerzentrale vermittelten Fahrgastes einer Genehmigung, die er aber nicht erhalten kann, weil seine Beförderungsleistung unter keine der im Personenbeförderungsgesetz ausschließlich zugelassenen Formen der entgeltlichen Personenbeförderung mit Kraftfahrzeugen fällt.",
+      "argument_start_index": 13340,
+      "argument_end_index": 13672,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "9",
+      "relative_position": -2,
+      "text_with_context": "Greif, Personenbeförderungsgesetz, 1961 Anm. 11 zu § 1, Anm. 3 zu § 2; Fielitz/Meier/Montigel, PBefG 1961 Anm. 6 zu § 1; Müller, Straßenverkehrsrecht, Erg. Bd. 1962 Anm. 22 zu § 1 PBefG; Bidinger, PBefRecht 1961 Anm. 19 bis 21 zu § 1; Rother, Gewerbearchiv 1964 S. 53; LG Frankfurt a. M. in: Der Personenverkehr 1962, 59; OLG Hamm, NJW 1962, 1207 (1209). Bei der verfassungsrechtlichen Beurteilung muß also davon ausgegangen werden, daß nach dem Personenbeförderungsgesetz folgende Rechtslage besteht: <potential_argument>Der Kraftwagenbesitzer bedürfte zur Mitnahme des ihm von der Mitfahrerzentrale vermittelten Fahrgastes einer Genehmigung, die er aber nicht erhalten kann, weil seine Beförderungsleistung unter keine der im Personenbeförderungsgesetz ausschließlich zugelassenen Formen der entgeltlichen Personenbeförderung mit Kraftfahrzeugen fällt.</potential_argument> Die ohne Genehmigung vorgenommene Beförderung ist somit verboten und nach § 60 Abs. 1 strafbar. <deutung>Der Inhaber der Mitfahrerzentrale macht sich der Beihilfe schuldig.</deutung> II. Das Verbot verletzt Eigentümer und andere Verfügungsberechtigte von Personenkraftwagen in ihrem Grundrecht aus Art. 2 Abs. 1 GG.",
+      "norm": [
+        "§ 60 Abs. 1 PBefG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Es wird auch nicht auf andere Normen als die, die Gegenstand der Deutung ist, konkret Bezug genommen. Daher keine systematischw Auslegung."
+    }
+  },
+  {
+    "id": 6,
+    "row": {
+      "decision_name": "BVerfGE1,070",
+      "deutung_id": "szVoXqJcFe",
+      "ebene1nr_deutung": null,
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.",
+      "argument_sentence": "Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.",
+      "argument_start_index": 4512,
+      "argument_end_index": 4828,
+      "ebene1nr_argument": null,
+      "absatz_id_argument": "7",
+      "relative_position": 0,
+      "text_with_context": "Sinn des Vorbehalts der Militärgouverneure ist es, eine unmittelbare organisatorische Einbeziehung Berlins in die westdeutsche Bundesrepublik mit Rücksicht auf die \"fortdauernde internationale Spannung\" vorerst aufzuschieben (Bundeskanzler Dr. Adenauer in der 13. Sitzung des Bundestags vom 21. Oktober 1949, StenBer. S. 309; vgl. v. Mangoldt, aaO. Art. 23 Anm. 3). Berlin soll nicht durch den Bund regiert werden, die Organe des Bundes sollen ihre Befugnisse nicht auch in Berlin ausüben. <deutung><potential_argument>Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.</potential_argument></deutung> Dieses Ergebnis stimmt auch mit der erwähnten Auslegung von Art. 87 der Berliner Verfassung durch die Berliner Kommandantura in der Anordnung vom 29. August 1950 überein, wenn sie dem Grundgesetz dort den Vorrang gibt, wo seine Anwendung zwecks Vorbeugung eines Konflikts zwischen dem Grundgesetz und der Berliner Verfassung erforderlich ist. Da die Grundrechtsnormen von Grundgesetz und Berliner Verfassung nicht in allem übereinstimmen, ist ein solcher Konflikt stets möglich und dem Grundgesetz in Übereinstimmung mit Art. 87 der Berliner Verfassung insoweit der Vorrang einzuräumen.",
+      "norm": [
+        "Genehmigungsschreiben vom 12. Mai 1949, Ziffer 4"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 7,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "aa) Das Grundgesetz spricht in Art. 6 Abs. 2 Satz 1 GG nicht von Mutter und Vater, sondern von geschlechtlich nicht spezifizierten Eltern.",
+      "argument_start_index": 40269,
+      "argument_end_index": 40407,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "15",
+      "relative_position": 8,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution. Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>). Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind. b) Der Wortlaut des Elterngrundrechts steht einer Anwendung auf zwei Personen gleichen Geschlechts nicht entgegen. <potential_argument>aa) Das Grundgesetz spricht in Art. 6 Abs. 2 Satz 1 GG nicht von Mutter und Vater, sondern von geschlechtlich nicht spezifizierten Eltern.</potential_argument> Damit richtet das Grundgesetz den Blick zwar auf mehrere Elternteile. Eine begriffliche Festlegung auf verschiedengeschlechtliche Elterngemeinschaften folgt daraus jedoch nicht.",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 8,
+    "row": {
+      "decision_name": "BVerfGE17,306",
+      "deutung_id": "57Uv08oPdm",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "5",
+      "deutung_sentence": "es könnte sich nur um \"Gelegenheitsverkehr\" in der Form des \"Mietwagenverkehrs\" handeln, und dessen Merkmale (§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2) sind nicht gegeben.",
+      "argument_sentence": "Der Mitfahrer, der auf einer vom Fahrzeugbesitzer unternommenen Fahrt nur \"mitgenommen\" wird, kann aber nicht, ohne daß dem vernünftigen Wortsinn Gewalt angetan würde, als ein \"Mieter\" angesehen werden, der \"Zweck, Ziel und Ablauf der Fahrt bestimmt\".",
+      "argument_start_index": 12088,
+      "argument_end_index": 12339,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "6",
+      "relative_position": 2,
+      "text_with_context": "Ohne Genehmigung ist die Beförderung des Mitfahrers verboten und strafbar. Nach der Systematik des Gesetzes, die auf dem Prinzip des geschlossenen Kreises der zugelassenen Formen der entgeltlichen Personenbeförderung mit Kraftfahrzeugen beruht, kann aber eine Genehmigung nicht erteilt werden; <deutung>es könnte sich nur um \"Gelegenheitsverkehr\" in der Form des \"Mietwagenverkehrs\" handeln, und dessen Merkmale (§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2) sind nicht gegeben.</deutung> Nach der Definition des § 49 liegt Mietwagenverkehr nur vor, wenn der \"Unternehmer\" (§ 2 Abs. 1 Satz 2) seinen Wagen für eine Fahrt zur Verfügung stellt, deren Zweck, Ziel und Ablauf der Mieter bestimmt. <potential_argument>Der Mitfahrer, der auf einer vom Fahrzeugbesitzer unternommenen Fahrt nur \"mitgenommen\" wird, kann aber nicht, ohne daß dem vernünftigen Wortsinn Gewalt angetan würde, als ein \"Mieter\" angesehen werden, der \"Zweck, Ziel und Ablauf der Fahrt bestimmt\".</potential_argument> Es kommt hinzu, daß § 49 Abs. 2 aus dem Begriff des Mietwagenverkehrs ausdrücklich die Fälle ausschließt, in denen eine Fahrt \"unter Angabe des Fahrtziels\" vermittelt wird; das sind gerade die von den Mitfahrerzentralen vermittelten Fahrten.",
+      "norm": [
+        "§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 9,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "wMilus0SS8",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).",
+      "argument_sentence": "Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird.",
+      "argument_start_index": 11414,
+      "argument_end_index": 11616,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": -2,
+      "text_with_context": "Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes. Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist. <potential_argument>Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird.</potential_argument> Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung. <deutung>Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).</deutung> b) Auch das Landgericht stellt nicht in Abrede, daß derartige Registerauszüge in Ansehung des § 147 StPO dem Akteneinsichtsrecht unterlägen; es glaubt sich aber unter Abkehr vom gefestigten Stand der Meinungen durch Vorschriften des Bundeszentralregistergesetzes gesetzlich gehindert, diesen Zwangsläufigkeiten nachzugeben.",
+      "norm": [
+        "§ 147 Abs. 1 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 10,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts.",
+      "argument_start_index": 39410,
+      "argument_end_index": 39479,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 1,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> <potential_argument>a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts.</potential_argument> Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes.",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 11,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "PYMi0jRhBE",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.",
+      "argument_sentence": "Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung.",
+      "argument_start_index": 11617,
+      "argument_end_index": 11723,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": 3,
+      "text_with_context": "Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten. Für den hiermit bezeichneten Aktenbestand kommt eine Beschränkung des Einsichtsrechts, wie in Rechtsprechung und Literatur anerkannt ist, grundsätzlich nicht in Frage (vgl. BGHSt 30, 131 [138] = NJW 1981, S. 2267 [2268]; OLG Karlsruhe, AnwBl. 1981, S. 18 f.; OLG Koblenz, NJW 1981, S. 1570; Dünnebier in Löwe/Rosenberg, StPO, 23. Aufl., § 147, Rdnrn. 4 und 5; Müller in KMR, 7. Aufl., § 147 StPO, Rdnrn. 3 ff.; ferner Nr. 111 Abs. 5 RiStBV). <deutung>Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.</deutung> Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist. Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird. <potential_argument>Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung.</potential_argument> Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396). b) Auch das Landgericht stellt nicht in Abrede, daß derartige Registerauszüge in Ansehung des § 147 StPO dem Akteneinsichtsrecht unterlägen;",
+      "norm": [
+        "§ 147 I StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 12,
+    "row": {
+      "decision_name": "BVerfGE1,070",
+      "deutung_id": "szVoXqJcFe",
+      "ebene1nr_deutung": null,
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.",
+      "argument_sentence": "Berlin soll nicht durch den Bund regiert werden, die Organe des Bundes sollen ihre Befugnisse nicht auch in Berlin ausüben.",
+      "argument_start_index": 4388,
+      "argument_end_index": 4511,
+      "ebene1nr_argument": null,
+      "absatz_id_argument": "7",
+      "relative_position": -1,
+      "text_with_context": "Für den vorliegenden Fall bedarf es nur der Entscheidung der Frage, ob die Grundrechtsnormen des Bonner Grundgesetzes, deren Verletzung nach § 90 BVerfGG jedermann mit der Verfassungsbeschwerde beim Bundesverfassungsgericht rügen kann, auch in Berlin Geltung beanspruchen. Sinn des Vorbehalts der Militärgouverneure ist es, eine unmittelbare organisatorische Einbeziehung Berlins in die westdeutsche Bundesrepublik mit Rücksicht auf die \"fortdauernde internationale Spannung\" vorerst aufzuschieben (Bundeskanzler Dr. Adenauer in der 13. Sitzung des Bundestags vom 21. Oktober 1949, StenBer. S. 309; vgl. v. Mangoldt, aaO. Art. 23 Anm. 3). <potential_argument>Berlin soll nicht durch den Bund regiert werden, die Organe des Bundes sollen ihre Befugnisse nicht auch in Berlin ausüben.</potential_argument> <deutung>Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.</deutung> Dieses Ergebnis stimmt auch mit der erwähnten Auslegung von Art. 87 der Berliner Verfassung durch die Berliner Kommandantura in der Anordnung vom 29. August 1950 überein, wenn sie dem Grundgesetz dort den Vorrang gibt, wo seine Anwendung zwecks Vorbeugung eines Konflikts zwischen dem Grundgesetz und der Berliner Verfassung erforderlich ist. Da die Grundrechtsnormen von Grundgesetz und Berliner Verfassung nicht in allem übereinstimmen, ist ein solcher Konflikt stets möglich und dem Grundgesetz in Übereinstimmung mit Art. 87 der Berliner Verfassung insoweit der Vorrang einzuräumen.",
+      "norm": [
+        "Genehmigungsschreiben vom 12. Mai 1949, Ziffer 4"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 13,
+    "row": {
+      "decision_name": "BVerfGE64,389",
+      "deutung_id": "JKWZ1WA1yf",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Der eindeutige Wortlaut dieser Vorschrift zwingt zu dem Gegenschluß, daß vor Ablauf der Anmeldefrist die tatsächliche Gewalt über die anmeldepflichtige Waffe noch ausgeübt werden durfte, mithin nicht verboten war.",
+      "argument_sentence": "Nach Ablauf dieser Frist hätte er die tatsächliche Gewalt über die Waffe ohne erfolgte Anmeldung gemäß § 59 Abs. 4 Satz 1 WaffG \"nicht mehr\" ausüben dürfen.",
+      "argument_start_index": 11702,
+      "argument_end_index": 11858,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "12",
+      "relative_position": -1,
+      "text_with_context": "Dieses Verhalten war nach eindeutiger Rechtslage nicht verboten, geschweige denn strafbedroht. aa) Den Beschwerdeführer traf mit Inkrafttreten des Waffengesetzes nach § 59 Abs. 3 WaffG die Pflicht, die Pistole, die er nach der gemäß § 61 Abs. 1 Nr. 2 WaffG außer Kraft getretenen Vorschrift des § 12 Nr. 7 RWG legal erworben hatte, der zuständigen Behörde innerhalb von sechs Monaten, also bis 30. Juni 1973, anzumelden (vgl. Potrykus, Waffenrecht, 3. Aufl., 1973, § 59 WaffG, Anm. 2; Apel, Waffenrecht, 1. Aufl., 1973, § 59 WaffG, Anm. 2). <potential_argument>Nach Ablauf dieser Frist hätte er die tatsächliche Gewalt über die Waffe ohne erfolgte Anmeldung gemäß § 59 Abs. 4 Satz 1 WaffG \"nicht mehr\" ausüben dürfen.</potential_argument> <deutung>Der eindeutige Wortlaut dieser Vorschrift zwingt zu dem Gegenschluß, daß vor Ablauf der Anmeldefrist die tatsächliche Gewalt über die anmeldepflichtige Waffe noch ausgeübt werden durfte, mithin nicht verboten war.</deutung> Aus § 28 Abs. 1 WaffG lassen sich gegenteilige Schlüsse nicht ziehen. Er erfaßt nicht den Besitz sogenannter \"Altwaffen\", an den der Gesetzgeber in § 59 WaffG Rechtsfolgen geknüpft hat, sondern betrifft ausschließlich den Erwerb von Schußwaffen nach dem Inkrafttreten des Waffengesetzes und die Ausübung der tatsächlichen Gewalt über solche Waffen.",
+      "norm": [
+        "§ 59 IV S. 1 WaffG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 14,
+    "row": {
+      "decision_name": "BVerfGE17,306",
+      "deutung_id": "5Rxw0QGUly",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Mitfahrer, der auf einer vom Fahrzeugbesitzer unternommenen Fahrt nur \"mitgenommen\" wird, kann aber nicht, ohne daß dem vernünftigen Wortsinn Gewalt angetan würde, als ein \"Mieter\" angesehen werden, der \"Zweck, Ziel und Ablauf der Fahrt bestimmt\".",
+      "argument_sentence": "Der Mitfahrer, der auf einer vom Fahrzeugbesitzer unternommenen Fahrt nur \"mitgenommen\" wird, kann aber nicht, ohne daß dem vernünftigen Wortsinn Gewalt angetan würde, als ein \"Mieter\" angesehen werden, der \"Zweck, Ziel und Ablauf der Fahrt bestimmt\".",
+      "argument_start_index": 12088,
+      "argument_end_index": 12339,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "6",
+      "relative_position": 0,
+      "text_with_context": "es könnte sich nur um \"Gelegenheitsverkehr\" in der Form des \"Mietwagenverkehrs\" handeln, und dessen Merkmale (§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2) sind nicht gegeben. Nach der Definition des § 49 liegt Mietwagenverkehr nur vor, wenn der \"Unternehmer\" (§ 2 Abs. 1 Satz 2) seinen Wagen für eine Fahrt zur Verfügung stellt, deren Zweck, Ziel und Ablauf der Mieter bestimmt. <deutung><potential_argument>Der Mitfahrer, der auf einer vom Fahrzeugbesitzer unternommenen Fahrt nur \"mitgenommen\" wird, kann aber nicht, ohne daß dem vernünftigen Wortsinn Gewalt angetan würde, als ein \"Mieter\" angesehen werden, der \"Zweck, Ziel und Ablauf der Fahrt bestimmt\".</potential_argument></deutung> Es kommt hinzu, daß § 49 Abs. 2 aus dem Begriff des Mietwagenverkehrs ausdrücklich die Fälle ausschließt, in denen eine Fahrt \"unter Angabe des Fahrtziels\" vermittelt wird; das sind gerade die von den Mitfahrerzentralen vermittelten Fahrten.",
+      "norm": [
+        "§ 49"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 15,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "tPIKch8UHm",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.",
+      "argument_sentence": "Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.",
+      "argument_start_index": 18642,
+      "argument_end_index": 18853,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 1,
+      "text_with_context": "Im vorliegenden Fall ist nicht auszuschließen, daß das Oberlandesgericht bei der Beurteilung der Frage, ob eine konkrete Gefährdung der Anstaltsordnung durch den Brief zu besorgen war, bei Anwendung des dargelegten verfassungsrechtlichen Maßstabs zu einer anderen rechtlichen Würdigung gelangt wäre. § 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr. <deutung>Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.</deutung> <potential_argument>Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt.</potential_argument> 2. Der Beschluß des Oberlandesgerichts behandelt die Frage einer \"Beschlagnahme\" des Briefes weder im Tatbestand noch in den Gründen der Entscheidung. Diese Frage ist auch nicht Gegenstand der gegen den Beschluß erhobenen Verfassungsbeschwerde.",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 16,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.",
+      "argument_start_index": 15266,
+      "argument_end_index": 15461,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 3,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. <potential_argument>Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.</potential_argument> Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43). Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO).",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Hier wird eindeutig auf die den § 1618a Bezug genommen, daher kommt grundsätzlich eine systematische Auslegung in Betracht. Fraglich ist, ob diese Vorschrift auch \"zum Verständnis relevant\" ist. Das BVerfG zieht in seiner Auslegung vorliegend einfaches Recht heran, um eine Verfassungsbestimmung zumindest näher zu beleuchten, indem es den Umstand für erwähnenswert hält, dass \"schon nach der gesetzlichen Ausgestaltung\" eine bestimmte Konzeption vorherrsche. Das einfache Recht kann nicht bindend den Inhalt der Verfassung vorgeben. Gegenstand der vorliegenden Untersuchung ist es aber nicht, die Qualität einer Auslegung zu bewerten, sondern allein nach dem äußeren Erscheinungsbild zu klassifizieren. Das BVerfG hält die Bestimmungen des Unterhaltsrechts hier für relevant zum Verständnis der Ausgestaltung des Art. 2 Abs. 1 GG, andernfalls würde es die Vorschrift nicht erwähnen. Damit liegt eine systematische Auslegung im Sinne dieser Untersuchung vor."
+    }
+  },
+  {
+    "id": 17,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>).",
+      "argument_start_index": 39480,
+      "argument_end_index": 39580,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 2,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. <potential_argument>Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>).</potential_argument> Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution.",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 18,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "oRdxLvg3I7",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "argument_sentence": "Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "argument_start_index": 15462,
+      "argument_end_index": 15631,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 0,
+      "text_with_context": "Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten. Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert. <deutung><potential_argument>Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).</potential_argument></deutung> Seit jeher nimmt auch das Strafprozeßrecht bei der Einschränkung des Zeugniszwanges auf das Vertrauensverhältnis zwischen Eltern und erwachsenen Kindern in gleicher Weise Rücksicht wie auf die Ehegattenbeziehung (§ 52 StPO). Für die seelische Stabilisierung auch von erwachsenen Familienmitgliedern gewinnt das Eltern-Kind-Verhältnis in Krisensituationen der Persönlichkeit erhöhte Bedeutung.",
+      "norm": [
+        "§ 1618a BGB"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 19,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "K-cKvHV0aq",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "11",
+      "deutung_sentence": "In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu.",
+      "argument_sentence": "Dies kann mit der wünschenswerten Klarheit auch aus den Gesetzesmaterialien entnommen werden (Schriftlicher Bericht des Sonderausschusses für die Strafrechtsreform, BTDrucks. VI/1550, S. 20; Deutscher Bundestag, 6. Wp., 24. Sitzung des Sonderausschusses für die Strafrechtsreform vom 15. Oktober 1970, StenBer. S. 765 bis 768; vgl. ferner 26. Sitzung vom 5. November 1970, StenBer. S. 798 f.).",
+      "argument_start_index": 14792,
+      "argument_end_index": 15185,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "11",
+      "relative_position": 2,
+      "text_with_context": "Das Landgericht verliert eines der Grundanliegen des Bundeszentralregistergesetzes aus den Augen, wenn es meint, aus § 42 BZRG entnehmen zu müssen, daß die Auskünfte auch dann nicht an Dritte weitergegeben werden dürften, wenn dies in der Strafprozeßordnung für die Zwecke eines rechtsstaatlichen Verfahrens vorgesehen ist. Wäre dies allgemein zutreffend, könnten die Vorstrafen des Angeklagten auch nicht im Beisein des Verteidigers oder gar der Öffentlichkeit in der Hauptverhandlung verlesen oder erörtert werden. <deutung>In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu.</deutung> Der Bundesminister der Justiz und der Justizminister des Landes Niedersachsen weisen zutreffend darauf hin, daß sie lediglich bezweckt, der unnötigen Verbreitung der Registerauskunft innerhalb der auskunftsberechtigten Behörden entgegenzuwirken. <potential_argument>Dies kann mit der wünschenswerten Klarheit auch aus den Gesetzesmaterialien entnommen werden (Schriftlicher Bericht des Sonderausschusses für die Strafrechtsreform, BTDrucks. VI/1550, S. 20; Deutscher Bundestag, 6. Wp., 24. Sitzung des Sonderausschusses für die Strafrechtsreform vom 15. Oktober 1970, StenBer. S. 765 bis 768; vgl. ferner 26. Sitzung vom 5. November 1970, StenBer. S. 798 f.).</potential_argument> Für die Weitergabe der Daten an Dritte verbleibt es bei den allgemeinen Verschwiegenheitspflichten der Bediensteten; sie werden durch § 147 StPO durchbrochen, der zu Gewährung der Akteneinsicht an den Verteidiger gesetzlich verpflichtet.",
+      "norm": [
+        "§ 42 BZRG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 20,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind.",
+      "argument_start_index": 39964,
+      "argument_end_index": 40151,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 6,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution. Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>). <potential_argument>Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind.</potential_argument> b) Der Wortlaut des Elterngrundrechts steht einer Anwendung auf zwei Personen gleichen Geschlechts nicht entgegen. aa) Das Grundgesetz spricht in Art. 6 Abs. 2 Satz 1 GG nicht von Mutter und Vater, sondern von geschlechtlich nicht spezifizierten Eltern.",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 21,
+    "row": {
+      "decision_name": "BVerfGE17,306",
+      "deutung_id": "57Uv08oPdm",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "5",
+      "deutung_sentence": "es könnte sich nur um \"Gelegenheitsverkehr\" in der Form des \"Mietwagenverkehrs\" handeln, und dessen Merkmale (§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2) sind nicht gegeben.",
+      "argument_sentence": "das sind gerade die von den Mitfahrerzentralen vermittelten Fahrten.",
+      "argument_start_index": 12513,
+      "argument_end_index": 12581,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "6",
+      "relative_position": 4,
+      "text_with_context": "Ohne Genehmigung ist die Beförderung des Mitfahrers verboten und strafbar. Nach der Systematik des Gesetzes, die auf dem Prinzip des geschlossenen Kreises der zugelassenen Formen der entgeltlichen Personenbeförderung mit Kraftfahrzeugen beruht, kann aber eine Genehmigung nicht erteilt werden; <deutung>es könnte sich nur um \"Gelegenheitsverkehr\" in der Form des \"Mietwagenverkehrs\" handeln, und dessen Merkmale (§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2) sind nicht gegeben.</deutung> Nach der Definition des § 49 liegt Mietwagenverkehr nur vor, wenn der \"Unternehmer\" (§ 2 Abs. 1 Satz 2) seinen Wagen für eine Fahrt zur Verfügung stellt, deren Zweck, Ziel und Ablauf der Mieter bestimmt. Der Mitfahrer, der auf einer vom Fahrzeugbesitzer unternommenen Fahrt nur \"mitgenommen\" wird, kann aber nicht, ohne daß dem vernünftigen Wortsinn Gewalt angetan würde, als ein \"Mieter\" angesehen werden, der \"Zweck, Ziel und Ablauf der Fahrt bestimmt\". Es kommt hinzu, daß § 49 Abs. 2 aus dem Begriff des Mietwagenverkehrs ausdrücklich die Fälle ausschließt, in denen eine Fahrt \"unter Angabe des Fahrtziels\" vermittelt wird; <potential_argument>das sind gerade die von den Mitfahrerzentralen vermittelten Fahrten.</potential_argument> Es ist daher nicht verständlich, daß die Bundesregierung die Auffassung vertritt, die Mitnahmefahrten könnten als \"Mietwagenverkehr\" qualifiziert und genehmigt werden. Ihrer Auffassung ist denn auch weder die Literatur noch die Rechtssprechung gefolgt.",
+      "norm": [
+        "§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 22,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution.",
+      "argument_start_index": 39684,
+      "argument_end_index": 39833,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 4,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. <potential_argument>Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution.</potential_argument> Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>). Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind.",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 23,
+    "row": {
+      "decision_name": "BVerfGE1,070",
+      "deutung_id": "szVoXqJcFe",
+      "ebene1nr_deutung": null,
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.",
+      "argument_sentence": "Da die Grundrechtsnormen von Grundgesetz und Berliner Verfassung nicht in allem übereinstimmen, ist ein solcher Konflikt stets möglich und dem Grundgesetz in Übereinstimmung mit Art. 87 der Berliner Verfassung insoweit der Vorrang einzuräumen.",
+      "argument_start_index": 5173,
+      "argument_end_index": 5416,
+      "ebene1nr_argument": null,
+      "absatz_id_argument": "8",
+      "relative_position": 2,
+      "text_with_context": "Sinn des Vorbehalts der Militärgouverneure ist es, eine unmittelbare organisatorische Einbeziehung Berlins in die westdeutsche Bundesrepublik mit Rücksicht auf die \"fortdauernde internationale Spannung\" vorerst aufzuschieben (Bundeskanzler Dr. Adenauer in der 13. Sitzung des Bundestags vom 21. Oktober 1949, StenBer. S. 309; vgl. v. Mangoldt, aaO. Art. 23 Anm. 3). Berlin soll nicht durch den Bund regiert werden, die Organe des Bundes sollen ihre Befugnisse nicht auch in Berlin ausüben. <deutung>Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.</deutung> Dieses Ergebnis stimmt auch mit der erwähnten Auslegung von Art. 87 der Berliner Verfassung durch die Berliner Kommandantura in der Anordnung vom 29. August 1950 überein, wenn sie dem Grundgesetz dort den Vorrang gibt, wo seine Anwendung zwecks Vorbeugung eines Konflikts zwischen dem Grundgesetz und der Berliner Verfassung erforderlich ist. <potential_argument>Da die Grundrechtsnormen von Grundgesetz und Berliner Verfassung nicht in allem übereinstimmen, ist ein solcher Konflikt stets möglich und dem Grundgesetz in Übereinstimmung mit Art. 87 der Berliner Verfassung insoweit der Vorrang einzuräumen.</potential_argument> Gilt somit der Grundrechtsteil des Bonner Grundgesetzes auch in West-Berlin, so ist damit freilich die weitere Frage noch nicht beantwortet, inwieweit § 106 BVerfGG seinerseits mit Ziffer 4 des Schreibens der Militärgouverneure vereinbar ist, wenn § 106 schon vor Erlaß eines mit dem BVerfGG übereinstimmenden Berliner Gesetzes das BVerfGG insoweit als auf Berlin anwendbar erklärt, als \"das Grundgesetz für Berlin gilt\". Der Wortlaut des erwähnten Genehmigungsschreibens der Militärgouverneure mag bei wörtlichem Verständnis dagegen sprechen, da die Worte \"nor be governed by the Federation\" nach dem üblichen Verstand des Wortes \"govern\" auch die Tätigkeit der Gerichte, hier der Bundesgerichte, mitumfassen würde (vgl. Black, Law Dictionary 1933 s. v. \"government\" und Stokes v. United States (C. C. A.) 264 F. 18, 22; übereinstimmend offenbar Drath, S. 386 zu Note 4).",
+      "norm": [
+        "Genehmigungsschreiben vom 12. Mai 1949, Ziffer 4"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Teil des im Satz zuvor begonnenen systematischen Arguments, dass auch Auslegung von Artikel 87 der Verfassung von Berlin zum Ergebnis führt, dass der Grundrechtsteil Anwendung findet."
+    }
+  },
+  {
+    "id": 24,
+    "row": {
+      "decision_name": "BVerfGE1,070",
+      "deutung_id": "szVoXqJcFe",
+      "ebene1nr_deutung": null,
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.",
+      "argument_sentence": "Dieses Ergebnis stimmt auch mit der erwähnten Auslegung von Art. 87 der Berliner Verfassung durch die Berliner Kommandantura in der Anordnung vom 29. August 1950 überein, wenn sie dem Grundgesetz dort den Vorrang gibt, wo seine Anwendung zwecks Vorbeugung eines Konflikts zwischen dem Grundgesetz und der Berliner Verfassung erforderlich ist.",
+      "argument_start_index": 4830,
+      "argument_end_index": 5172,
+      "ebene1nr_argument": null,
+      "absatz_id_argument": "8",
+      "relative_position": 1,
+      "text_with_context": "Sinn des Vorbehalts der Militärgouverneure ist es, eine unmittelbare organisatorische Einbeziehung Berlins in die westdeutsche Bundesrepublik mit Rücksicht auf die \"fortdauernde internationale Spannung\" vorerst aufzuschieben (Bundeskanzler Dr. Adenauer in der 13. Sitzung des Bundestags vom 21. Oktober 1949, StenBer. S. 309; vgl. v. Mangoldt, aaO. Art. 23 Anm. 3). Berlin soll nicht durch den Bund regiert werden, die Organe des Bundes sollen ihre Befugnisse nicht auch in Berlin ausüben. <deutung>Diese Erwägung rechtfertigt es aber nicht, auch dem Grundrechtsteil des Bonner Grundgesetzes die Geltung für Berlin zu versagen, da der durch ihn gewährte Schutz des Einzelnen eine unmittelbare organisatorische Einbeziehung Berlins in das Gefüge der westdeutschen Bundesrepublik weder voraussetzt noch zur Folge hat.</deutung> <potential_argument>Dieses Ergebnis stimmt auch mit der erwähnten Auslegung von Art. 87 der Berliner Verfassung durch die Berliner Kommandantura in der Anordnung vom 29. August 1950 überein, wenn sie dem Grundgesetz dort den Vorrang gibt, wo seine Anwendung zwecks Vorbeugung eines Konflikts zwischen dem Grundgesetz und der Berliner Verfassung erforderlich ist.</potential_argument> Da die Grundrechtsnormen von Grundgesetz und Berliner Verfassung nicht in allem übereinstimmen, ist ein solcher Konflikt stets möglich und dem Grundgesetz in Übereinstimmung mit Art. 87 der Berliner Verfassung insoweit der Vorrang einzuräumen. Gilt somit der Grundrechtsteil des Bonner Grundgesetzes auch in West-Berlin, so ist damit freilich die weitere Frage noch nicht beantwortet, inwieweit § 106 BVerfGG seinerseits mit Ziffer 4 des Schreibens der Militärgouverneure vereinbar ist, wenn § 106 schon vor Erlaß eines mit dem BVerfGG übereinstimmenden Berliner Gesetzes das BVerfGG insoweit als auf Berlin anwendbar erklärt, als \"das Grundgesetz für Berlin gilt\".",
+      "norm": [
+        "Genehmigungsschreiben vom 12. Mai 1949, Ziffer 4"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Für eine systematische Auslegung müsste auf eine andere Norm argumentativ Bezug genommen werden, um ein Argument für oder gegen die Deutung zu bilden. Der Satz bringt die Auslegung von Art. 87 der Berliner Verfassung durch die Berliner Kommandantura als weiteren Punkt in Stellung dafür, dass der Grundrechtsteil des Grundgesetzes auch in Berlin Anwendung findet. Daher liegt eine systematische Auslegung vor."
+    }
+  },
+  {
+    "id": 25,
+    "row": {
+      "decision_name": "BVerfGE17,306",
+      "deutung_id": "S4pPztjI72",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "Der Inhaber der Mitfahrerzentrale macht sich der Beihilfe schuldig.",
+      "argument_sentence": "Die ohne Genehmigung vorgenommene Beförderung ist somit verboten und nach § 60 Abs. 1 strafbar.",
+      "argument_start_index": 13673,
+      "argument_end_index": 13768,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "9",
+      "relative_position": -1,
+      "text_with_context": "Bei der verfassungsrechtlichen Beurteilung muß also davon ausgegangen werden, daß nach dem Personenbeförderungsgesetz folgende Rechtslage besteht: Der Kraftwagenbesitzer bedürfte zur Mitnahme des ihm von der Mitfahrerzentrale vermittelten Fahrgastes einer Genehmigung, die er aber nicht erhalten kann, weil seine Beförderungsleistung unter keine der im Personenbeförderungsgesetz ausschließlich zugelassenen Formen der entgeltlichen Personenbeförderung mit Kraftfahrzeugen fällt. <potential_argument>Die ohne Genehmigung vorgenommene Beförderung ist somit verboten und nach § 60 Abs. 1 strafbar.</potential_argument> <deutung>Der Inhaber der Mitfahrerzentrale macht sich der Beihilfe schuldig.</deutung> II. Das Verbot verletzt Eigentümer und andere Verfügungsberechtigte von Personenkraftwagen in ihrem Grundrecht aus Art. 2 Abs. 1 GG.",
+      "norm": [
+        "§ 60 Abs. 1 PBefG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 26,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "3CifsgVVUC",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "10",
+      "deutung_sentence": "Demgemäß bestimmt § 39 Abs. 1 Nr. 1 BZRG, daß Gerichte und Staatsanwaltschaften unbeschränkte Auskunft aus dem Zentralregister \"für Zwecke der Strafrechtspflege\" erhalten.",
+      "argument_sentence": "Trotz einer verstärkten Berücksichtigung des Resozialisierungsgedankens und eines verbesserten Schutzes gegen eine Fortwirkung von Vorstrafen hat das Bundeszentralregistergesetz (BZRG) vom 18. März 1971 hieran offenkundig nichts ändern wollen, da es sich sonst eines zentralen Sinns beraubt hätte.",
+      "argument_start_index": 13125,
+      "argument_end_index": 13422,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "10",
+      "relative_position": -1,
+      "text_with_context": "Die Verwertung der Vorstrafen setzt ihre Erörterung in der Hauptverhandlung voraus, was die Strafprozeßordnung ausdrücklich kenntlich macht (§§ 249 Abs. 1 Satz 2; 243 Abs. 4 Satz 3 StPO). Schon die Vorläufer des jetzt geltenden Registerrechts waren vorrangig diesem verfahrensbezogenen Zweck dienstbar. <potential_argument>Trotz einer verstärkten Berücksichtigung des Resozialisierungsgedankens und eines verbesserten Schutzes gegen eine Fortwirkung von Vorstrafen hat das Bundeszentralregistergesetz (BZRG) vom 18. März 1971 hieran offenkundig nichts ändern wollen, da es sich sonst eines zentralen Sinns beraubt hätte.</potential_argument> <deutung>Demgemäß bestimmt § 39 Abs. 1 Nr. 1 BZRG, daß Gerichte und Staatsanwaltschaften unbeschränkte Auskunft aus dem Zentralregister \"für Zwecke der Strafrechtspflege\" erhalten.</deutung> Die Zwecke der Strafrechtspflege schließen sowohl die Feststellung der Vorstrafen in der Hauptverhandlung als auch die in § 147 StPO gesetzlich vorgesehene Akteneinsicht des Verteidigers mit ein. Das Landgericht verliert eines der Grundanliegen des Bundeszentralregistergesetzes aus den Augen, wenn es meint, aus § 42 BZRG entnehmen zu müssen, daß die Auskünfte auch dann nicht an Dritte weitergegeben werden dürften, wenn dies in der Strafprozeßordnung für die Zwecke eines rechtsstaatlichen Verfahrens vorgesehen ist.",
+      "norm": [
+        "§ 39 Abs. 1 Nr. 1 BZRG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Hierin ließe sich auch ein systematisches Argument erblicken, weil sich auf das Gesetz als Ganzes bezogen wird. Ob der Anknüpfungspunkt konkret genug wäre, ist aber zweifelhaft, auch, weil es hier um die \"Absicht\" des Gesetzes geht und weniger um eine konkrete Ausgestaltung des Gesetzes, bspw. durch Anknüpfung an Vorschriften oder Gliederungseinheiten. Ein solcher Anknüpfungspunkt ist gerade charakteristisch für die systematische Auslegung im Sinne dieser Untersuchung, fehlt hier aber, damit keine systematische Auslegung"
+    }
+  },
+  {
+    "id": 27,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "PYMi0jRhBE",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.",
+      "argument_sentence": "Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist.",
+      "argument_start_index": 11175,
+      "argument_end_index": 11413,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": 1,
+      "text_with_context": "Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten. Für den hiermit bezeichneten Aktenbestand kommt eine Beschränkung des Einsichtsrechts, wie in Rechtsprechung und Literatur anerkannt ist, grundsätzlich nicht in Frage (vgl. BGHSt 30, 131 [138] = NJW 1981, S. 2267 [2268]; OLG Karlsruhe, AnwBl. 1981, S. 18 f.; OLG Koblenz, NJW 1981, S. 1570; Dünnebier in Löwe/Rosenberg, StPO, 23. Aufl., § 147, Rdnrn. 4 und 5; Müller in KMR, 7. Aufl., § 147 StPO, Rdnrn. 3 ff.; ferner Nr. 111 Abs. 5 RiStBV). <deutung>Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.</deutung> <potential_argument>Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist.</potential_argument> Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird. Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung.",
+      "norm": [
+        "§ 147 I StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 28,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten.",
+      "argument_start_index": 15112,
+      "argument_end_index": 15265,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 2,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. <potential_argument>Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten.</potential_argument> Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert. Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Eine systematische Auslegung liegt auch vor bei der Brücksichtigung von Vorschriften, die außerhalb des Gesetzes stehen, in dem die Deutung steht, aber zum Verständnis relevant sind. Dazu müsste der Anknüpfungspunkt in diesem Satz zunächst konkret genug sein. Es ist zwar nur die Rede vom \"Unterhaltsrecht\", womit eher ein Konzept bezeichnet sein könnte als ein Satz von Bestimmungen. Tatsächlich ist damit aber aller Wahrscheinlichkeit nach Buch 4, Abschnitt 2, Titel 3 des BGB gemeint. Dieser umfasst eine bestimmbare Anzahl an Vorschriften (§§ 1601-1615n). Damit liegt ein hinreichend konkreter Anknüpfungspunkt vor. Fraglich ist, ob diese Vorschriften auch \"zum Verständnis relevant\" sind. Das BVerfG zieht in seiner Auslegung vorliegend einfaches Recht heran, um eine Verfassungsbestimmung zumindest näher zu beleuchten, indem es den Umstand für erwähnenswert hält, dass \"schon nach der gesetzlichen Ausgestaltung\" eine bestimmte Konzeption vorherrsche. Das einfache Recht kann nicht bindend den Inhalt der Verfassung vorgeben. Gegenstand der vorliegenden Untersuchung ist es aber nicht, die Qualität einer Auslegung zu bewerten, sondern allein nach dem äußeren Erscheinungsbild zu klassifizieren. Das BVerfG hält die Bestimmungen des Unterhaltsrechts hier für relevant zum Verständnis der Ausgestaltung des Art. 2 Abs. 1 GG, andernfalls würde es die Vorschrift nicht erwähnen. Damit liegt eine systematische Auslegung im Sinne dieser Untersuchung vor."
+    }
+  },
+  {
+    "id": 29,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "wMilus0SS8",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).",
+      "argument_sentence": "Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung.",
+      "argument_start_index": 11617,
+      "argument_end_index": 11723,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": -1,
+      "text_with_context": "Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist. Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird. <potential_argument>Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung.</potential_argument> <deutung>Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).</deutung> b) Auch das Landgericht stellt nicht in Abrede, daß derartige Registerauszüge in Ansehung des § 147 StPO dem Akteneinsichtsrecht unterlägen; es glaubt sich aber unter Abkehr vom gefestigten Stand der Meinungen durch Vorschriften des Bundeszentralregistergesetzes gesetzlich gehindert, diesen Zwangsläufigkeiten nachzugeben.",
+      "norm": [
+        "§ 147 Abs. 1 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 30,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "PYMi0jRhBE",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.",
+      "argument_sentence": "Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).",
+      "argument_start_index": 11724,
+      "argument_end_index": 12104,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": 4,
+      "text_with_context": "Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten. Für den hiermit bezeichneten Aktenbestand kommt eine Beschränkung des Einsichtsrechts, wie in Rechtsprechung und Literatur anerkannt ist, grundsätzlich nicht in Frage (vgl. BGHSt 30, 131 [138] = NJW 1981, S. 2267 [2268]; OLG Karlsruhe, AnwBl. 1981, S. 18 f.; OLG Koblenz, NJW 1981, S. 1570; Dünnebier in Löwe/Rosenberg, StPO, 23. Aufl., § 147, Rdnrn. 4 und 5; Müller in KMR, 7. Aufl., § 147 StPO, Rdnrn. 3 ff.; ferner Nr. 111 Abs. 5 RiStBV). <deutung>Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.</deutung> Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist. Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird. Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung. <potential_argument>Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).</potential_argument> b) Auch das Landgericht stellt nicht in Abrede, daß derartige Registerauszüge in Ansehung des § 147 StPO dem Akteneinsichtsrecht unterlägen; es glaubt sich aber unter Abkehr vom gefestigten Stand der Meinungen durch Vorschriften des Bundeszentralregistergesetzes gesetzlich gehindert, diesen Zwangsläufigkeiten nachzugeben.",
+      "norm": [
+        "§ 147 I StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 31,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "D-215FHe6F",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.",
+      "argument_sentence": "Es hat entschieden, daß der Briefverkehr eines Untersuchungsgefangenen der richterlichen Kontrolle unterworfen werden kann, um eine Gefährdung der in § 119 Abs. 3 StPO bezeichneten öffentlichen Interessen zu verhindern (BVerfGE 35, 35 [39 f.]).",
+      "argument_start_index": 13048,
+      "argument_end_index": 13292,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "4",
+      "relative_position": -3,
+      "text_with_context": "Beschränkungen aufgrund von Vorschriften, die formell und materiell der Verfassung gemäß sind, verletzen daher nicht das Grundrecht aus Art. 2 Abs. 1 GG. Das Bundesverfassungsgericht hat keine Bedenken, daß § 119 Abs. 3 StPO eine verfassungsrechtlich zureichende gesetzliche Grundlage für Einschränkungen grundrechtlicher Freiheiten des Untersuchungsgefangenen bildet (BVerfGE 35, 311 [316]; st. Rspr.). <potential_argument>Es hat entschieden, daß der Briefverkehr eines Untersuchungsgefangenen der richterlichen Kontrolle unterworfen werden kann, um eine Gefährdung der in § 119 Abs. 3 StPO bezeichneten öffentlichen Interessen zu verhindern (BVerfGE 35, 35 [39 f.]).</potential_argument> Der die Briefkontrolle ausübende Richter hat indessen zu berücksichtigen, daß bei einer den Grundrechten und dem Verhältnismäßigkeitsgrundsatz Rechnung tragenden Auslegung von § 119 Abs. 3 StPO Beschränkungen gegenüber Untersuchungsgefangenen nur dann zulässig sind, wenn konkrete Anhaltspunkte für eine Störung der Anstaltsordnung vorliegen (BVerfGE 35, 5 [10]; 42, 234 [236]). Im Hinblick auf die Bedeutung des Art. 2 Abs. 1 GG als Freiheitsgrundrecht besagt dies für die Briefkontrolle: <deutung>Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.</deutung> Die Auslegung des § 119 Abs. 3 StPO und seine Anwendung auf den einzelnen Fall obliegen in erster Linie den zuständigen Strafgerichten. Das Bundesverfassungsgericht kann hier nur eingreifen, wenn Verfassungsrecht verletzt ist, insbesondere die angegriffene Entscheidung Auslegungsfehler erkennen läßt, die auf einer grundsätzlich unrichtigen Anschauung von der Bedeutung und Reichweite eines Grundrechts beruhen (BVerfGE 18, 85 [92 f.]; st. Rspr.).",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 32,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "wMilus0SS8",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).",
+      "argument_sentence": "Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist.",
+      "argument_start_index": 11175,
+      "argument_end_index": 11413,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": -3,
+      "text_with_context": "Für den hiermit bezeichneten Aktenbestand kommt eine Beschränkung des Einsichtsrechts, wie in Rechtsprechung und Literatur anerkannt ist, grundsätzlich nicht in Frage (vgl. BGHSt 30, 131 [138] = NJW 1981, S. 2267 [2268]; OLG Karlsruhe, AnwBl. 1981, S. 18 f.; OLG Koblenz, NJW 1981, S. 1570; Dünnebier in Löwe/Rosenberg, StPO, 23. Aufl., § 147, Rdnrn. 4 und 5; Müller in KMR, 7. Aufl., § 147 StPO, Rdnrn. 3 ff.; ferner Nr. 111 Abs. 5 RiStBV). Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes. <potential_argument>Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist.</potential_argument> Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird. Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung. <deutung>Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).</deutung> b) Auch das Landgericht stellt nicht in Abrede, daß derartige Registerauszüge in Ansehung des § 147 StPO dem Akteneinsichtsrecht unterlägen; es glaubt sich aber unter Abkehr vom gefestigten Stand der Meinungen durch Vorschriften des Bundeszentralregistergesetzes gesetzlich gehindert, diesen Zwangsläufigkeiten nachzugeben.",
+      "norm": [
+        "§ 147 Abs. 1 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 33,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes.",
+      "argument_start_index": 39581,
+      "argument_end_index": 39683,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 3,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). <potential_argument>Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes.</potential_argument> Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution. Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>).",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 34,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Damit richtet das Grundgesetz den Blick zwar auf mehrere Elternteile.",
+      "argument_start_index": 40408,
+      "argument_end_index": 40477,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "15",
+      "relative_position": 9,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution. Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>). Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind. b) Der Wortlaut des Elterngrundrechts steht einer Anwendung auf zwei Personen gleichen Geschlechts nicht entgegen. aa) Das Grundgesetz spricht in Art. 6 Abs. 2 Satz 1 GG nicht von Mutter und Vater, sondern von geschlechtlich nicht spezifizierten Eltern. <potential_argument>Damit richtet das Grundgesetz den Blick zwar auf mehrere Elternteile.</potential_argument> Eine begriffliche Festlegung auf verschiedengeschlechtliche Elterngemeinschaften folgt daraus jedoch nicht. Träger des Elternrechts des Art. 6 Abs. 2 Satz 1 GG sind nicht die Eltern als (verschiedengeschlechtliche) Gemeinschaft, sondern - unabhängig vom Geschlecht - jeder Elternteil für sich (vgl. BVerfGE 47, 46 <76>; 99, 145 <164>).",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 35,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "7sfEFJ20RT",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "11",
+      "deutung_sentence": "Der Bundesminister der Justiz und der Justizminister des Landes Niedersachsen weisen zutreffend darauf hin, daß sie lediglich bezweckt, der unnötigen Verbreitung der Registerauskunft innerhalb der auskunftsberechtigten Behörden entgegenzuwirken.",
+      "argument_sentence": "Dies kann mit der wünschenswerten Klarheit auch aus den Gesetzesmaterialien entnommen werden (Schriftlicher Bericht des Sonderausschusses für die Strafrechtsreform, BTDrucks. VI/1550, S. 20; Deutscher Bundestag, 6. Wp., 24. Sitzung des Sonderausschusses für die Strafrechtsreform vom 15. Oktober 1970, StenBer. S. 765 bis 768; vgl. ferner 26. Sitzung vom 5. November 1970, StenBer. S. 798 f.).",
+      "argument_start_index": 14792,
+      "argument_end_index": 15185,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "11",
+      "relative_position": 1,
+      "text_with_context": "Wäre dies allgemein zutreffend, könnten die Vorstrafen des Angeklagten auch nicht im Beisein des Verteidigers oder gar der Öffentlichkeit in der Hauptverhandlung verlesen oder erörtert werden. In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu. <deutung>Der Bundesminister der Justiz und der Justizminister des Landes Niedersachsen weisen zutreffend darauf hin, daß sie lediglich bezweckt, der unnötigen Verbreitung der Registerauskunft innerhalb der auskunftsberechtigten Behörden entgegenzuwirken.</deutung> <potential_argument>Dies kann mit der wünschenswerten Klarheit auch aus den Gesetzesmaterialien entnommen werden (Schriftlicher Bericht des Sonderausschusses für die Strafrechtsreform, BTDrucks. VI/1550, S. 20; Deutscher Bundestag, 6. Wp., 24. Sitzung des Sonderausschusses für die Strafrechtsreform vom 15. Oktober 1970, StenBer. S. 765 bis 768; vgl. ferner 26. Sitzung vom 5. November 1970, StenBer. S. 798 f.).</potential_argument> Für die Weitergabe der Daten an Dritte verbleibt es bei den allgemeinen Verschwiegenheitspflichten der Bediensteten; sie werden durch § 147 StPO durchbrochen, der zu Gewährung der Akteneinsicht an den Verteidiger gesetzlich verpflichtet.",
+      "norm": [
+        "§ 42 BZRG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 36,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Eine begriffliche Festlegung auf verschiedengeschlechtliche Elterngemeinschaften folgt daraus jedoch nicht.",
+      "argument_start_index": 40478,
+      "argument_end_index": 40585,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "15",
+      "relative_position": 10,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution. Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>). Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind. b) Der Wortlaut des Elterngrundrechts steht einer Anwendung auf zwei Personen gleichen Geschlechts nicht entgegen. aa) Das Grundgesetz spricht in Art. 6 Abs. 2 Satz 1 GG nicht von Mutter und Vater, sondern von geschlechtlich nicht spezifizierten Eltern. Damit richtet das Grundgesetz den Blick zwar auf mehrere Elternteile. <potential_argument>Eine begriffliche Festlegung auf verschiedengeschlechtliche Elterngemeinschaften folgt daraus jedoch nicht.</potential_argument> Träger des Elternrechts des Art. 6 Abs. 2 Satz 1 GG sind nicht die Eltern als (verschiedengeschlechtliche) Gemeinschaft, sondern - unabhängig vom Geschlecht - jeder Elternteil für sich (vgl. BVerfGE 47, 46 <76>; 99, 145 <164>). Die verfassungsrechtliche Anerkennung der Elternschaft zweier gleichgeschlechtlicher Personen hat das Bundesverfassungsgericht nicht mit der Feststellung ausschließen wollen, der Umstand, dass ein Kind nur von einem Elternpaar abstammen könne, lasse darauf schließen, dass der Verfassungsgeber nur einem Elternpaar das Elternrecht für ein Kind habe zuweisen wollen (vgl. BVerfGE 108, 82 <101>).",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 37,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "D-215FHe6F",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.",
+      "argument_sentence": "Der die Briefkontrolle ausübende Richter hat indessen zu berücksichtigen, daß bei einer den Grundrechten und dem Verhältnismäßigkeitsgrundsatz Rechnung tragenden Auslegung von § 119 Abs. 3 StPO Beschränkungen gegenüber Untersuchungsgefangenen nur dann zulässig sind, wenn konkrete Anhaltspunkte für eine Störung der Anstaltsordnung vorliegen (BVerfGE 35, 5 [10]; 42, 234 [236]).",
+      "argument_start_index": 13293,
+      "argument_end_index": 13671,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "4",
+      "relative_position": -2,
+      "text_with_context": "Das Bundesverfassungsgericht hat keine Bedenken, daß § 119 Abs. 3 StPO eine verfassungsrechtlich zureichende gesetzliche Grundlage für Einschränkungen grundrechtlicher Freiheiten des Untersuchungsgefangenen bildet (BVerfGE 35, 311 [316]; st. Rspr.). Es hat entschieden, daß der Briefverkehr eines Untersuchungsgefangenen der richterlichen Kontrolle unterworfen werden kann, um eine Gefährdung der in § 119 Abs. 3 StPO bezeichneten öffentlichen Interessen zu verhindern (BVerfGE 35, 35 [39 f.]). <potential_argument>Der die Briefkontrolle ausübende Richter hat indessen zu berücksichtigen, daß bei einer den Grundrechten und dem Verhältnismäßigkeitsgrundsatz Rechnung tragenden Auslegung von § 119 Abs. 3 StPO Beschränkungen gegenüber Untersuchungsgefangenen nur dann zulässig sind, wenn konkrete Anhaltspunkte für eine Störung der Anstaltsordnung vorliegen (BVerfGE 35, 5 [10]; 42, 234 [236]).</potential_argument> Im Hinblick auf die Bedeutung des Art. 2 Abs. 1 GG als Freiheitsgrundrecht besagt dies für die Briefkontrolle: <deutung>Je weniger konkret die Gefährdung der Ordnung in der Vollzugsanstalt ist, um so größeres Gewicht kommt der Handlungsfreiheit des Untersuchungsgefangenen zu und um so zurückhaltender muß der Richter bei Eingriffen in den Briefverkehr sein.</deutung> Die Auslegung des § 119 Abs. 3 StPO und seine Anwendung auf den einzelnen Fall obliegen in erster Linie den zuständigen Strafgerichten. Das Bundesverfassungsgericht kann hier nur eingreifen, wenn Verfassungsrecht verletzt ist, insbesondere die angegriffene Entscheidung Auslegungsfehler erkennen läßt, die auf einer grundsätzlich unrichtigen Anschauung von der Bedeutung und Reichweite eines Grundrechts beruhen (BVerfGE 18, 85 [92 f.]; st. Rspr.).",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": "Eine systematische Auslegung liegt unter anderem vor, wenn außerhalb des betreffenden Gesetzes stehende Vorschriften Anwendung finden, die zum Verständnis relevant sind. Vorliegend werden die Grundrechte angeführt. Hierbei handelt es sich um bestimmte Vorschriften (Artt. 1-19 GG) die einen tauglichen Anknüpfungspunkt bilden und nicht ein bloßes Prinzip darstellen. Unter Bezugnahme auf diese wird festgestellt, dass Beschränkungen nur dann zulässig sind, wenn konkrete Anhaltspunkte für eine Störung der Anstaltsordnung vorliegen. Damit liegt eine systematische Auslegung vor."
+    }
+  },
+  {
+    "id": 38,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "PYMi0jRhBE",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.",
+      "argument_sentence": "Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird.",
+      "argument_start_index": 11414,
+      "argument_end_index": 11616,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": 2,
+      "text_with_context": "Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten. Für den hiermit bezeichneten Aktenbestand kommt eine Beschränkung des Einsichtsrechts, wie in Rechtsprechung und Literatur anerkannt ist, grundsätzlich nicht in Frage (vgl. BGHSt 30, 131 [138] = NJW 1981, S. 2267 [2268]; OLG Karlsruhe, AnwBl. 1981, S. 18 f.; OLG Koblenz, NJW 1981, S. 1570; Dünnebier in Löwe/Rosenberg, StPO, 23. Aufl., § 147, Rdnrn. 4 und 5; Müller in KMR, 7. Aufl., § 147 StPO, Rdnrn. 3 ff.; ferner Nr. 111 Abs. 5 RiStBV). <deutung>Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.</deutung> Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist. <potential_argument>Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird.</potential_argument> Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung. Rechtsprechung und Schrifttum haben sich daher einmütig zu der Auffassung bekannt, daß sich das Einsichtsrecht des Verteidigers auch auf den Straf registerauszug erstrecke (OLG Frankfurt, NJW 1960, S. 1731; Dünnebier, a.a.O., Rdnr. 4; Müller, a.a.O., Rdnr. 3; Eb. Schmidt, Lehrkommentar zur Strafprozeßordnung, Nachtragsband I, § 147, Rdnr. 7; Krüger, Kriminalistik 1974, S. 396).",
+      "norm": [
+        "§ 147 I StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 39,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "r12E_33HcD",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.",
+      "argument_sentence": "Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.",
+      "argument_start_index": 18475,
+      "argument_end_index": 18641,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 1,
+      "text_with_context": "Das gilt hier auch für die im Strafverfahren festgestellten Charaktereigenschaften, die die Persönlichkeit des Beschwerdeführers prägen, für dessen Verhalten in der Untersuchungshaft, für die Umstände, die ihn Mitglied der Gefangenenmitverantwortung werden ließen, für die persönliche Einstellung zu seiner Tätigkeit dort, die sich in der Art der Ausübung widerspiegeln wird, und möglicherweise auch für den Umstand, daß sich der Beschwerdeführer wegen des Inhalts seines Schreibens später beim Strafkammervorsitzenden entschuldigt hat. Im vorliegenden Fall ist nicht auszuschließen, daß das Oberlandesgericht bei der Beurteilung der Frage, ob eine konkrete Gefährdung der Anstaltsordnung durch den Brief zu besorgen war, bei Anwendung des dargelegten verfassungsrechtlichen Maßstabs zu einer anderen rechtlichen Würdigung gelangt wäre. <deutung>§ 119 Abs. 3 StPO ist ein ordnungsrechtlicher Tatbestand der Gefahrenabwehr.</deutung> <potential_argument>Er ist nicht ein strafrechtlicher Ehrenschutztatbestand, sondern läßt die Straftatbestände der §§ 185 ff. StGB und ihre Verfolgungsmöglichkeiten als solche unberührt.</potential_argument> Ein Verhalten, das etwa den Tatbestand des § 185 StGB erfüllt (vgl. Dreher/Tröndle, StGB, 40. Aufl., § 185 Rdnr. 11), muß nicht schon zugleich eine konkrete Gefährdung der Anstaltsordnung bedeuten und umgekehrt. 2. Der Beschluß des Oberlandesgerichts behandelt die Frage einer \"Beschlagnahme\" des Briefes weder im Tatbestand noch in den Gründen der Entscheidung.",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Nimmt Bezug auf § 185 ff. StGB, insbesondere darauf, dass diese unberührt blieben. Eine systematische Auslegung liegt vor."
+    }
+  },
+  {
+    "id": 40,
+    "row": {
+      "decision_name": "BVerfGE17,306",
+      "deutung_id": "57Uv08oPdm",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "5",
+      "deutung_sentence": "es könnte sich nur um \"Gelegenheitsverkehr\" in der Form des \"Mietwagenverkehrs\" handeln, und dessen Merkmale (§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2) sind nicht gegeben.",
+      "argument_sentence": "Nach der Definition des § 49 liegt Mietwagenverkehr nur vor, wenn der \"Unternehmer\" (§ 2 Abs. 1 Satz 2) seinen Wagen für eine Fahrt zur Verfügung stellt, deren Zweck, Ziel und Ablauf der Mieter bestimmt.",
+      "argument_start_index": 11884,
+      "argument_end_index": 12087,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "6",
+      "relative_position": 1,
+      "text_with_context": "Ohne Genehmigung ist die Beförderung des Mitfahrers verboten und strafbar. Nach der Systematik des Gesetzes, die auf dem Prinzip des geschlossenen Kreises der zugelassenen Formen der entgeltlichen Personenbeförderung mit Kraftfahrzeugen beruht, kann aber eine Genehmigung nicht erteilt werden; <deutung>es könnte sich nur um \"Gelegenheitsverkehr\" in der Form des \"Mietwagenverkehrs\" handeln, und dessen Merkmale (§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2) sind nicht gegeben.</deutung> <potential_argument>Nach der Definition des § 49 liegt Mietwagenverkehr nur vor, wenn der \"Unternehmer\" (§ 2 Abs. 1 Satz 2) seinen Wagen für eine Fahrt zur Verfügung stellt, deren Zweck, Ziel und Ablauf der Mieter bestimmt.</potential_argument> Der Mitfahrer, der auf einer vom Fahrzeugbesitzer unternommenen Fahrt nur \"mitgenommen\" wird, kann aber nicht, ohne daß dem vernünftigen Wortsinn Gewalt angetan würde, als ein \"Mieter\" angesehen werden, der \"Zweck, Ziel und Ablauf der Fahrt bestimmt\". Es kommt hinzu, daß § 49 Abs. 2 aus dem Begriff des Mietwagenverkehrs ausdrücklich die Fälle ausschließt, in denen eine Fahrt \"unter Angabe des Fahrtziels\" vermittelt wird;",
+      "norm": [
+        "§ 49 Abs. 4 in Verbindung mit Abs. 1 und 2"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Es wird auch § 2 bemüht, eine Vorschrift außerhalb derer, die in der Deutung genannt sind, um das Argument gründlicher auszubreiten, möglicherweise um die bereits schwer nachvollziehbare Behauptung, ein Mitfahrer sei ein \"Mieter\", weiter auszugestalten."
+    }
+  }
+]

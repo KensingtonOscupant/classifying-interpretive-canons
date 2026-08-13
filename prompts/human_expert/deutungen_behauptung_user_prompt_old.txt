@@ -1,0 +1,34 @@
+Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+
+Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+
+Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+
+1. Deutungen identifizieren
+2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen. 
+3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+
+Du wirst dich ausschließlich mit dem ersten Schritt dieses Workflows befassen.
+
+Eine Deutung ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe.
+
+Eine Behauptung ist eine Feststellung, zu der sich eine sinnvolle Gegenposition bilden lässt. Das ist nicht der Fall, wenn die Aussage rein deskriptiv ist, indem sie lediglich den Wortlaut einer Norm wiedergibt.
+
+Positive Beispiele:
+<example>"Der Wortlaut von § 37 BWG ermöglicht eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl."</example>
+Hier ist das entscheidende Wort 'ermöglicht', das eine Wertung ausdrückt. Würde das Gericht nur den Wortlaut der Norm wiedergeben, wäre das keine Behauptung.
+
+Negative Beispiele:
+<negative_example>"Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis nach Beendigung der Wahlhandlung festzustellen ist."</negative_example>
+Dabei handelt es sich um die wortwörtliche Wiedergabe des Inhalts einer Norm. Es lässt sich keine sinnvolle Gegenposition bilden.
+<negative_example>Nach § 70 Satz 1 BWO gibt der Wahlvorsteher das Ergebnis im Wahlbezirk 'im Anschluss an die Feststellungen' bekannt und übermittelt es 'auf schnellstem Wege' an den nächsthöheren Wahlausschuss.</negative_example>
+Dies ist eine deskriptive Aussage über die Vorgehensweise laut Gesetz, ohne eigene Interpretation oder kritische Auseinandersetzung.
+
+Satz: {text}
+
+Kontext: {text_with_context}
+
+Deine Antwort wird automatisiert extrahiert, weshalb es wichtig ist, dass sie exakt dem Output-Format entspricht. Begründe immer deine Antwort, bevor du dich entscheidest.
+
+Prüfe anhand der oben genannten Definition, ob es sich um eine Behauptung handelt. Wenn nicht, beende die Antwort mit <ergebnis>[0]</ergebnis>, wenn ja, beende sie mit <ergebnis>[1]</ergebnis>.
+

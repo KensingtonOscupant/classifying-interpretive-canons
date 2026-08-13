@@ -1,0 +1,51 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `wortlaut_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## wortlaut_argument_present ## ]]
+{wortlaut_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Deine Aufgabe ist es, für das Feld `wortlaut_argument_present` zu bestimmen, ob der mit `argument_sentence` bezeichnete Satz ein Wortlautargument enthält. Ein Wortlautargument (Wortlautauslegung) ist eine juristische Auslegungsform, die unmittelbar aus der sprachlichen Bedeutung eines oder mehrerer konkreter Normbestandteile eine bestimmte Interpretationsrichtung ableitet und diese aktiv stützt. Die Bedeutung kann sich nach dem allgemeinen Sprachgebrauch oder nach einem gegebenenfalls feststellbaren besonderen Sprachgebrauch der betreffenden Vorschrift richten.
+        
+        **Positivmerkmale – Ein Wortlautargument liegt vor, sofern alle folgenden Bedingungen erfüllt sind:**
+        
+        - **Gezielte Bezugnahme auf die sprachliche Gestalt:** Der argumentative Schluss greift ein bestimmtes Wort, eine Wendung, eine Satzstruktur oder ein Satzzeichen der Norm auf. Die sprachliche Einheit wird zitiert, benannt oder umschrieben und die Deutung unmittelbar aus ihrer Bedeutung gewonnen. Eine ausführliche linguistische Analyse im selben Satz ist nicht erforderlich; entscheidend ist, dass die Formulierung als solche die Argumentation trägt.
+        - **Festlegung auf eine konkrete Auslegungsrichtung:** Die Bezugnahme auf den Wortlaut wird eingesetzt, um eine bestimmte Deutung der Norm zu begründen, zu bekräftigen oder zu widerlegen. Unverbindliche Aussagen über Deutungsspielräume („der Wortlaut würde … ermöglichen“) oder die Feststellung, der Wortlaut sei unergiebig, genügen nicht. Ebenso wenig reicht es aus, einem Wortlaut jede Bedeutung abzusprechen oder ihn als irrelevant zu erklären – das Argument muss positiv aus der Wortbedeutung schöpfen.
+        - **Tragende Funktion für den Argumentationsgang:** Der spezifische Wortlautbezug ist für die Begründung unverzichtbar; ohne ihn verlöre das Argument seine Überzeugungskraft. Berücksichtige den gesamten Argumentationskontext (`text_with_context`). Ein Wortlautargument kann auch dann vorliegen, wenn der `argument_sentence` selbst nur die Schlussfolgerung formuliert, die sich unmittelbar aus einer zuvor im Text klar erkennbaren Wortlautauslegung ergibt.
+        
+        **Negativabgrenzung – Kein Wortlautargument ist:**
+        
+        - Das bloße Wiedergeben, Zitieren oder Referieren des Norminhalts, ohne dass die Überzeugungskraft aus der spezifischen Formulierung und nicht allein aus dem Regelungsgehalt stammt (z. B. „§ X sieht vor, dass …“ ohne sprachliche Vertiefung).
+        - Ein Argument, das sich auf den Zweck (teleologisch), die Systematik, die Entstehungsgeschichte oder eine Folgenabwägung stützt – auch wenn dabei beiläufig ein Normtext genannt oder zitiert wird. Maßgeblich ist, ob das Argument im Kern aus der Bedeutung der Worte lebt.
+        - Eine Aussage, die lediglich feststellt, dass der Wortlaut mehrere Auslegungen zulässt („Der Wortlaut ist offen …“), keine Hinweise gibt oder die Bedeutung bestimmter Wörter oder Wendungen ausdrücklich bestreitet, für unbeachtlich erklärt oder ihnen argumentativ keine Tragweite beimisst (z. B. „Den Worten … ist keine Bedeutung beizumessen, denn …“). In solchen Fällen baut das Argument nicht auf der sprachlichen Bedeutung auf, sondern entkräftet sie gerade; die Überzeugungskraft beruht dann auf anderen Gesichtspunkten.
+        
+        **Praktische Prüfungsfrage:**
+        
+        Betrachte den gesamten Argumentationskontext (`text_with_context`). Frag dich: *„Beruht die Überzeugungskraft des Arguments wesentlich auf der Bedeutung einzelner Wörter, Wendungen oder der grammatischen Struktur des Normtextes – und nicht nur auf der Tatsache, dass die Norm eine bestimmte Rechtsfolge anordnet oder einen Normbefehl enthält? Wird die sprachliche Gestalt positiv zur Stützung einer bestimmten Lesart herangezogen, und wäre das Argument ohne diesen Bezug nicht schlüssig?“* Verneint der Text die Aussagekraft der Wortbedeutung aktiv oder stuft er sie als unmaßgeblich ein, so fehlt es an einem Wortlautargument. Beantworte die Frage konservativ, aber erkenne einen Wortlautbezug an, sobald der Text erkennbar auf dem Gehalt bestimmter sprachlicher Elemente aufbaut.

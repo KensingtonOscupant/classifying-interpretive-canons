@@ -1,0 +1,1124 @@
+[
+  {
+    "id": 1,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht.",
+      "argument_start_index": 29515,
+      "argument_end_index": 29808,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 5,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen. Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen. Beides läge zeitlich „nach Beendigung der Wahlhandlung“. <potential_argument>Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht.</potential_argument> Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl im Wahlprüfungsverfahren mittelbar Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen, die nach Feststellung des Wahlergebnisses stattfinden (vgl. Ausschussbericht zum Entwurf des Bundeswahlgesetzes 1956, BTDrucks 2/2206, S. 3; Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 46 BWG Rn. 5; Schreiber, BWahlG, 8. Aufl. 2009, § 46 Rn. 21). Der Begriff „Neufeststellung“ setzt voraus, dass bereits zuvor eine Feststellung stattgefunden hat.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 2,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "oy9jrUpIh1",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.",
+      "argument_sentence": "Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne.",
+      "argument_start_index": 9950,
+      "argument_end_index": 10110,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": -4,
+      "text_with_context": "Es trifft zwar zu, daß der Erlaß nach dem Wortlaut der beiden ersten Absätze seines Abschnittes I eine konstitutive Bedeutung für den Erwerb der Staatsangehörigkeit haben könnte. Nach dem Gesamtinhalt des Erlasses, aus dem sich erst sein Sinn und Zweck ergeben, kann ihm aber eine solche Wirkung nicht beigelegt werden. <potential_argument>Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne.</potential_argument> Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen. \"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte. Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. <deutung>Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.</deutung> Diese Auslegung entspricht auch dem Zweck des Erlasses. Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 3,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Beides läge zeitlich „nach Beendigung der Wahlhandlung“.",
+      "argument_start_index": 29458,
+      "argument_end_index": 29514,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 4,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen. Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen. <potential_argument>Beides läge zeitlich „nach Beendigung der Wahlhandlung“.</potential_argument> Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht. Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl im Wahlprüfungsverfahren mittelbar Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen, die nach Feststellung des Wahlergebnisses stattfinden (vgl. Ausschussbericht zum Entwurf des Bundeswahlgesetzes 1956, BTDrucks 2/2206, S. 3; Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 46 BWG Rn. 5; Schreiber, BWahlG, 8. Aufl. 2009, § 46 Rn. 21).",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 4,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "argument_start_index": 34253,
+      "argument_end_index": 34586,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "14",
+      "relative_position": 2,
+      "text_with_context": "Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. <potential_argument>Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.</potential_argument> II. § 43 Abs. 1 Nr. 2, Abs. 2 und Abs. 3 BWG a.F. ist mit dem Grundgesetz, insbesondere mit dem Grundsatz der Gleichheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG, vereinbar.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 5,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "§ 6 Abs. 1 Satz 2 BWG setzt voraus, dass Erst- und Zweitstimme desselben Wählers einander zugeordnet werden können.",
+      "argument_start_index": 27807,
+      "argument_end_index": 27922,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": -5,
+      "text_with_context": "2. Die Entscheidung der Landeswahlleiterin, im Wahlkreis 160 (Dresden I) die gesamte Wahl, nicht nur die Erststimmenwahl, zu verschieben, entsprach den Vorgaben des Bundeswahlgesetzes. § 43 BWG a.F. und alle anderen die Stimmabgabe betreffenden Vorschriften des Bundeswahlgesetzes unterscheiden nicht zwischen den beiden Stimmen, sondern gehen von einer einheitlichen Wahlhandlung und einem einheitlichen Stimmzettel aus (§ 30 Abs. 2, § 34 Abs. 2, § 36 Abs. 1 Satz 1 Buchstabe b, § 37 BWG). <potential_argument>§ 6 Abs. 1 Satz 2 BWG setzt voraus, dass Erst- und Zweitstimme desselben Wählers einander zugeordnet werden können.</potential_argument> Würde man die Nachwahl auf die Erststimme beschränken, müsste für die Nachwahl von den genannten Vorschriften abgewichen werden. Da § 43 Abs. 3 BWG a.F. dazu nicht ermächtigt, sondern umgekehrt die prinzipielle Geltung der für die Hauptwahl geltenden Vorschriften anordnet, sieht das Gesetz keine Aufspaltung der Wahl vor (vgl. Sodan/Kluckert, NJW 2005, S. 3241 <3242>; Schreiber, ZRP 2005, S. 252 <254>). 3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 6,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "-VN7gaV17J",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "1. Art. 16 Abs. 1 Satz 1 GG soll nicht nur nach der Entstehungsgeschichte und seinem Wortlaut, sondern auch nach seinem Sinn verhindern, daß einem deutschen Staatsangehörigen durch hoheitliche Gewalt die Staatsangehörigkeit entzogen wird.",
+      "argument_sentence": "Die Entziehung der deutschen Staatsangehörigkeit setzt aber voraus, daß der Betroffene deutscher Staatsangehöriger ist, d. h. diese Staatsangehörigkeit rechtswirksam erworben hat.",
+      "argument_start_index": 14299,
+      "argument_end_index": 14478,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "13",
+      "relative_position": 1,
+      "text_with_context": "§ 10 StARegG ist jedoch entgegen der Auffassung des vorlegenden Gerichts auch insoweit verfassungsrechtlich nicht zu beanstanden. Die erwähnte Anordnung enthält keine Verletzung des Art. 16 Abs. 1 Satz 1 GG und Art. 3 Abs. 1 GG. <deutung>1. Art. 16 Abs. 1 Satz 1 GG soll nicht nur nach der Entstehungsgeschichte und seinem Wortlaut, sondern auch nach seinem Sinn verhindern, daß einem deutschen Staatsangehörigen durch hoheitliche Gewalt die Staatsangehörigkeit entzogen wird.</deutung> <potential_argument>Die Entziehung der deutschen Staatsangehörigkeit setzt aber voraus, daß der Betroffene deutscher Staatsangehöriger ist, d. h. diese Staatsangehörigkeit rechtswirksam erworben hat.</potential_argument> Das ist bei den Personen, die sich für den Erwerb auf den Erlaß vom 19. Mai 1943 berufen, erst der Fall, wenn ein entsprechender Feststellungsbescheid ergangen ist; die bloße Möglichkeit des Erwerbs der Staatsangehörigkeit steht dem nicht gleich.",
+      "norm": [
+        "Art. 16 Abs. 1 Satz 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 7,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Die Ermittlung, Feststellung und Bekanntgabe des vorläufigen Wahlergebnisses nach der Hauptwahl sind aus verfassungsrechtlicher Sicht nicht zu beanstanden.",
+      "argument_start_index": 34760,
+      "argument_end_index": 34915,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "16",
+      "relative_position": 5,
+      "text_with_context": "Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle. II. § 43 Abs. 1 Nr. 2, Abs. 2 und Abs. 3 BWG a.F. ist mit dem Grundgesetz, insbesondere mit dem Grundsatz der Gleichheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG, vereinbar. <potential_argument>Die Ermittlung, Feststellung und Bekanntgabe des vorläufigen Wahlergebnisses nach der Hauptwahl sind aus verfassungsrechtlicher Sicht nicht zu beanstanden.</potential_argument> Der Grundsatz der Gleichheit der Wahl in Art. 38 Abs. 1 Satz 1 GG sichert die vom Demokratieprinzip vorausgesetzte Gleichberechtigung der Staatsbürger (vgl. BVerfGE 82, 322 <337>; 99, 1 <13>; 121, 266 <295>). Er verlangt, dass alle Staatsbürger das aktive und passive Wahlrecht in formal möglichst gleicher Weise ausüben können, und ist eine der wesentlichen Grundlagen der freiheitlichen demokratischen Grundordnung, wie sie das Grundgesetz verfasst (vgl. BVerfGE 79, 169 <170>; 85, 148 <157>; 121, 266 <295>).",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 8,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "AT4Eg0qhC_",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "In Rechtsprechung und Schrifttum wird die Auffassung vertreten, daß dies auch im Rahmen der Briefkontrolle nach § 119 Abs. 3 StPO zu gelten hat;",
+      "argument_sentence": "denn es ist angesichts der Ähnlichkeit der Ausgangslage bei Durchsuchung und Briefkontrolle nicht einzusehen, daß Briefe, die strafbare Handlungen enthalten, unabhängig von der Frage ihres Ausschlusses von der Beförderung grundsätzlich nicht einstweilen in Beschlag genommen werden dürften.",
+      "argument_start_index": 20712,
+      "argument_end_index": 21002,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "12",
+      "relative_position": 1,
+      "text_with_context": "Bei dieser Sachlage kann die \"Beschlagnahmeanordnung\" nur so verstanden werden, daß der Richter diese über die Voraussetzungen des § 119 Abs. 3 StPO hinausgreifende Maßnahme in sinngemäßer Anwendung des § 108 StPO getroffen hat. Nach dieser Vorschrift sind bei Gelegenheit einer Durchsuchung gefundene Gegenstände, die zwar in keiner Beziehung zu der Untersuchung stehen, aber auf die Verübung einer anderen Straftat hindeuten, unter Benachrichtigung der Staatsanwaltschaft einstweilen in Beschlag zu nehmen. <deutung>In Rechtsprechung und Schrifttum wird die Auffassung vertreten, daß dies auch im Rahmen der Briefkontrolle nach § 119 Abs. 3 StPO zu gelten hat;</deutung> <potential_argument>denn es ist angesichts der Ähnlichkeit der Ausgangslage bei Durchsuchung und Briefkontrolle nicht einzusehen, daß Briefe, die strafbare Handlungen enthalten, unabhängig von der Frage ihres Ausschlusses von der Beförderung grundsätzlich nicht einstweilen in Beschlag genommen werden dürften.</potential_argument> b) Wird der Brief eines Untersuchungsgefangenen, wie hier, in sinngemäßer Anwendung des § 108 StPO sichergestellt und der Staatsanwaltschaft zur weiteren Veranlassung zugeleitet, so kann sich der Betroffene mit dem Ziel der Herausgabe des Briefes an die Staatsanwaltschaft wenden, jederzeit auf Entscheidung des zuständigen Richters antragen (§ 98 Abs. 2 StPO) und gegen eine etwaige Beschlagnahme im Vorverfahren Beschwerde einlegen (§ 304 Abs. 1 StPO). Beruht die spätere Verurteilung des Betroffenen auf der nach seiner Ansicht verfassungswidrigen Verwertung des beschlagnahmten Gegenstandes, so kann er sich gegen sie - nach Erschöpfung des Rechtswegs - mit der Verfassungsbeschwerde wenden.",
+      "norm": [
+        "§ 119 Abs. 3 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Begründet die Deutuung, dass das zu § 108 Gesagte auf § 119 übertragbar sei"
+    }
+  },
+  {
+    "id": 9,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Auch § 82 Abs. 6 BWO erlaubt nicht, die Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse erst im Anschluss an die Nachwahl vorzunehmen.",
+      "argument_start_index": 32688,
+      "argument_end_index": 32846,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "12",
+      "relative_position": -5,
+      "text_with_context": "Das endgültige Wahlergebnis ist nach § 79 Abs. 1 BWO bekanntzugeben, „sobald die Feststellungen abgeschlossen sind“. Diese Vorschriften lassen keinen Zweifel daran, dass die Bekanntgabe der Ergebnisse so schnell wie möglich nach der Feststellung der Ergebnisse erfolgen soll. <potential_argument>Auch § 82 Abs. 6 BWO erlaubt nicht, die Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse erst im Anschluss an die Nachwahl vorzunehmen.</potential_argument> Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 79 BWO Nr. 6; Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 7), nicht aber die Wahlorgane auf der Wahlbezirks-, der Wahlkreis- und der Bundesebene zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO. c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt. Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 10,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "UoFZ8aHSz1",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "11",
+      "deutung_sentence": "Diese Vorschriften lassen keinen Zweifel daran, dass die Bekanntgabe der Ergebnisse so schnell wie möglich nach der Feststellung der Ergebnisse erfolgen soll.",
+      "argument_sentence": "Nach § 70 Satz 1 BWO gibt der Wahlvorsteher das Ergebnis im Wahlbezirk „im Anschluss an die Feststellungen“ bekannt und übermittelt es „auf schnellstem Wege“ an den nächsthöheren Wahlausschuss.",
+      "argument_start_index": 32050,
+      "argument_end_index": 32243,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "11",
+      "relative_position": -3,
+      "text_with_context": "Diese Vorgaben gelten auch bei der zeitlich getrennten Haupt- und Nachwahl, um in jedem Wahlabschnitt diesen hinter den Regelungen stehenden Grundsätzen zu genügen. Soweit der Beschwerdeführer fordert, das vorläufige Ergebnis der Hauptwahl erst nach der Nachwahl bekanntzugeben, findet dies im geltenden Wahlrecht keine Grundlage. <potential_argument>Nach § 70 Satz 1 BWO gibt der Wahlvorsteher das Ergebnis im Wahlbezirk „im Anschluss an die Feststellungen“ bekannt und übermittelt es „auf schnellstem Wege“ an den nächsthöheren Wahlausschuss.</potential_argument> Nach § 71 Abs. 6 BWO geben die Wahlleiter nach Durchführung der ohne Vorliegen der Wahlniederschriften möglichen Überprüfungen die vorläufigen Wahlergebnisse bekannt. Das endgültige Wahlergebnis ist nach § 79 Abs. 1 BWO bekanntzugeben, „sobald die Feststellungen abgeschlossen sind“. <deutung>Diese Vorschriften lassen keinen Zweifel daran, dass die Bekanntgabe der Ergebnisse so schnell wie möglich nach der Feststellung der Ergebnisse erfolgen soll.</deutung> Auch § 82 Abs. 6 BWO erlaubt nicht, die Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse erst im Anschluss an die Nachwahl vorzunehmen. Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 79 BWO Nr. 6; Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 7), nicht aber die Wahlorgane auf der Wahlbezirks-, der Wahlkreis- und der Bundesebene zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO.",
+      "norm": [
+        "§ 70 Satz 1 BWO",
+        "§ 71 Abs. 6 BWO",
+        "§ 79 Abs. 1 BWO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Benennt den Wortlaut, auf den sich die Deutung allgemein beruft."
+    }
+  },
+  {
+    "id": 11,
+    "row": {
+      "decision_name": "ls20130219_1bvl000111",
+      "deutung_id": "4HshqUgERn",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.",
+      "argument_sentence": "Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>).",
+      "argument_start_index": 39834,
+      "argument_end_index": 39963,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 5,
+      "text_with_context": "Unabhängig vom Geschlecht gelten jedoch Personen, die weder in einer biologischen noch in einer rechtlichen Elternbeziehung zu einem Kind stehen, grundsätzlich nicht allein deshalb als Elternteile im verfassungsrechtlichen Sinne, weil sie in sozial-familiärer Verbindung mit dem Kind leben (2.). 1. Sofern das einfache Recht die rechtliche Elternschaft zweier gleichgeschlechtlicher Partner begründet, sind diese auch im verfassungsrechtlichen Sinne als Eltern anzusehen. <deutung>Art. 6 Abs. 2 Satz 1 GG schützt nicht nur verschiedengeschlechtliche Eltern, sondern schützt auch zwei Elternteile gleichen Geschlechts.</deutung> a) Dies folgt schon aus der Kindeswohlfunktion des Elterngrundrechts. Das Kindeswohl ist wesensbestimmender Bestandteil des Art. 6 Abs. 2 GG (vgl. BVerfGE 108, 82 <102>). Die verfassungsrechtliche Gewährleistung des Elternrechts dient in erster Linie dem Schutz des Kindes. Sie beruht auf dem Gedanken, dass in aller Regel den Eltern das Wohl des Kindes mehr am Herzen liegt als irgendeiner anderen Person oder Institution. <potential_argument>Das Elternrecht ist um des Kindes willen gegen Eingriffe des Staates geschützt (vgl. BVerfGE 59, 360 <376 f.>; 61, 358 <371 f.>).</potential_argument> Für die Schutzbedürftigkeit dieses zum Wohle des Kindes gewährten Elternrechts gegenüber dem Staat macht es keinen Unterschied, ob die Eltern gleichen oder verschiedenen Geschlechts sind. b) Der Wortlaut des Elterngrundrechts steht einer Anwendung auf zwei Personen gleichen Geschlechts nicht entgegen.",
+      "norm": [
+        "Art. 6 Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 12,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "ow0FXRxgnN",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "19",
+      "deutung_sentence": "Das Grundgesetz regelt in Art. 38 Abs. 1 und Abs. 2 GG lediglich Wahlgrundsätze zur Wahl des Deutschen Bundestages.",
+      "argument_sentence": "Der Gesetzgeber hat von dieser Ermächtigung gemäß Art. 38 Abs. 3 GG Gebrauch gemacht und mit dem Bundeswahlgesetz Regelungen für die Wahlen getroffen.",
+      "argument_start_index": 36909,
+      "argument_end_index": 37059,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "19",
+      "relative_position": 2,
+      "text_with_context": "Hingegen bedeutet Wahlgleichheit bei der Verhältniswahl, dass jeder Wähler mit seiner Stimme den gleichen Einfluss auf die Zusammensetzung der Volksvertretung haben muss (Erfolgswertgleichheit, vgl. BVerfGE 1, 208 <246>; 121, 266 <296>). Alle Parteien sollen in einem möglichst den Stimmenzahlen angenäherten Verhältnis in dem zu wählenden Organ vertreten sein (vgl. BVerfGE 121, 266 <296>). <deutung>Das Grundgesetz regelt in Art. 38 Abs. 1 und Abs. 2 GG lediglich Wahlgrundsätze zur Wahl des Deutschen Bundestages.</deutung> Der Verfassungsgeber hat die konkrete Ausgestaltung des Wahlsystems bewusst offen gelassen. <potential_argument>Der Gesetzgeber hat von dieser Ermächtigung gemäß Art. 38 Abs. 3 GG Gebrauch gemacht und mit dem Bundeswahlgesetz Regelungen für die Wahlen getroffen.</potential_argument> Er ist dabei aufgerufen, ein Stück materiellen Verfassungsrechts auszufüllen (vgl. BVerfGE 1, 208 <246>; 121, 266 <296>). Bei der Ausführung dieses Regelungsauftrags sind Differenzierungen hinsichtlich des Grundsatzes der Gleichheit der Wahl nicht ausgeschlossen.",
+      "norm": [
+        "Art. 38 Abs. 1 und Abs. 2 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 13,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Der Grundsatz der Gleichheit der Wahl in Art. 38 Abs. 1 Satz 1 GG sichert die vom Demokratieprinzip vorausgesetzte Gleichberechtigung der Staatsbürger (vgl. BVerfGE 82, 322 <337>; 99, 1 <13>; 121, 266 <295>).",
+      "argument_start_index": 34917,
+      "argument_end_index": 35125,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "17",
+      "relative_position": 6,
+      "text_with_context": "Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle. II. § 43 Abs. 1 Nr. 2, Abs. 2 und Abs. 3 BWG a.F. ist mit dem Grundgesetz, insbesondere mit dem Grundsatz der Gleichheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG, vereinbar. Die Ermittlung, Feststellung und Bekanntgabe des vorläufigen Wahlergebnisses nach der Hauptwahl sind aus verfassungsrechtlicher Sicht nicht zu beanstanden. <potential_argument>Der Grundsatz der Gleichheit der Wahl in Art. 38 Abs. 1 Satz 1 GG sichert die vom Demokratieprinzip vorausgesetzte Gleichberechtigung der Staatsbürger (vgl. BVerfGE 82, 322 <337>; 99, 1 <13>; 121, 266 <295>).</potential_argument> Er verlangt, dass alle Staatsbürger das aktive und passive Wahlrecht in formal möglichst gleicher Weise ausüben können, und ist eine der wesentlichen Grundlagen der freiheitlichen demokratischen Grundordnung, wie sie das Grundgesetz verfasst (vgl. BVerfGE 79, 169 <170>; 85, 148 <157>; 121, 266 <295>). aa) Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 14,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "BQrzCG-q9y",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "18",
+      "deutung_sentence": "aa) Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen.",
+      "argument_sentence": "Dies bedeutet, dass die Stimme eines jeden Wahlberechtigten den gleichen Zählwert und die gleiche rechtliche Erfolgschance haben muss (vgl. BVerfGE 95, 335 <353 f.>; 121, 266 <295>).",
+      "argument_start_index": 35538,
+      "argument_end_index": 35720,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "18",
+      "relative_position": 1,
+      "text_with_context": "Der Grundsatz der Gleichheit der Wahl in Art. 38 Abs. 1 Satz 1 GG sichert die vom Demokratieprinzip vorausgesetzte Gleichberechtigung der Staatsbürger (vgl. BVerfGE 82, 322 <337>; 99, 1 <13>; 121, 266 <295>). Er verlangt, dass alle Staatsbürger das aktive und passive Wahlrecht in formal möglichst gleicher Weise ausüben können, und ist eine der wesentlichen Grundlagen der freiheitlichen demokratischen Grundordnung, wie sie das Grundgesetz verfasst (vgl. BVerfGE 79, 169 <170>; 85, 148 <157>; 121, 266 <295>). <deutung>aa) Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen.</deutung> <potential_argument>Dies bedeutet, dass die Stimme eines jeden Wahlberechtigten den gleichen Zählwert und die gleiche rechtliche Erfolgschance haben muss (vgl. BVerfGE 95, 335 <353 f.>; 121, 266 <295>).</potential_argument> Alle Wähler sollen mit der Stimme, die sie abgeben, den gleichen Einfluss auf das Wahlergebnis haben. Dieser Maßstab wirkt sich im Rahmen des jeweiligen Wahlsystems unterschiedlich aus (vgl. BVerfGE 1, 208 <244>; 95, 335 <353 f.>; 121, 266 <295 f.>).",
+      "norm": [
+        "Art. 38 Abs. 1 S. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Erläutert lediglich Inhalt des Grundsatzes, erläutert aber nicht, warum dieser so zu verstehen ist."
+    }
+  },
+  {
+    "id": 15,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "KtXpk_Hd5h",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "12",
+      "deutung_sentence": "Auch § 82 Abs. 6 BWO erlaubt nicht, die Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse erst im Anschluss an die Nachwahl vorzunehmen.",
+      "argument_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_start_index": 33846,
+      "argument_end_index": 34030,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 5,
+      "text_with_context": "Das endgültige Wahlergebnis ist nach § 79 Abs. 1 BWO bekanntzugeben, „sobald die Feststellungen abgeschlossen sind“. Diese Vorschriften lassen keinen Zweifel daran, dass die Bekanntgabe der Ergebnisse so schnell wie möglich nach der Feststellung der Ergebnisse erfolgen soll. <deutung>Auch § 82 Abs. 6 BWO erlaubt nicht, die Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse erst im Anschluss an die Nachwahl vorzunehmen.</deutung> Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 79 BWO Nr. 6; Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 7), nicht aber die Wahlorgane auf der Wahlbezirks-, der Wahlkreis- und der Bundesebene zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO. c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt. Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <potential_argument>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</potential_argument> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "norm": [
+        "§ 82 Abs. 6 BWO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Vorschrift sagt nichts über die Regelungsabsicht des Gesetzgebers hinsichtlich § 82 VI BWO aus."
+    }
+  },
+  {
+    "id": 16,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.",
+      "argument_start_index": 28961,
+      "argument_end_index": 29235,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": 2,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. <potential_argument>a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.</potential_argument> Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen. Beides läge zeitlich „nach Beendigung der Wahlhandlung“.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 17,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "s-vNXvOSHe",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_start_index": 33846,
+      "argument_end_index": 34030,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": 1,
+      "text_with_context": "c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt. Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. <deutung>Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19).</deutung> <potential_argument>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</potential_argument> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Äußert nur eine Auffassung des Gesetzgebers; ob es sich hierbei um die bisherige oder eine neue handelt, kommt nicht zum Ausdruck."
+    }
+  },
+  {
+    "id": 18,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "gXpOXfiuVP",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "9",
+      "deutung_sentence": "Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht.",
+      "argument_sentence": "Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl im Wahlprüfungsverfahren mittelbar Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen, die nach Feststellung des Wahlergebnisses stattfinden (vgl. Ausschussbericht zum Entwurf des Bundeswahlgesetzes 1956, BTDrucks 2/2206, S. 3; Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 46 BWG Rn. 5; Schreiber, BWahlG, 8. Aufl. 2009, § 46 Rn. 21).",
+      "argument_start_index": 29809,
+      "argument_end_index": 30249,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 1,
+      "text_with_context": "Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen. Beides läge zeitlich „nach Beendigung der Wahlhandlung“. <deutung>Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht.</deutung> <potential_argument>Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl im Wahlprüfungsverfahren mittelbar Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen, die nach Feststellung des Wahlergebnisses stattfinden (vgl. Ausschussbericht zum Entwurf des Bundeswahlgesetzes 1956, BTDrucks 2/2206, S. 3; Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 46 BWG Rn. 5; Schreiber, BWahlG, 8. Aufl. 2009, § 46 Rn. 21).</potential_argument> Der Begriff „Neufeststellung“ setzt voraus, dass bereits zuvor eine Feststellung stattgefunden hat. Dass diese teilweise „vorläufig“ ist (vgl. Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 9), ändert hieran nichts.",
+      "norm": [
+        "§ 37 BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 1,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": "Ergänzt das im vergangenen Satz begonnene systematische Argument"
+    }
+  },
+  {
+    "id": 19,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt.",
+      "argument_start_index": 28449,
+      "argument_end_index": 28537,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "7",
+      "relative_position": -1,
+      "text_with_context": "Da § 43 Abs. 3 BWG a.F. dazu nicht ermächtigt, sondern umgekehrt die prinzipielle Geltung der für die Hauptwahl geltenden Vorschriften anordnet, sieht das Gesetz keine Aufspaltung der Wahl vor (vgl. Sodan/Kluckert, NJW 2005, S. 3241 <3242>; Schreiber, ZRP 2005, S. 252 <254>). 3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. <potential_argument>Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt.</potential_argument> <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 20,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "K-cKvHV0aq",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "11",
+      "deutung_sentence": "In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu.",
+      "argument_sentence": "In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu.",
+      "argument_start_index": 14309,
+      "argument_end_index": 14545,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "11",
+      "relative_position": 0,
+      "text_with_context": "Das Landgericht verliert eines der Grundanliegen des Bundeszentralregistergesetzes aus den Augen, wenn es meint, aus § 42 BZRG entnehmen zu müssen, daß die Auskünfte auch dann nicht an Dritte weitergegeben werden dürften, wenn dies in der Strafprozeßordnung für die Zwecke eines rechtsstaatlichen Verfahrens vorgesehen ist. Wäre dies allgemein zutreffend, könnten die Vorstrafen des Angeklagten auch nicht im Beisein des Verteidigers oder gar der Öffentlichkeit in der Hauptverhandlung verlesen oder erörtert werden. <deutung><potential_argument>In Wahrheit kommt der Vorschrift, wonach unbeschränkte Auskünfte aus dem Zentralregister an Behörden \"nur den mit der Entgegennahme betrauten Bediensteten zur Kenntnis gebracht werden\" dürfen, eine derart weitgehende Bedeutung nicht zu.</potential_argument></deutung> Der Bundesminister der Justiz und der Justizminister des Landes Niedersachsen weisen zutreffend darauf hin, daß sie lediglich bezweckt, der unnötigen Verbreitung der Registerauskunft innerhalb der auskunftsberechtigten Behörden entgegenzuwirken. Dies kann mit der wünschenswerten Klarheit auch aus den Gesetzesmaterialien entnommen werden (Schriftlicher Bericht des Sonderausschusses für die Strafrechtsreform, BTDrucks. VI/1550, S. 20; Deutscher Bundestag, 6. Wp., 24. Sitzung des Sonderausschusses für die Strafrechtsreform vom 15. Oktober 1970, StenBer. S. 765 bis 768; vgl. ferner 26. Sitzung vom 5. November 1970, StenBer. S. 798 f.).",
+      "norm": [
+        "§ 42 BZRG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Es könnte sich bei dem Einschub um ein Argument handeln. Die Aussage des Satzes wird aber dadurch nicht weiter argumentativ belegt. Ein Argument müsste hier erklären, warum eine engere Auslegung der Regelung aus § 42 als die des Landgerichts geboten ist. Der Spruchkörper zitiert hier zwar den Wortlaut, aber der Wortlaut deutet mit seinem Wort \"nur\" gerade auf eine Beschränkung hin, die (zumindest ohne nähere Begründung) für ein besonders weites Verbot spricht und damit nicht die Deutung unterstützt. Der Einschub ist vermutlich eher als Kontext gedacht, um dem Leser die richtige Textstelle vor Augen zu führen, nicht aber, um ihn mit dem Einschub selbst bereits zu überzeugen."
+    }
+  },
+  {
+    "id": 21,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "cSRU_fkAMc",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten.",
+      "argument_sentence": "Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten.",
+      "argument_start_index": 10385,
+      "argument_end_index": 10651,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "7",
+      "relative_position": 0,
+      "text_with_context": "Das Recht zur Akteneinsicht ist, sofern die Ermittlungen förmlich abgeschlossen sind (§ 169 a StPO), zwar nach Ort, Zeitpunkt und Dauer der Einsichtnahme modifizierbar, hinsichtlich seines Umfangs aber weder eingeschränkt noch beschränkbar. Das Einsichtsrecht erstreckt sich unzweifelhaft auf die vollständigen Akten und Aktenteile, welche die Staatsanwaltschaft dem Gericht als möglicherweise bedeutsam für das Verfahren und die Entscheidung über die Schuld- und Straffrage zugeleitet hat, die das Gericht angelegt oder zur Erfüllung seiner Aufklärungspflicht (§ 244 Abs. 2 StPO) beigezogen hat. <deutung><potential_argument>Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten.</potential_argument></deutung> Für den hiermit bezeichneten Aktenbestand kommt eine Beschränkung des Einsichtsrechts, wie in Rechtsprechung und Literatur anerkannt ist, grundsätzlich nicht in Frage (vgl. BGHSt 30, 131 [138] = NJW 1981, S. 2267 [2268]; OLG Karlsruhe, AnwBl. 1981, S. 18 f.; OLG Koblenz, NJW 1981, S. 1570; Dünnebier in Löwe/Rosenberg, StPO, 23. Aufl., § 147, Rdnrn. 4 und 5; Müller in KMR, 7. Aufl., § 147 StPO, Rdnrn. 3 ff.; ferner Nr. 111 Abs. 5 RiStBV). Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.",
+      "norm": [
+        "§ 147 Abs. 1 StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Die Nennung einer Norm, hier § 199 II 2 StPO, reicht für sich genommen noch nicht für als Argument, bspw. als systematische Auslegung."
+    }
+  },
+  {
+    "id": 22,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Da § 43 Abs. 3 BWG a.F. dazu nicht ermächtigt, sondern umgekehrt die prinzipielle Geltung der für die Hauptwahl geltenden Vorschriften anordnet, sieht das Gesetz keine Aufspaltung der Wahl vor (vgl. Sodan/Kluckert, NJW 2005, S. 3241 <3242>; Schreiber, ZRP 2005, S. 252 <254>).",
+      "argument_start_index": 28052,
+      "argument_end_index": 28328,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": -3,
+      "text_with_context": "§ 6 Abs. 1 Satz 2 BWG setzt voraus, dass Erst- und Zweitstimme desselben Wählers einander zugeordnet werden können. Würde man die Nachwahl auf die Erststimme beschränken, müsste für die Nachwahl von den genannten Vorschriften abgewichen werden. <potential_argument>Da § 43 Abs. 3 BWG a.F. dazu nicht ermächtigt, sondern umgekehrt die prinzipielle Geltung der für die Hauptwahl geltenden Vorschriften anordnet, sieht das Gesetz keine Aufspaltung der Wahl vor (vgl. Sodan/Kluckert, NJW 2005, S. 3241 <3242>; Schreiber, ZRP 2005, S. 252 <254>).</potential_argument> 3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 23,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird.",
+      "argument_start_index": 28755,
+      "argument_end_index": 28959,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "7",
+      "relative_position": 1,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> <potential_argument>Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird.</potential_argument> a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen. Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 24,
+    "row": {
+      "decision_name": "BVerfGE14,142",
+      "deutung_id": "oy9jrUpIh1",
+      "ebene1nr_deutung": "3",
+      "absatz_id_deutung": "4",
+      "deutung_sentence": "Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.",
+      "argument_sentence": "Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.",
+      "argument_start_index": 10111,
+      "argument_end_index": 10334,
+      "ebene1nr_argument": "3",
+      "absatz_id_argument": "4",
+      "relative_position": -3,
+      "text_with_context": "Nach dem Gesamtinhalt des Erlasses, aus dem sich erst sein Sinn und Zweck ergeben, kann ihm aber eine solche Wirkung nicht beigelegt werden. Der dritte Absatz des Abschnittes I schränkt die getroffene allgemeine Regelung bereits dahin ein, daß im Einzelfall auch \"etwas anderes\" bestimmt werden könne. <potential_argument>Diese Einschränkung kann schon nach ihrem Wortlaut nicht dahin verstanden werden, daß sie nur die Möglichkeit bieten sollte, einem Ausländer nachträglich die nach dem Erlaß erworbene Staatsangehörigkeit wieder zu entziehen.</potential_argument> \"Eine andere Bestimmung treffen\" kann in diesem Zusammenhang nur heißen, daß es möglich bleiben soll, einem Ausländer die deutsche Staatsangehörigkeit auch dann nicht zu verleihen, wenn er die Voraussetzungen für ihren Erwerb nach dem Erlaß erfüllt hatte. Konnte aber im Einzelfall eine dahingehende Anordnung getroffen werden, dann war kein Ausländer bereits mit der Verkündung des Erlasses oder seinem Eintritt in die Wehrmacht oder einem ihr gleichgestellten Verband deutscher Staatsangehöriger geworden, weil ungewiß blieb, ob nicht gerade in seinem Fall etwas anderes bestimmt werden würde. <deutung>Schon nach dem Wortlaut ist somit der Erwerb der deutschen Staatsangehörigkeit von einer entsprechenden Feststellung abhängig.</deutung> Diese Auslegung entspricht auch dem Zweck des Erlasses. Die betroffenen Ausländer sollten deutsche Staatsangehörige erst werden, wenn geprüft war, ob nicht eine von der allgemeinen Regelung abweichende Feststellung zu treffen sei.",
+      "norm": [
+        "Der dritte Absatz des Abschnittes I des Erlasses vom 19. Mai 1943"
+      ]
+    },
+    "observed": {
+      "wortlaut": 1,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 25,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "§ 43 Abs. 1 Nr. 2, Abs. 2 und Abs. 3 BWG a.F. ist mit dem Grundgesetz, insbesondere mit dem Grundsatz der Gleichheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG, vereinbar.",
+      "argument_start_index": 34593,
+      "argument_end_index": 34759,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "16",
+      "relative_position": 4,
+      "text_with_context": "Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle. II. <potential_argument>§ 43 Abs. 1 Nr. 2, Abs. 2 und Abs. 3 BWG a.F. ist mit dem Grundgesetz, insbesondere mit dem Grundsatz der Gleichheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG, vereinbar.</potential_argument> Die Ermittlung, Feststellung und Bekanntgabe des vorläufigen Wahlergebnisses nach der Hauptwahl sind aus verfassungsrechtlicher Sicht nicht zu beanstanden. Der Grundsatz der Gleichheit der Wahl in Art. 38 Abs. 1 Satz 1 GG sichert die vom Demokratieprinzip vorausgesetzte Gleichberechtigung der Staatsbürger (vgl. BVerfGE 82, 322 <337>; 99, 1 <13>; 121, 266 <295>).",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 26,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 79 BWO Nr. 6; Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 7), nicht aber die Wahlorgane auf der Wahlbezirks-, der Wahlkreis- und der Bundesebene zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO.",
+      "argument_start_index": 32847,
+      "argument_end_index": 33232,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "12",
+      "relative_position": -4,
+      "text_with_context": "Diese Vorschriften lassen keinen Zweifel daran, dass die Bekanntgabe der Ergebnisse so schnell wie möglich nach der Feststellung der Ergebnisse erfolgen soll. Auch § 82 Abs. 6 BWO erlaubt nicht, die Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse erst im Anschluss an die Nachwahl vorzunehmen. <potential_argument>Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 79 BWO Nr. 6; Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 7), nicht aber die Wahlorgane auf der Wahlbezirks-, der Wahlkreis- und der Bundesebene zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO.</potential_argument> c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt. Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 27,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_start_index": 33630,
+      "argument_end_index": 33845,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": -1,
+      "text_with_context": "c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt. Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. <potential_argument>Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19).</potential_argument> <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 28,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Würde man die Nachwahl auf die Erststimme beschränken, müsste für die Nachwahl von den genannten Vorschriften abgewichen werden.",
+      "argument_start_index": 27923,
+      "argument_end_index": 28051,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": -4,
+      "text_with_context": "§ 43 BWG a.F. und alle anderen die Stimmabgabe betreffenden Vorschriften des Bundeswahlgesetzes unterscheiden nicht zwischen den beiden Stimmen, sondern gehen von einer einheitlichen Wahlhandlung und einem einheitlichen Stimmzettel aus (§ 30 Abs. 2, § 34 Abs. 2, § 36 Abs. 1 Satz 1 Buchstabe b, § 37 BWG). § 6 Abs. 1 Satz 2 BWG setzt voraus, dass Erst- und Zweitstimme desselben Wählers einander zugeordnet werden können. <potential_argument>Würde man die Nachwahl auf die Erststimme beschränken, müsste für die Nachwahl von den genannten Vorschriften abgewichen werden.</potential_argument> Da § 43 Abs. 3 BWG a.F. dazu nicht ermächtigt, sondern umgekehrt die prinzipielle Geltung der für die Hauptwahl geltenden Vorschriften anordnet, sieht das Gesetz keine Aufspaltung der Wahl vor (vgl. Sodan/Kluckert, NJW 2005, S. 3241 <3242>; Schreiber, ZRP 2005, S. 252 <254>). 3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 29,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl im Wahlprüfungsverfahren mittelbar Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen, die nach Feststellung des Wahlergebnisses stattfinden (vgl. Ausschussbericht zum Entwurf des Bundeswahlgesetzes 1956, BTDrucks 2/2206, S. 3; Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 46 BWG Rn. 5; Schreiber, BWahlG, 8. Aufl. 2009, § 46 Rn. 21).",
+      "argument_start_index": 29809,
+      "argument_end_index": 30249,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 6,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen. Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen. Beides läge zeitlich „nach Beendigung der Wahlhandlung“. Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht. <potential_argument>Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl im Wahlprüfungsverfahren mittelbar Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen, die nach Feststellung des Wahlergebnisses stattfinden (vgl. Ausschussbericht zum Entwurf des Bundeswahlgesetzes 1956, BTDrucks 2/2206, S. 3; Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 46 BWG Rn. 5; Schreiber, BWahlG, 8. Aufl. 2009, § 46 Rn. 21).</potential_argument> Der Begriff „Neufeststellung“ setzt voraus, dass bereits zuvor eine Feststellung stattgefunden hat. Dass diese teilweise „vorläufig“ ist (vgl. Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 9), ändert hieran nichts.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 30,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "BQrzCG-q9y",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "18",
+      "deutung_sentence": "aa) Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen.",
+      "argument_sentence": "Alle Wähler sollen mit der Stimme, die sie abgeben, den gleichen Einfluss auf das Wahlergebnis haben.",
+      "argument_start_index": 35721,
+      "argument_end_index": 35822,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "18",
+      "relative_position": 2,
+      "text_with_context": "Der Grundsatz der Gleichheit der Wahl in Art. 38 Abs. 1 Satz 1 GG sichert die vom Demokratieprinzip vorausgesetzte Gleichberechtigung der Staatsbürger (vgl. BVerfGE 82, 322 <337>; 99, 1 <13>; 121, 266 <295>). Er verlangt, dass alle Staatsbürger das aktive und passive Wahlrecht in formal möglichst gleicher Weise ausüben können, und ist eine der wesentlichen Grundlagen der freiheitlichen demokratischen Grundordnung, wie sie das Grundgesetz verfasst (vgl. BVerfGE 79, 169 <170>; 85, 148 <157>; 121, 266 <295>). <deutung>aa) Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen.</deutung> Dies bedeutet, dass die Stimme eines jeden Wahlberechtigten den gleichen Zählwert und die gleiche rechtliche Erfolgschance haben muss (vgl. BVerfGE 95, 335 <353 f.>; 121, 266 <295>). <potential_argument>Alle Wähler sollen mit der Stimme, die sie abgeben, den gleichen Einfluss auf das Wahlergebnis haben.</potential_argument> Dieser Maßstab wirkt sich im Rahmen des jeweiligen Wahlsystems unterschiedlich aus (vgl. BVerfGE 1, 208 <244>; 95, 335 <353 f.>; 121, 266 <295 f.>). Bei der Mehrheitswahl fordert der Grundsatz der Gleichheit der Wahl über den gleichen Zählwert aller Stimmen hinaus nur, dass bei der Wahl alle Wähler auf der Grundlage möglichst gleichgroßer Wahlkreise und daher mit annähernd gleichem Stimmgewicht am Kreationsvorgang teilnehmen können (vgl. BVerfGE 95, 335 <353>; 121, 266 <295 f.>).",
+      "norm": [
+        "Art. 38 Abs. 1 S. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Hier nicht ganz eindeutig, ob nur Inhalt des Grundsatzes erläutert wird oder auch Grund des Grundsatzes. Tendenziell handelt es sich eher um eine Erläuterung des vorangegangenen Satzes und damit nicht eine Begründung, warum der Grundsatz so zu verstehen ist."
+    }
+  },
+  {
+    "id": 31,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt.",
+      "argument_start_index": 33234,
+      "argument_end_index": 33411,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": -3,
+      "text_with_context": "Auch § 82 Abs. 6 BWO erlaubt nicht, die Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse erst im Anschluss an die Nachwahl vorzunehmen. Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 79 BWO Nr. 6; Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 7), nicht aber die Wahlorgane auf der Wahlbezirks-, der Wahlkreis- und der Bundesebene zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO. <potential_argument>c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt.</potential_argument> Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 32,
+    "row": {
+      "decision_name": "BVerfGE57,170",
+      "deutung_id": "JvngfIYdQt",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "6",
+      "deutung_sentence": "Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.",
+      "argument_sentence": "Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten.",
+      "argument_start_index": 15112,
+      "argument_end_index": 15265,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "6",
+      "relative_position": 2,
+      "text_with_context": "Das Oberlandesgericht hat die Tragweite des Art. 2 Abs. 1 GG im familiären Bereich verkannt. Wie das Bundesverfassungsgericht entschieden hat, erfährt das durch Art. 2 Abs. 1 GG verbürgte Gebot der Achtung der Entfaltungsfreiheit im privaten Lebensbereich durch die Verfassungsgarantie von Ehe und Familie eine besondere Verstärkung (BVerfGE 42, 234 [236]). <deutung>Der Schutzbereich des Art. 6 Abs. 1 GG umfaßt auch das Verhältnis zwischen Eltern und ihren volljährigen Kindern.</deutung> Schon nach der gesetzlichen Ausgestaltung erschöpft sich die Beziehung zwischen Eltern und Kindern nicht in der Erziehungsfunktion der Familie. <potential_argument>Die herkömmliche Regelung des Unterhaltsrechts verweist deutlich auf eine lebenslange Verpflichtung von Eltern und Kindern, einander Beistand zu leisten.</potential_argument> Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert. Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).",
+      "norm": [
+        "Art. 6 Abs. 1 GG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 1,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 1,
+      "reasoning": ""
+    }
+  },
+  {
+    "id": 33,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen.",
+      "argument_start_index": 29237,
+      "argument_end_index": 29457,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 3,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen. <potential_argument>Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen.</potential_argument> Beides läge zeitlich „nach Beendigung der Wahlhandlung“. Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 34,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Er verlangt, dass alle Staatsbürger das aktive und passive Wahlrecht in formal möglichst gleicher Weise ausüben können, und ist eine der wesentlichen Grundlagen der freiheitlichen demokratischen Grundordnung, wie sie das Grundgesetz verfasst (vgl. BVerfGE 79, 169 <170>; 85, 148 <157>; 121, 266 <295>).",
+      "argument_start_index": 35126,
+      "argument_end_index": 35428,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "17",
+      "relative_position": 7,
+      "text_with_context": "Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle. II. § 43 Abs. 1 Nr. 2, Abs. 2 und Abs. 3 BWG a.F. ist mit dem Grundgesetz, insbesondere mit dem Grundsatz der Gleichheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG, vereinbar. Die Ermittlung, Feststellung und Bekanntgabe des vorläufigen Wahlergebnisses nach der Hauptwahl sind aus verfassungsrechtlicher Sicht nicht zu beanstanden. Der Grundsatz der Gleichheit der Wahl in Art. 38 Abs. 1 Satz 1 GG sichert die vom Demokratieprinzip vorausgesetzte Gleichberechtigung der Staatsbürger (vgl. BVerfGE 82, 322 <337>; 99, 1 <13>; 121, 266 <295>). <potential_argument>Er verlangt, dass alle Staatsbürger das aktive und passive Wahlrecht in formal möglichst gleicher Weise ausüben können, und ist eine der wesentlichen Grundlagen der freiheitlichen demokratischen Grundordnung, wie sie das Grundgesetz verfasst (vgl. BVerfGE 79, 169 <170>; 85, 148 <157>; 121, 266 <295>).</potential_argument> aa) Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen. Dies bedeutet, dass die Stimme eines jeden Wahlberechtigten den gleichen Zählwert und die gleiche rechtliche Erfolgschance haben muss (vgl. BVerfGE 95, 335 <353 f.>; 121, 266 <295>).",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 35,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Der Begriff „Neufeststellung“ setzt voraus, dass bereits zuvor eine Feststellung stattgefunden hat.",
+      "argument_start_index": 30250,
+      "argument_end_index": 30349,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "9",
+      "relative_position": 7,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen. Der Wortlaut von § 37 BWG würde für sich gesehen zwar eine Auszählung der Stimmen sowohl unmittelbar im Anschluss an die Hauptwahl als auch zu einem späteren Zeitpunkt, also etwa erst nach Ende der Nachwahl, ermöglichen. Beides läge zeitlich „nach Beendigung der Wahlhandlung“. Für eine Auslegung dahingehend, dass die „Wahlhandlung“ am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue „Wahlhandlung“ beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG, der den Verlust des Abgeordnetenmandats für den Fall der „Neufeststellung“ des Wahlergebnisses vorsieht. Diese Regelung gilt nicht nur für Fälle, in denen die partielle Ungültigerklärung einer Wahl im Wahlprüfungsverfahren mittelbar Auswirkungen auf weitere Mandate hat, sondern auch für Nachwahlen, die nach Feststellung des Wahlergebnisses stattfinden (vgl. Ausschussbericht zum Entwurf des Bundeswahlgesetzes 1956, BTDrucks 2/2206, S. 3; Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 46 BWG Rn. 5; Schreiber, BWahlG, 8. Aufl. 2009, § 46 Rn. 21). <potential_argument>Der Begriff „Neufeststellung“ setzt voraus, dass bereits zuvor eine Feststellung stattgefunden hat.</potential_argument> Dass diese teilweise „vorläufig“ ist (vgl. Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 9), ändert hieran nichts. b) Es entspricht auch Sinn und Zweck von § 37 BWG, das in einem doppelten Sinn vorläufige Wahlergebnis am Tage der Hauptwahl festzustellen und bekannt zu geben.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 36,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist.",
+      "argument_start_index": 28330,
+      "argument_end_index": 28448,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "7",
+      "relative_position": -2,
+      "text_with_context": "Würde man die Nachwahl auf die Erststimme beschränken, müsste für die Nachwahl von den genannten Vorschriften abgewichen werden. Da § 43 Abs. 3 BWG a.F. dazu nicht ermächtigt, sondern umgekehrt die prinzipielle Geltung der für die Hauptwahl geltenden Vorschriften anordnet, sieht das Gesetz keine Aufspaltung der Wahl vor (vgl. Sodan/Kluckert, NJW 2005, S. 3241 <3242>; Schreiber, ZRP 2005, S. 252 <254>). <potential_argument>3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist.</potential_argument> Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 37,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist.",
+      "argument_start_index": 33412,
+      "argument_end_index": 33629,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "13",
+      "relative_position": -2,
+      "text_with_context": "Diese Norm ermächtigt den Landeswahlleiter zu abweichenden Regelungen bei der Organisation und Durchführung der Nachwahl (vgl. Seifert, Bundeswahlrecht, 3. Aufl. 1976, § 79 BWO Nr. 6; Schreiber, BWahlG, 8. Aufl. 2009, § 43 Rn. 7), nicht aber die Wahlorgane auf der Wahlbezirks-, der Wahlkreis- und der Bundesebene zu Abweichungen von den Regelungen der §§ 37 ff. BWG und §§ 67 ff. BWO. c) Diese Auslegung wird nicht durch die Änderung von § 43 BWG durch das Gesetz zur Änderung des Wahl- und Abgeordnetenrechts vom 17. März 2008 (BGBl I S. 394) in Frage gestellt. <potential_argument>Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist.</potential_argument> Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll. Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 38,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "PVUxGa1Bc9",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "7",
+      "deutung_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_sentence": "Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.",
+      "argument_start_index": 28538,
+      "argument_end_index": 28754,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "7",
+      "relative_position": 0,
+      "text_with_context": "3. Das Bundeswahlgesetz ordnet in § 37 an, dass das Wahlergebnis „nach Beendigung der Wahlhandlung“ festzustellen ist. Die Bekanntgabe der Wahlergebnisse ist ausschließlich in der Bundeswahlordnung geregelt. <deutung><potential_argument>Eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse wird in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet.</potential_argument></deutung> Das Bundeswahlgesetz sieht vor, dass auch im Fall einer Nachwahl die bei der Hauptwahl abgegebenen Stimmen unmittelbar im Anschluss an die Hauptwahl ausgezählt werden und das Ergebnis bekanntgegeben wird. a) Dem Wortlaut des Bundeswahlgesetzes und der Bundeswahlordnung lassen sich keine Hinweise darauf entnehmen, dass die Bekanntgabe oder die Ermittlung und Bekanntgabe der vorläufigen Ergebnisse für das gesamte Wahlgebiet erst im Anschluss an die Nachwahl stattfinden dürfen.",
+      "norm": [
+        "§ 43 BWG a.F."
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum eine ausdrückliche Abweichung von den allgemeinen Regelungen zur Ermittlung, Feststellung und Bekanntgabe der vorläufigen Wahlergebnisse in § 43 BWG a.F. weder für die Hauptwahl noch für die Nachwahl angeordnet wird.Liefert keine Gründe für die Deutung"
+    }
+  },
+  {
+    "id": 39,
+    "row": {
+      "decision_name": "cs20090421_2bvc000206",
+      "deutung_id": "NPgNKB2_QO",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "13",
+      "deutung_sentence": "Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).",
+      "argument_sentence": "d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll.",
+      "argument_start_index": 34032,
+      "argument_end_index": 34252,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "14",
+      "relative_position": 1,
+      "text_with_context": "Der neue Absatz 4 des § 43 BWG regelt nun, dass im Fall der Nachwahl das vorläufige Ergebnis der Hauptwahl unmittelbar im Anschluss an die Wahlhandlung der Hauptwahl zu ermitteln, festzustellen und bekanntzugeben ist. Der Gesetzesbegründung ist zu entnehmen, dass es sich nach Auffassung des Gesetzgebers um die Klarstellung der bisherigen Rechtslage und nicht um eine konstitutive Neuregelung handelt (vgl. BTDrucks 16/7461, S. 19). <deutung>Die Regelung diene dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung (vgl. BTDrucks 16/7461, S. 19).</deutung> <potential_argument>d) Auch den früheren Gesetzgebungsverfahren sind keine Hinweise zu entnehmen, dass im Fall von Nachwahlen von den allgemeinen Regeln zur Ermittlung, Feststellung und Bekanntgabe der Wahlergebnisse abgewichen werden soll.</potential_argument> Bei der einzigen erheblichen Veränderung des § 43 BWG durch das Achte Gesetz zur Änderung des Bundeswahlgesetzes vom 20. Dezember 1988 (BGBl I S. 2422), mit dem die Frist des § 43 Abs. 2 Satz 1 BWG auf sechs Wochen verlängert wurde, spielte die Regelung des § 43 Abs. 3 BWG und ihre bisherige Anwendung in der Wahlpraxis keine Rolle. II.",
+      "norm": [
+        "§ 43 IV BWG"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 0,
+      "argument": 0,
+      "reasoning": "Liefert keine Gründe dafür, warum die Regelung dem Interesse des Wählers und der Politik an einem zeitnahen Wahlergebnis und trage praktischen Zwängen der Wahlorganisation Rechnung trage.Liefert keine Gründe für die Deutung."
+    }
+  },
+  {
+    "id": 40,
+    "row": {
+      "decision_name": "BVerfGE62,338",
+      "deutung_id": "PYMi0jRhBE",
+      "ebene1nr_deutung": "2",
+      "absatz_id_deutung": "8",
+      "deutung_sentence": "Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.",
+      "argument_sentence": "Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist.",
+      "argument_start_index": 11175,
+      "argument_end_index": 11413,
+      "ebene1nr_argument": "2",
+      "absatz_id_argument": "8",
+      "relative_position": 1,
+      "text_with_context": "Es umfaßt nicht nur die Akten, die die Staatsanwaltschaft dem Gericht mit Anklageerhebung vorgelegt hat (§ 199 Abs. 2 Satz 2 StPO), sondern ebenso alle sonstigen verfahrensbezogenen Vorgänge, die zu den Akten genommen worden sind, einschließlich sämtlicher Beiakten. Für den hiermit bezeichneten Aktenbestand kommt eine Beschränkung des Einsichtsrechts, wie in Rechtsprechung und Literatur anerkannt ist, grundsätzlich nicht in Frage (vgl. BGHSt 30, 131 [138] = NJW 1981, S. 2267 [2268]; OLG Karlsruhe, AnwBl. 1981, S. 18 f.; OLG Koblenz, NJW 1981, S. 1570; Dünnebier in Löwe/Rosenberg, StPO, 23. Aufl., § 147, Rdnrn. 4 und 5; Müller in KMR, 7. Aufl., § 147 StPO, Rdnrn. 3 ff.; ferner Nr. 111 Abs. 5 RiStBV). <deutung>Für die Gewährung der Einsicht in den Straf registerauszug gilt nichts anderes.</deutung> <potential_argument>Die regelmäßig bereits von der Staatsanwaltschaft (Nr. 16 Abs. 1 RiStBV) eingeholte Registerauskunft bezweckt in erster Linie, die für den Schuldumfang grundsätzlich bedeutsame Frage zu klären, ob und wie der Beschuldigte vorbestraft ist.</potential_argument> Der Strafregisterauszug ist daher zu den Akten zu nehmen, ohne daß es für das Einsichtsrecht eine Rolle spielen könnte, ob er in die Strafakten eingeheftet oder in einer gesonderten Hülle verwahrt wird. Die möglichst frühzeitige Kenntnis des Registerauszugs ist für die Verteidigung offenkundig von Bedeutung.",
+      "norm": [
+        "§ 147 I StPO"
+      ]
+    },
+    "observed": {
+      "wortlaut": 0,
+      "systematik": 0,
+      "geschichte": 0,
+      "zweck": 1,
+      "argument": 1,
+      "reasoning": "Liefert Teil der Begründung dafür, warum sich aus dem Akteneinsichtsrecht auch ein Recht auf Einsicht in den Strafregisterauszug ergibt"
+    }
+  }
+]

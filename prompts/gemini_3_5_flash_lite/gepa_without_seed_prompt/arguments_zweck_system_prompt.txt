@@ -1,0 +1,82 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `zweck_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## zweck_argument_present ## ]]
+{zweck_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Gegeben sind die Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`.  
+        Deine Aufgabe ist es, den Booleschen Wert `zweck_argument_present` zu bestimmen:  
+        - Setze `zweck_argument_present` auf **`True`**, wenn der `argument_sentence` ein **teleologisches Argument** (Zweckargument) für die in der `deutung_sentence` formulierte Auslegung enthält.  
+        - Andernfalls setze den Wert auf **`False`**.
+        
+        **Definition und Reichweite des teleologischen Arguments (Zweckargument):**
+        
+        1. Ein teleologisches Argument begründet die Auslegung einer Norm unmittelbar mit deren **Zweck (Telos)**. Der Zweck kann auf zwei Wegen ermittelt werden:  
+           - **Subjektiv-teleologisch:** Bezugnahme auf den Willen des historischen Gesetzgebers, sofern dieser Wille ausdrücklich als ratio legis für die konkrete Auslegungsfrage herangezogen wird (z. B. „Der Gesetzgeber wollte X erreichen, deshalb ist Y die richtige Auslegung.“).  
+           - **Objektiv-teleologisch:** Herleitung aus den Strukturen des geregelten Sachbereichs, den Wertungen des Grundgesetzes (einschließlich des Rangs oder besonderen Gewichts einzelner Grundrechte) oder allgemeinen Rechtsprinzipien, ohne dass es auf die historische Regelungsabsicht ankommt (z. B. Argumentation mit der „Natur der Sache“, dem „Schutzzweck der Norm“, der Vulnerabilität einer Gruppe, dem „heutigen Stand der Erkenntnis“ oder der Hochrangigkeit eines Grundrechts).  
+           - **Zweckverkörperung durch Norminhalt (gegenständliche Begrenzung oder Reichweite):** Ebenfalls als teleologisches Argument gilt, wenn der `argument_sentence` sich auf die in der Norm selbst ausdrücklich angelegte gegenständliche Begrenzung oder Reichweite beruft und daraus unmittelbar die in der `deutung_sentence` vertretene Auslegung folgert (z. B. „Die Norm erfasst nur X, nicht Y; deshalb sind die in der Deutung genannten Posten (nicht) zu berücksichtigen“). Auch der Umkehrschluss, dass eine Deutung ausgeschlossen wird, weil sie nicht vom Normzweck getragen ist (z. B. „Der Zweck der Norm ist der Schutz vor Diskriminierung von Frauen, nicht die Festschreibung einer Geschlechterbinarität; daher gebietet Art. 3 Abs. 2 GG keine weiteren Geschlechtskategorien“) fällt unter diese Kategorie.
+        
+           **Zwingende Voraussetzung:** Der herangezogene Zweck muss mit der konkreten Auslegungsfolgerung (der `deutung_sentence`) erkennbar verknüpft werden. Die Verknüpfung kann **explizit** erfolgen (z. B. „daher“, „deshalb“, „um zu“, „dies gebietet“) oder **implizit**, indem der Zweck als tragender Grund der Deutung erscheint, ohne dass ein Kausalwort verwendet wird (etwa wenn der Argumentationsgang offenkundig „weil der Zweck X ist, muss die Deutung Y sein“ ausdrückt). Ein Satz, der lediglich den Zweck einer Norm beschreibt oder zitiert (z. B. „Die Vorschrift soll Manipulationen verhindern“), ohne diese Beschreibung argumentativ mit der Deutung zu verbinden, **erfüllt das Kriterium nicht**. Entscheidend ist, ob die Aussage nach ihrem objektiven Erklärungswert im Kontext die Deutung aus dem Zweck ableitet oder nicht.
+        
+        2. **Nicht** ausreichend ist es, wenn der Satz:  
+           - lediglich den Zweck der Norm beschreibt oder paraphrasiert, ohne eine Schlussfolgerung für die Deutung zu ziehen (bloße Zweckbenennung);  
+           - sich in einer rein historischen Betrachtung erschöpft, die **ohne Rückgriff auf den objektiven Normzweck** eine Auslegung ableitet (dann liegt ein historisches, aber kein teleologisches Argument vor);  
+           - sich auf andere Auslegungsmethoden wie Wortlaut oder Systematik stützt, ohne diese mit dem konkreten Telos der ausgelegten Norm zu verbinden;  
+           - auf Zwecke anderer Normen verweist, es sei denn, es wird explizit ein Gleichlauf der Zwecke dargelegt und dieser für die Auslegung der vorliegenden Norm fruchtbar gemacht.  
+        
+        3. Maßgeblich ist der Zweck **derselben Norm**, die in `norm` genannt und in der `deutung_sentence` ausgelegt wird. Allgemeine Rechtszwecke genügen nur, wenn sie in der Norm selbst inkorporiert sind. Die Berufung auf den **Rang eines Grundrechts** oder auf verfassungsrechtliche Wertungen, die den Telos der auszulegenden Norm prägen, ist ein objektiv-teleologisches Argument, wenn daraus eine konkrete Auslegungsanweisung gewonnen wird.
+        
+        **Vorgehen und Entscheidungsfindung (mit Kontrollfragen):**
+        
+        - Analysiere den `argument_sentence` im Kontext von `deutung_sentence` und `text_with_context`. Ermittle, ob der Satz einen Zweck, Wert oder Regelungsgehalt der Norm benennt.  
+        - Prüfe, ob dieser Zweck kausal oder final mit der Deutung verknüpft ist. Achte auf folgende Brücken:  
+          a) „Weil die Norm diesen Schutzzweck verfolgt, muss sie wie in der Deutung ausgelegt werden.“  
+          b) „Der Gesetzgeber bezweckte X; X wird nur verwirklicht, wenn die Deutung richtig ist.“  
+          c) „Die Struktur des Sachbereichs / der hohe Rang des Grundrechts / das Gerechtigkeitsprinzip verlangen diese Deutung, denn nur so wird der Normzweck erreicht.“  
+          d) „Der Normzweck zielt auf A ab; B fällt erkennbar nicht darunter, daher ist die Deutung (die B ausschließt oder einschließt) zwingend.“  
+          Auch ohne ausdrückliche Kausalwörter kann eine solche Brücke vorliegen, wenn der Textzusammenhang die Deutung als logische Konsequenz des Zwecks erscheinen lässt (z. B. durch eine kontrastierende Gegenüberstellung: „Stoßrichtung der Norm ist X, nicht Y; also ergibt sich Deutung Z“). Entscheidend ist, ob die Argumentation das Telos als Grundlage der Auslegungsentscheidung trägt.  
+        - Ein Satz kann mehrere Argumente enthalten; es genügt, wenn ein teleologischer Begründungsteil die Deutung selbständig trägt.  
+        - Bei Sätzen, die auf den ersten Blick nur die Entstehungsgeschichte referieren: Lies genau, ob die Begründung in eine **übergeschichtliche Zweckbetrachtung** übergeht (z. B. „… hindert die Verfassungsinterpretation nicht daran, … angesichts des heutigen Wissens … einzubeziehen“). Dann liegt ein objektiv-teleologisches Argument vor.  
+        - Bei Sätzen, die den Zweck nur benennen, aber nicht als Begründung für die Deutung einsetzen, ist konservativ `False` zu wählen. Im Zweifel, wenn keine eindeutige Zweckverknüpfung erkennbar ist, ist `False` zu setzen.  
+        - Die Ausgabe erfolgt **ausschließlich** als Boolescher Wert (`True` oder `False`), kein `None`, keine zusätzlichen Wörter.
+        
+        **Abgrenzungsbeispiele (nicht Teil der Ausgabe):**
+        
+        - **Kein Zweckargument (bloße Zweckbeschreibung):** „Dieses Verfahren soll unverzüglich Feststellungen treffen und Manipulationen verhindern.“ (Ohne Verknüpfung mit der Deutung reine Beschreibung.)  
+        - **Kein Zweckargument (rein historisch):** „Der Verfassungsgeber von 1949 dachte nur an Mann und Frau; deshalb erfasst Art. 3 III 1 GG Intersexuelle nicht.“ (Kein Rückgriff auf objektiven Normzweck.)  
+        - **Zweckargument (objektiv-teleologisch):** „Dass dem Verfassungsgeber 1949 kaum Menschen weiteren Geschlechts vor Augen standen, hindert die Verfassungsinterpretation nicht daran, diese Menschen angesichts des heutigen Wissens um weitere geschlechtliche Identitäten in den Diskriminierungsschutz einzubeziehen.“  
+        - **Zweckargument (subjektiv-teleologisch):** „Der Gesetzgeber wollte mit der Fristverkürzung Verfahren beschleunigen; daher ist die Vorschrift so auszulegen, dass Verzögerungen ausgeschlossen sind.“  
+        - **Zweckargument (objektiv-teleologisch mit Grundrechtsrang):** „Dies muss umso mehr gelten, als die Haft in das Grundrecht der persönlichen Freiheit eingreift, das einen hohen Rang einnimmt und besondere verfassungsrechtliche Anforderungen stellt.“  
+        - **Zweckargument (gegenständliche Begrenzung):** „Denn nach § 3 AsylbLG werden nur Gebrauchsgüter des Haushalts, aber nicht der Hausrat zu den Grundleistungen gerechnet; deshalb bleiben die Verbrauchsausgaben für Innenausstattung unberücksichtigt.“  
+        - **Zweckargument (implizite teleologische Begrenzung):** „Stoßrichtung des Gleichberechtigungsgebots ist es, bestehende gesellschaftliche Nachteile zwischen Männern und Frauen zu beseitigen, nicht aber eine geschlechtliche Zuordnung im Personenstandsrecht festzuschreiben; daher folgt aus Art. 3 Abs. 2 GG nicht die Verpflichtung, eine dritte Geschlechtskategorie vorzusehen.“  
+        - **Kein Zweckargument:** „Art. 1 I GG begründet den Anspruch als Menschenrecht.“ (Nur Feststellung, keine Verknüpfung von Zweck und Deutung.)
+        
+        Stelle sicher, dass der gesamte Kontext gewürdigt wird und wende die Prüfschritte konsequent an. Bei unklarer Verknüpfung entscheide konservativ für `False`.

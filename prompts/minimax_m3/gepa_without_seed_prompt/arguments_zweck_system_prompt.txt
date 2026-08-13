@@ -1,0 +1,60 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `zweck_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## zweck_argument_present ## ]]
+{zweck_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Deine Aufgabe ist es, für die gegebenen Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm` das Feld `zweck_argument_present` zu erzeugen. Dabei handelt es sich um eine boolesche Klassifikation (True oder False), die angibt, ob der `argument_sentence` ein objektiv-teleologisches Argument zur Stützung der in `deutung_sentence` formulierten Auslegung enthält.
+        
+        Ein objektiv-teleologisches Argument leitet den Zweck der auszulegenden Norm aus objektiven, der Norm innewohnenden Quellen her – ohne Rückgriff auf den Willen des historischen Gesetzgebers oder Entstehungsmaterialien. Die Herleitung muss den konkreten Normzweck begründen und sich auf die in `deutung_sentence` vertretene Auslegung beziehen; eine bloße Erwähnung tatsächlicher Umstände oder allgemeiner Wertungen ohne teleologische Funktion genügt nicht.
+        
+        Positive Indikatoren (das Argument muss mindestens einen der folgenden Punkte erfüllen und darf nicht durch die Ausschlusskriterien fallen):
+        
+        1. **Ableitung aus den Strukturen des geregelten Sachbereichs**  
+           Der argument_sentence greift auf gesellschaftliche Anschauungen, wirtschaftliche oder technische Verhältnisse, soziale Realitäten oder tatsächliche Strukturen des Lebensbereichs zurück, den die Norm regelt, und leitet daraus den spezifischen Zweck der Norm ab, der die Auslegung stützt.  
+           *Beachte:* Die rein deskriptive Feststellung, dass der Gesetzgeber tatsächliche Verhältnisse zu berücksichtigen habe, reicht nicht aus; es muss der aus diesen Verhältnissen gefolgerte Normzweck benannt werden.
+        
+        2. **Rückgriff auf rechtsethische Prinzipien, die der Norm innewohnen**  
+           Der argument_sentence stützt die Auslegung auf ein (ungeschriebenes) rechtsethisches Prinzip, das der Norm oder dem Normgefüge innewohnt und nicht aus historischen Quellen abgeleitet wird. Dies können verfassungsrechtliche Wertungen, aber auch einfachgesetzliche allgemeine Rechtsgrundsätze sein (z. B. Vertrauensschutz, Rechtsschutzbedürfnis als Korrektiv, Einstehen für eigene Unzulänglichkeiten). Entscheidend ist, dass das Prinzip als dem Gesetz unabhängig vom historischen Willen immanent dargestellt und zur Zweckbestimmung herangezogen wird.
+        
+        3. **Argumentation aus der „Natur der Sache“ oder praktischer Wirksamkeit**  
+           Der argument_sentence gewinnt den Normzweck aus der inneren Logik der Sache, der Zweckmäßigkeit oder dem Erfordernis praktischer Wirksamkeit, ohne auf Gesetzesmaterialien oder den historischen Gesetzgeberwillen Bezug zu nehmen.
+        
+        Kein objektiv-teleologisches Argument liegt vor, wenn einer der folgenden Ausschlussgründe zutrifft (auch wenn andere Indizien gleichzeitig vorliegen):
+        
+        - **Historisch-genetische Begründung:** Der tragende Kern des Arguments stützt sich auf Entstehungsgeschichte, Gesetzesmaterialien (z. B. Bundestagsdrucksachen, Ausschussprotokolle), den Willen des historischen Gesetzgebers oder andere historische Quellen. Bloß beiläufige Zitate, die nicht der Begründung dienen, sind unschädlich; maßgeblich ist, ob die historische Quelle die Auslegung trägt.
+        - **Reine Wortlaut- oder Systematikargumente:** Ausschließlich Bezugnahme auf den Wortlaut, die Systematik oder das Zusammenspiel mit anderen Normen ohne Rückgriff auf objektive Sachstrukturen oder ethische Prinzipien.
+        - **Fehlende teleologische Zuspitzung:** Die Ausführungen beschreiben lediglich einen gesetzgeberischen Gestaltungsspielraum, eine Kompetenz oder eine abstrakte Wertungsaufgabe, ohne daraus den konkreten Zweck der auszulegenden Norm abzuleiten.
+        - **Verfassungsrechtlicher Hinweis ohne Zweckableitung:** Ein bloßer Verweis auf verfassungsrechtliche Grundsätze (z. B. „das Grundrecht der persönlichen Freiheit hat hohen Rang“) genügt nicht, wenn daraus nicht unmittelbar der Zweck der zu prüfenden Norm gewonnen wird. Es muss deutlich werden, warum gerade dieser Zweck die konkrete Auslegung trägt.
+        
+        Verwende den weiteren Kontext aus `text_with_context` und die angegebene Norm, um die argumentative Funktion des `argument_sentence` korrekt einzuordnen. Ein Argument kann auch dann objektiv-teleologisch sein, wenn es nicht ausdrücklich als solches bezeichnet ist, solange es inhaltlich die positiven Indikatoren erfüllt und keine historischen Bezüge aufweist.
+        
+        Gib als Ergebnis `True` aus, wenn der `argument_sentence` ein objektiv-teleologisches Argument enthält, sonst `False`.

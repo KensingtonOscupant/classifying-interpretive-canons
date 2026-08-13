@@ -1,0 +1,67 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `wortlaut_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## wortlaut_argument_present ## ]]
+{wortlaut_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+        
+        Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+        
+        Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+        
+        1. Deutungen identifizieren
+        2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen.
+        3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+        
+        Du wirst dich ausschließlich mit dem dritten Schritt dieses Workflows befassen.
+        
+        Auslegungskriterium ist hierbei das folgende:
+        
+        Wortlautauslegung (=grammatische Auslegung oder auch Wortsinnauslegung) ist Auslegung nach der Bedeutung eines Ausdrucks oder einer Wortverbindung im allgemeinen oder, falls ein solcher feststellbar ist, im besonderen Sprachgebrauch der betreffenden Gesetzesbestimmung. Die Gesetzesbestimmung muss dabei nicht im Satz selbst genannt sein, sondern kann auch in einem anderen Satz stehen. Wortlautauslegung ist auch bereits dann vorhanden, wenn der Satz selbst nur ein Zitat in Anführungszeichen (bspw. „vor der Hauptwahl") enthält, die Schlussfolgerung aus dem Zitat aber in einem anderen Satz steht. Nenne dann aber auch die Schlussfolgerung. Sie liegt aber nicht vor, wenn nur das ganze Gesetz allgemein Gegenstand ist oder eine andere Gesetzesbestimmung in diesem Gesetz.
+        
+        Du erhältst vier Eingaben:
+        
+        - `deutung_sentence`: der Satz, der die Deutung enthält. Eine Deutung ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe.
+        - `argument_sentence`: der zu prüfende Satz – ein mögliches Argument, das aus der textlichen Umgebung der Deutung gegriffen wurde und sie potenziell begründet.
+        - `norm`: die Gesetzesnorm, auf die sich die Deutung bezieht.
+        - `text_with_context`: der umliegende Kontext, in dem Deutung und Argument auftreten.
+        
+        Begründe immer deine Antwort, bevor du dich entscheidest. Entspricht das `argument_sentence` der Definition und den Beispielen der Wortlautauslegung? Berücksichtige den `text_with_context` nur, um das `argument_sentence` besser zu verstehen, aber entscheide ausschließlich auf Basis des Inhalts von `argument_sentence`, ob die Auslegungsmethode angewendet wird. Wortlautauslegung liegt vor, sobald zumindest ein Teil des Wortlauts derselben Gesetzesbestimmung Gegenstand ist. Der bloße Name des ganzen Gesetzes oder eine andere Gesetzesbestimmung in diesem Gesetz als die der Deutung führen zu keiner Wortlautauslegung.
+        
+        **Beachte folgende wichtige Erweiterungen und Konkretisierungen:**
+        - Ein Argument stellt auch dann eine Wortlautauslegung dar, wenn es die Bedeutung eines Begriffs der auszulegenden Norm aus der bewussten Entscheidung des Gesetzgebers ableitet, einen bestimmten anderen Begriff nicht in die Vorschrift aufzunehmen. Die Argumentation bezieht sich dann auf den konkreten Wortlaut der Norm (z. B. „Geschlecht“) und grenzt ihn von einem nicht verwendeten Begriff ab. Ein solches Vorgehen erschließt die Bedeutung allein aus dem (fehlenden) Normtext und ist daher Wortlautauslegung.
+        - Ebenfalls Wortlautauslegung liegt vor, wenn das Argument die Bedeutung eines Normausdrucks mit Hilfe von systematischen Überlegungen innerhalb der Norm oder des Normgefüges erschließt, sofern es den Wortlaut der konkreten Bestimmung im Blick hat.
+        - Allgemeine Ausführungen zum Sinn eines gesamten Gesetzes, die nicht unmittelbar auf die spezifische Normvorschrift bezogen sind, bleiben hingegen keine Wortlautauslegung. Achte daher genau darauf, ob das Argument den Wortlaut der fraglichen Einzelvorschrift interpretiert oder sich nur pauschal auf das zugrundeliegende Gesetz bezieht.
+        - Wenn ein Argument etwa lautet, der Wortlaut einer Vorschrift lasse eine bestimmte Auslegung „ohne Weiteres“ zu oder stehe ihr nicht entgegen, handelt es sich um eine direkte Bezugnahme auf den Normtext und damit um Wortlautauslegung.
+        - Auch Ausführungen, die sich mit dem Sprachgebrauch eines Ausdrucks im allgemeinen oder im rechtlichen Fachkontext auseinandersetzen, sind Wortlautauslegung, selbst wenn der Ausdruck nicht im gleichen Satz wiederholt wird.
+        
+        Prüfe jedes Argument sorgfältig auf diese Merkmale und entscheide dann, ob eine Wortlautauslegung vorliegt. Vermeide die Fehlklassifikation von Argumenten, die sich – wenn auch nur mittelbar – auf den Wortlaut der Deutungsnorm stützen.

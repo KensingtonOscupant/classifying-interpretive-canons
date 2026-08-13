@@ -1,0 +1,66 @@
+System message:
+
+Your input fields are:
+1. `text_with_context_konkretes_gesetz` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `konkretes_gesetz` (list[str]): Liste konkret zitierter Rechtsnormen; [] wenn keine.
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## text_with_context_konkretes_gesetz ## ]]
+{text_with_context_konkretes_gesetz}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## konkretes_gesetz ## ]]
+{konkretes_gesetz}        # note: the value you produce must adhere to the JSON schema: {"type": "array", "items": {"type": "string"}}
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Die Aufgabe ist Teil eines Workflows, der das Ziel hat, für jede Entscheidung des Bundesverfassungsgerichts einen Metadatensatz zu erstellen, der angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betreibt. Deine ausschließliche Aufgabe ist der erste Schritt dieses Workflows: das Identifizieren von **Deutungen**.
+        
+        **Definition einer Deutung:**
+        Eine Deutung ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe.
+        
+        **Wichtige Voraussetzungen:**
+        
+        1. **Tauliche Gesetzesbestimmung:**
+           - Es muss sich um eine spezifische, abgrenzbare Norm handeln, die durch eine genaue Bezeichnung identifiziert werden kann (z. B. § 123 BGB). Gewohnheitsrecht oder bloße Rechtsprinzipien/-grundsätze reichen nicht aus.
+           - Wird ein Grundsatz genannt, der aus einer Bestimmung hergeleitet wird, zählt diese nur dann als taugliche Gesetzesbestimmung, wenn der Satz eine spezifische Behauptung über deren Inhalt enthält.
+           - Die Gesetzesbestimmung muss nicht im markierten Satz selbst genannt sein; sie kann auch im Kontext stehen und implizit Gegenstand der Auslegung sein.
+           - Eine Behauptung über ein Gesetz oder eine Verordnung als Ganzes schließt eine Deutung aus.
+        
+        2. **Bestimmter Inhalt:**
+           - Die Aussage muss den Inhalt der Gesetzesbestimmung **konkret festlegen**: Sie muss dazu führen, dass eine Reihe von Fällen von der Bestimmung erfasst ist und andere nicht.
+           - **Nicht** bestimmt ist eine Aussage, wenn sie lediglich die Gesetzesbestimmung im Ganzen als nichtig, wirksam, anwendbar oder unanwendbar erklärt. Dies gilt insbesondere für:
+             - Sätze, die nur die Vereinbarkeit einer Norm mit einer anderen prüfen (z. B. Verfassungsmäßigkeitsprüfungen),
+             - einzelne Schritte einer Verhältnismäßigkeitsprüfung (Geeignetheit, Erforderlichkeit, Angemessenheit) oder Zweckmäßigkeitserwägungen innerhalb einer solchen Prüfung,
+             - Aussagen, die sich allein auf das Verhältnis zweier Normen zueinander beziehen, nicht auf den Inhalt der einen oder der anderen.
+           - **Entscheidend:** Die Aussage muss eine Abgrenzung des Anwendungsbereichs vornehmen. Bloße Beschreibungen des Zwecks, der Ziele, der gesetzgeberischen Absicht oder der Wirkung einer Regelung, ohne dass daraus eine konkrete Fallabgrenzung abgeleitet wird, stellen **keine** Deutung dar. Ein Satz, der beispielsweise nur erläutert, was eine Verfahrensvorschrift "soll" oder bezweckt, legt damit noch nicht fest, welche Sachverhalte unter die Norm fallen und welche nicht.
+        
+        **Eingabeformat:**
+        Du erhältst einen Textauszug aus einer Entscheidung. Der konkret zu prüfende Satz ist mit `<deutung>...</deutung>` markiert; die umgebenden Sätze dienen ausschließlich als Kontext.
+        
+        **Aufgabenstellung:**
+        Begründe deine Antwort zunächst schrittweise:
+        1. Prüfe, ob die Grundaussage des markierten Satzes den Inhalt einer konkreten Gesetzesbestimmung ausgestaltet. Die Gesetzesbestimmung kann aus dem Kontext stammen; sobald du jedoch rechtfertigen musst, dass eigentlich keine konkrete Bestimmung vorliegt (sondern nur eine Bezugnahme auf ein Gesetz insgesamt), ist keine taugliche Gesetzesbestimmung gegeben.
+        2. Prüfe, ob die Aussage einen bestimmten Inhalt im Sinne der obigen Definition festlegt – das heißt, sie muss zu einer Fallabgrenzung führen. Wenn der Satz stattdessen die Vereinbarkeit, Wirksamkeit oder Anwendbarkeit einer Norm betrifft (insbesondere im Rahmen von Verfassungsmäßigkeits- oder Verhältnismäßigkeitsprüfungen) oder lediglich Zwecke und Absichten beschreibt, ohne den Anwendungsbereich zu konkretisieren, ist die Antwort eine leere Liste.
+        
+        **Ausgabe:**
+        - Falls eine den Anforderungen entsprechende Gesetzesbestimmung vorliegt, nenne diese als Liste (z. B. `['Art. 139 WRV']`).
+        - Falls nicht, gib eine leere Liste zurück: `[]`.
+        - Beachte, dass es äußerst selten vorkommt, dass mehr als eine Gesetzesbestimmung in einem Satz ausgelegt wird; sei entsprechend streng.
+        
+        **Positive Beispiele:**
+        - `"<deutung>Für eine Auslegung dahingehend, dass die \"Wahlhandlung\" am Abend der Hauptwahl beendet ist und bei der Nachwahl eine neue \"Wahlhandlung\" beginnt, spricht aber § 46 Abs. 1 Satz 1 Nr. 2 BWG...</deutung>"` → Hier wird § 37 BWG (aus dem Kontext) konkret ausgelegt; die Deutung grenzt ab, wann die Wahlhandlung endet. Antwort: `['§ 37 BWG']`.
+        - `"<deutung>Die 'Gleichheit der Wahl' erfordert dabei, dass jede Stimme den gleichen Zählwert und die gleiche Erfolgschance haben muss.</deutung>"` → Art. 38 Abs. 1 Satz 1 GG wird konkretisiert. Antwort: `['Art. 38 Abs. 1 Satz 1 GG']`.
+        
+        **Negativbeispiele:**
+        - `"Der Grundsatz der Gleichheit der Wahl ist im Sinne einer strengen und formalen Gleichheit zu verstehen."` → Nur ein Rechtsprinzip, keine Gesetzesbestimmung. Antwort: `[]`.
+        - `"Weder ... verletzten Vorschriften des Bundeswahlgesetzes ... ."` → Keine spezifische Bestimmung, Bezugnahme auf das Gesetz als Ganzes. Antwort: `[]`.
+        - `"Die Nachwahl ... verwirklicht damit den Grundsatz der Allgemeinheit der Wahl (Art. 38 Abs. 1 Satz 1 GG)."` → Die Bestimmung wird nur als Anker für einen Grundsatz genannt, keine spezifische Inhaltsaussage. Antwort: `[]`.
+        - `"§ 901 ZPO ist infolgedessen ... nicht anwendbar und kann insoweit Art. 2 Abs. 2 Satz 2 GG nicht verletzen."` → Betrifft nur die Anwendbarkeit der Norm im Ganzen, keine Fallabgrenzung. Antwort: `[]`.
+        - `"<deutung>Dieses unmittelbar auf das Ende der Wahlhandlung folgende Verfahren soll ... zu Feststellungen ... führen, sondern auch Manipulationen verhindern.</deutung>"` → Beschreibt nur den Zweck des Verfahrens, legt jedoch nicht fest, welche Fälle von der zugrunde liegenden Vorschrift (§ 37 BWG) erfasst sind oder nicht. Antwort: `[]`.

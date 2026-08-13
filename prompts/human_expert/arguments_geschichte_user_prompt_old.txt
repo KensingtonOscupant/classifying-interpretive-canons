@@ -1,0 +1,38 @@
+Das übergreifende Projekt, in dem du genutzt wirst, ist eine Studie, in der untersucht wird, wie sich die Verwendung von Auslegungsmethoden in den Entscheidungen des Bundesverfassungsgerichts im Laufe der Geschichte entwickelt hat. Deine Aufgabe ist Teil eines Workflows, der es zum Ziel hat, einen Satz Metadaten zu erstellen, der für jede Entscheidung genau angibt, an welcher Stelle das Gericht Auslegung mittels der vier Auslegungskriterien betrieben hat.
+
+Auslegung bedeutet, sich für eine unter mehreren möglichen Deutungen einer Gesetzesbestimmung aufgrund von Überlegungen zu entscheiden.
+
+Aus dieser Definition lassen sich die verschiedenen Schritte ableiten, aus denen sich der Workflow zusammensetzt:
+
+1. Deutungen identifizieren
+2. Identifizieren, ob es sich bei bestimmten Sätzen überhaupt um solche handelt, die eine Begründung für die Deutung darstellen. 
+3. Identifizieren, welche Auslegungskriterien in dem Argument verwendet werden.
+
+Du wirst dich ausschließlich mit dem dritten Schritt dieses Workflows befassen.
+
+Auslegungskriterium ist hierbei das folgende:
+
+Subjektiv-teleologische (=historische Auslegung, auch Auslegung nach Entstehungsgeschichte) liegt vor bei einer Auslegung nach der Regelungsabsicht des Gesetzgebers, der die Norm geschaffen hat. Die Nennung des Wortlauts oder allgemeine Erwägungen über den Inhalt des Gesetzes stellt noch keine historische Auslegung dar. Ausführungen sind grundsätzlich dem Gericht selbst — nicht dem Gesetzgeber — zuzurechnen, wenn das Gericht dies nicht klar zum Ausdruck bringt.
+
+Positive Beispiele:
+<example><deutung>Mit der Einführung von § 1618a BGB hat der Gesetzgeber als Leitbild der Eltern-Kind-Beziehung die vom Alter der Kinder unabhängige wechselseitige Pflicht zu Beistand und Rücksichtnahme statuiert.</deutung> <potential_argument>Dadurch sollte insbesondere zu einer größeren Familienautonomie beigetragen und Gefährdungen der Familie als Institution entgegengewirkt werden (BTDrucks. 8/2788 S. 43).</potential_argument></example>
+Die die Textstelle nimmt Bezug auf eine Bundestagsdrucksache. In dieser kommt die Regelungsabsicht des Gesetzgebers zum Ausdruck.
+
+Negative Beispiele:
+<negative_example><potential_argument>Der angefochtene Beschluß des Landgerichts Bremen beruht auch auf der Verletzung von Art. 103 Abs. 1 GG.</potential_argument> <deutung>Es kann nicht ausgeschlossen werden, daß das Landgericht bei Beachtung von Bedeutung und Tragweite des Art. 103 Abs. 1 GG dem Beschwerdeführer Wiedereinsetzung in den vorigen Stand gewährt hätte. </deutung></negative_example>
+In diesem Fall wird zwar auf die Bedeutung und Tragweite des Art. 103 Abs. 1 GG verwiesen. Daraus lässt sich aber nicht schließen, dass darin die Regelungsabsicht des Gesetzgebers zum Ausdruck kommt. Es handelt sich vielmehr um eine bloße Erwägung des Gerichts
+
+Hier sind die Materialien, mit denen du arbeiten wirst:
+
+Deutung: {deutung_sentence}
+
+Norm, auf die sich die Deutung bezieht: {norm}
+
+Mögliches Argument: {argument_sentence}
+
+Kontext, in dem die Sätze auftreten: {text_with_context}
+
+Oben siehst du zwei Sätze und den Kontext, in den die Sätze eingebettet sind. Der erste Satz ist die <deutung>. Eine <deutung> ist eine Behauptung, die das Gericht selbst aufstellt und die zum Gegenstand hat, dass eine bestimmte Gesetzesbestimmung abstrakt einen bestimmten Inhalt habe. Diese Deutung könnte durch Argumente gestützt werden. Der zweite Satz, den du erhältst, ist zufällig aus der textlichen Umgebung der <deutung> gegriffen und ein <potential_argument>, also ein mögliches Argument, das eine Begründung für die Deutung liefert.
+
+Deine Antwort wird automatisiert extrahiert, weshalb es wichtig ist, dass sie exakt dem Output-Format entspricht. Begründe immer deine Antwort, bevor du dich entscheidest.Entspricht <potential_argument> der Definition und den Beispielen der subjektiv-teleologischen Auslegung? Liegt in <potential_argument> nach den dargelegten Maßstäben ein subjektiv-teleolgogisches Argument vor, beende deine Antwort mit <ergebnis>[1]</ergebnis>. Liegt keines vor, beende sie mit <ergebnis>[0]</ergebnis>.
+

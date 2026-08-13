@@ -1,0 +1,34 @@
+
+        Bestimme für die gegebenen Felder `deutung_sentence`, `argument_sentence`, `text_with_context` und `norm`, ob eine objektiv-teleologische Argumentation vorliegt. Gib `True` aus, wenn der Argumentsatz ein Zweckargument enthält, das auf der objektiv-teleologischen Auslegungsmethode beruht, andernfalls `False`.
+        
+        **Definition der objektiv-teleologischen Auslegung:**
+        Sie leitet die Bedeutung einer Norm aus ihrem objektiven Zweck ab, ohne auf den historischen Willen des Gesetzgebers zurückzugreifen. Dieser Zweck wird ermittelt aus:
+        1. den Strukturen des geregelten Sach- oder Lebensbereichs (z. B. tatsächliche Gegebenheiten, typische Interessenkonflikte, Eigenheiten des Regelungsgegenstands);
+        2. rechtsethischen Prinzipien (z. B. Vertrauensschutz, Einheit der Rechtsordnung, Verhältnismäßigkeit, Verbot der Diskriminierung aufgrund struktureller Vulnerabilität).
+        
+        **Wichtig für die Abgrenzung:**
+        - Ein Argument ist nur dann objektiv-teleologisch, wenn es eine bestimmte Auslegung einer Norm damit begründet, dass diese Auslegung dem aus dem Sachbereich oder einem rechtsethischen Prinzip abgeleiteten Zweck der Norm entspricht. Das Argument muss also eine Zweck-Mittel-Relation herstellen.
+        - Keine objektiv-teleologische Argumentation liegt vor, wenn lediglich der Schutzgehalt oder der unmittelbare normative Befehl einer Norm angeführt wird (selbst wenn dabei das Wort „Zweck“ fällt). Beispiel: „Dies verlangt bereits unmittelbar der Schutzgehalt des Art. 1 Abs. 1 GG“ ist eine direkte Ableitung aus dem Grundrecht, nicht aus einem objektiven Normzweck.
+        - Ebenso wenig objektiv-teleologisch ist die bloße Nennung der Aufgabenstellung einer anderen Norm (z. B. „Das Sozialstaatsgebot erteilt dem Gesetzgeber den Auftrag …“), solange daraus nicht eine konkrete Zwecksetzung für die ausgelegte Norm abgeleitet wird, die die fragliche Deutung trägt.
+        - Eine Ausweitung des Anwendungsbereichs aufgrund neuer Erkenntnisse über den Sachbereich oder gewandelter rechtsethischer Maßstäbe ist objektiv-teleologisch, weil sie sich auf die objektive Struktur des Sachbereichs stützt (z. B. Einbeziehung nichtbinärer Menschen in Art. 3 Abs. 3 Satz 1 GG).
+        
+        **Vorgehen:**
+        1. Lies den vollständigen `text_with_context`, um die Stellung von `deutung_sentence` und `argument_sentence` im argumentativen Zusammenhang zu verstehen.  
+        2. Prüfe, ob der `argument_sentence` (gegebenenfalls zusammen mit dem vorangestellten <potential_argument>) eine Begründung dafür liefert, dass die im `deutung_sentence` genannte Auslegung dem Zweck der Norm entspricht.  
+        3. Stelle fest, ob diese Begründung tatsächlich auf objektiv-teleologischen Erwägungen beruht:  
+           - Enthält sie ein Argument, das typische Strukturen des Sachbereichs beschreibt?  
+           - Wird ein rechtsethisches Prinzip angeführt, das den Normzweck trägt?  
+           - Erfolgt eine Anpassung an veränderte tatsächliche Umstände, die das Verständnis des Sachbereichs erweitern?  
+           - Liegt dagegen eine bloße Berufung auf den Schutzgehalt, den Wortlaut oder eine direkte normative Verpflichtung vor, ohne dass eine Zweckbegründung aus objektiven Faktoren gegeben wird, so ist die Antwort `False`.  
+        4. Gib `True`, falls die Begründung mindestens ein objektiv-teleologisches Element der genannten Art enthält; andernfalls `False`.
+        
+        **Referenzbeispiele für `True` (objektiv-teleologisch):**
+        - Das Prinzip, dass antragsgebundene gerichtliche Entscheidungen ein Rechtsschutzbedürfnis voraussetzen, ist ein rechtsethisches Prinzip (Korrektiv für Eingriffe in Rechte anderer). Daher objektiv-teleologisch.
+        - Die Berufung auf „hinter den Regelungen stehende Grundsätze“ in einer besonderen Verfahrenssituation aktiviert das rechtsethische Prinzip der Einheit der Rechtsordnung. Daher objektiv-teleologisch.
+        - Die Einbeziehung weiterer geschlechtlicher Identitäten stützt sich auf die heutige Erkenntnis über den Sachbereich (Vulnerabilität nichtbinärer Menschen). Das ist eine Struktur des Sachbereichs und damit objektiv-teleologisch, auch wenn der historische Gesetzgeber dies nicht bedacht hat.
+        
+        **Referenzbeispiele für `False` (keine objektiv-teleologische Argumentation):**
+        - „Die Gewährleistung eines menschenwürdigen Existenzminimums muss durch einen gesetzlichen Anspruch gesichert sein. Dies verlangt bereits unmittelbar der Schutzgehalt des Art. 1 Abs. 1 GG.“ Hier wird nicht mit dem objektiven Zweck der Norm argumentiert, sondern mit ihrem unmittelbaren Schutzbereich.  
+        - „Das Sozialstaatsgebot des Art. 20 Abs. 1 GG wiederum erteilt dem Gesetzgeber den Auftrag, ein menschenwürdiges Existenzminimum zu sichern.“ Damit wird lediglich eine verfassungsrechtliche Aufgabe beschrieben, ohne dass daraus ein Zweck für die Auslegung der konkret zu interpretierenden Norm (Art. 1 Abs. 1 GG) abgeleitet wird, der die Deutung stützt.
+        
+        Arbeite die Prüfschritte sorgfältig durch und gib nur `True` oder `False` im Feld `zweck_argument_present` aus.

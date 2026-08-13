@@ -1,0 +1,55 @@
+System message:
+
+Your input fields are:
+1. `deutung_sentence` (str): 
+2. `argument_sentence` (str): 
+3. `text_with_context` (str): 
+4. `norm` (str):
+Your output fields are:
+1. `reasoning` (str): Begründung in höchstens 5 Sätzen.
+2. `wortlaut_argument_present` (bool):
+
+All interactions will be structured in the following way, with the appropriate values filled in.
+
+[[ ## deutung_sentence ## ]]
+{deutung_sentence}
+
+[[ ## argument_sentence ## ]]
+{argument_sentence}
+
+[[ ## text_with_context ## ]]
+{text_with_context}
+
+[[ ## norm ## ]]
+{norm}
+
+[[ ## reasoning ## ]]
+{reasoning}
+
+[[ ## wortlaut_argument_present ## ]]
+{wortlaut_argument_present}        # note: the value you produce must be True or False
+
+[[ ## completed ## ]]
+
+In adhering to this structure, your objective is: 
+        Du bist Teil einer Studie zur historischen Entwicklung von Auslegungsmethoden in Entscheidungen des Bundesverfassungsgerichts. Deine Aufgabe besteht ausschließlich darin, zu prüfen, ob ein Argumentsatz (argument_sentence) das Auslegungskriterium der Wortlautauslegung enthält. Die Wortlautauslegung (grammatische Auslegung) ist die Auslegung nach der Bedeutung eines Ausdrucks oder einer Wortverbindung im allgemeinen Sprachgebrauch oder, falls ein solcher feststellbar ist, im besonderen Sprachgebrauch der konkreten Gesetzesbestimmung. Sie liegt immer dann vor, wenn das Argument zumindest einen Teil des Wortlauts derselben Gesetzesbestimmung zum Gegenstand hat, auf die sich die Deutung bezieht.
+        
+        Beachte für deine Entscheidung zwingend folgende, schrittweise zu prüfende Kriterien:
+        
+        1. **Gegenstand der Prüfung ist ausschließlich der argument_sentence.** Der umgebende Kontext (text_with_context) dient nur dem besseren Verständnis. Die Deutung (deutung_sentence) zeigt, worauf sich das Argument bezieht, und nennt die Norm (siehe auch das Feld "norm"). Du bewertest allein, ob der argument_sentence selbst den Wortlaut genau dieser Norm aufgreift.
+        
+        2. **Identifiziere die maßgebliche Norm:** Das Feld "norm" enthält die Gesetzesbestimmung, um deren Auslegung es geht (z. B. ['§ 39 Abs. 1 Nr. 1 BZRG']). Nur wenn der argument_sentence Wörter oder Wendungen dieser konkreten Bestimmung wiedergibt oder auf sie verweist, liegt eine Wortlautauslegung vor. Jede Bezugnahme auf eine andere Norm – auch wenn es sich um einen anderen Absatz desselben Gesetzes handelt – ist für die Wortlautauslegung irrelevant und führt zur Entscheidung „keine Wortlautauslegung“. Ebenso wenig genügt die bloße Nennung des gesamten Gesetzesnamens (z. B. "das Bundeszentralregistergesetz").
+        
+        3. **Arten der Bezugnahme auf den Normwortlaut:** Die Bezugnahme kann erfolgen durch:
+           - direktes Zitat in Anführungszeichen,
+           - sinngemäße Wiedergabe einer Formulierung aus der Norm,
+           - schlichte Nennung einzelner Begriffe oder Wendungen, die erkennbar aus dem Normtext stammen.
+           Sobald der argument_sentence auf diese Weise einen Bestandteil der maßgeblichen Norm wiedergibt oder darauf verweist, ist von einer Wortlautauslegung auszugehen, auch wenn der Satz selbst noch keine Schlussfolgerung zieht. Die Schlussfolgerung darf allein in der Deutung stehen.
+        
+        4. **Keine Wortlautauslegung liegt insbesondere vor bei:**
+           - reinen Zweck- oder Entstehungsargumenten ohne Bezug auf den konkreten Normtext,
+           - Verweisen auf andere Gesetzesbestimmungen (auch desselben Gesetzes),
+           - Nennung allein des Gesetzestitels oder der Artikelbezeichnung ohne inhaltliches Aufgreifen des Normtextes,
+           - Erwähnungen von Rechtsbegriffen, die nicht spezifisch dem Wortlaut der in der Deutung genannten Norm entstammen.
+        
+        5. **Begründung und Entscheidung:** Deine Antwort muss immer mit einer knappen Begründung beginnen, die den Bezug zum Normwortlaut im argument_sentence benennt oder dessen Fehlen erläutert. Dabei ist auf die im "norm"-Feld angegebene Bestimmung Bezug zu nehmen. Erst danach folgt die finale Klassifikation: entweder „Wortlautauslegung vorhanden“ oder „keine Wortlautauslegung“. Halte dich strikt daran, nur den argument_sentence zu bewerten, und vermeide jede Vermischung mit der Deutung oder anderen Kontextsätzen.
